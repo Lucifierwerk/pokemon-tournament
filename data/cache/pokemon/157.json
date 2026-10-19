@@ -1,0 +1,39 @@
+{
+  "id": 157,
+  "name": "typhlosion",
+  "name_ru": "Тайфлозион",
+  "types": [
+    "fire"
+  ],
+  "hp": 78,
+  "attack": 84,
+  "defense": 78,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "iron-head",
+      "type": "steel",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "quick-attack",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/157.png"
+}

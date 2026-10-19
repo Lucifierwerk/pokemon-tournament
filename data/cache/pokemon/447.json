@@ -1,0 +1,39 @@
+{
+  "id": 447,
+  "name": "riolu",
+  "name_ru": "Riolu",
+  "types": [
+    "fighting"
+  ],
+  "hp": 40,
+  "attack": 70,
+  "defense": 40,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "blaze-kick",
+      "type": "fire",
+      "power": 85,
+      "accuracy": 90
+    },
+    {
+      "name": "circle-throw",
+      "type": "fighting",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mega-kick",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 75
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/447.png"
+}

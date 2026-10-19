@@ -1,0 +1,40 @@
+{
+  "id": 79,
+  "name": "slowpoke",
+  "name_ru": "Слоупок",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "hp": 90,
+  "attack": 65,
+  "defense": 65,
+  "speed": 15,
+  "moves": [
+    {
+      "name": "safeguard",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "whirlpool",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "name": "fissure",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 30
+    },
+    {
+      "name": "shadow-ball",
+      "type": "ghost",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png"
+}

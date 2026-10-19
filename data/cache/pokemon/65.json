@@ -1,0 +1,39 @@
+{
+  "id": 65,
+  "name": "alakazam",
+  "name_ru": "Алакэзэм",
+  "types": [
+    "psychic"
+  ],
+  "hp": 55,
+  "attack": 50,
+  "defense": 45,
+  "speed": 120,
+  "moves": [
+    {
+      "name": "night-shade",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "recover",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "thunder-punch",
+      "type": "electric",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png"
+}

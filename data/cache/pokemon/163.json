@@ -1,0 +1,40 @@
+{
+  "id": 163,
+  "name": "hoothoot",
+  "name_ru": "Хутхут",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 60,
+  "attack": 30,
+  "defense": 30,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "hurricane",
+      "type": "flying",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "nightmare",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "heat-wave",
+      "type": "fire",
+      "power": 95,
+      "accuracy": 90
+    },
+    {
+      "name": "amnesia",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/163.png"
+}

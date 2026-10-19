@@ -1,0 +1,39 @@
+{
+  "id": 210,
+  "name": "granbull",
+  "name_ru": "Гранбулл",
+  "types": [
+    "fairy"
+  ],
+  "hp": 90,
+  "attack": 120,
+  "defense": 75,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "brick-break",
+      "type": "fighting",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/210.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 257,
+  "name": "blaziken",
+  "name_ru": "Blaziken",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "hp": 80,
+  "attack": 120,
+  "defense": 70,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "u-turn",
+      "type": "bug",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "roar",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/257.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 253,
+  "name": "grovyle",
+  "name_ru": "Grovyle",
+  "types": [
+    "grass"
+  ],
+  "hp": 50,
+  "attack": 65,
+  "defense": 45,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "assurance",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "false-swipe",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/253.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 193,
+  "name": "yanma",
+  "name_ru": "Янма",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 65,
+  "attack": 65,
+  "defense": 45,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "steel-wing",
+      "type": "steel",
+      "power": 70,
+      "accuracy": 90
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sonic-boom",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/193.png"
+}

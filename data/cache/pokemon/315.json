@@ -1,0 +1,40 @@
+{
+  "id": 315,
+  "name": "roselia",
+  "name_ru": "Roselia",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 50,
+  "attack": 60,
+  "defense": 45,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "bullet-seed",
+      "type": "grass",
+      "power": 25,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/315.png"
+}

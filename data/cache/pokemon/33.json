@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "name": "nidorino",
+  "name_ru": "Нидорино",
+  "types": [
+    "poison"
+  ],
+  "hp": 61,
+  "attack": 72,
+  "defense": 57,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "water-pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "sucker-punch",
+      "type": "dark",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/33.png"
+}

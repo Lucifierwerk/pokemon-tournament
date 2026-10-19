@@ -1,0 +1,39 @@
+{
+  "id": 498,
+  "name": "tepig",
+  "name_ru": "Tepig",
+  "types": [
+    "fire"
+  ],
+  "hp": 65,
+  "attack": 63,
+  "defense": 45,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "rollout",
+      "type": "rock",
+      "power": 30,
+      "accuracy": 90
+    },
+    {
+      "name": "sucker-punch",
+      "type": "dark",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "head-smash",
+      "type": "rock",
+      "power": 150,
+      "accuracy": 80
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/498.png"
+}

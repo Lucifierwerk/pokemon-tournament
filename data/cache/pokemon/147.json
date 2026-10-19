@@ -1,0 +1,39 @@
+{
+  "id": 147,
+  "name": "dratini",
+  "name_ru": "Дратини",
+  "types": [
+    "dragon"
+  ],
+  "hp": 41,
+  "attack": 64,
+  "defense": 45,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "breaking-swipe",
+      "type": "dragon",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "zap-cannon",
+      "type": "electric",
+      "power": 120,
+      "accuracy": 50
+    },
+    {
+      "name": "hydro-pump",
+      "type": "water",
+      "power": 110,
+      "accuracy": 80
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/147.png"
+}

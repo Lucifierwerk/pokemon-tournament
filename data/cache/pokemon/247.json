@@ -1,0 +1,40 @@
+{
+  "id": 247,
+  "name": "pupitar",
+  "name_ru": "Пьюпитар",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "hp": 70,
+  "attack": 84,
+  "defense": 70,
+  "speed": 51,
+  "moves": [
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/247.png"
+}

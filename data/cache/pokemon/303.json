@@ -1,0 +1,40 @@
+{
+  "id": 303,
+  "name": "mawile",
+  "name_ru": "Mawile",
+  "types": [
+    "steel",
+    "fairy"
+  ],
+  "hp": 50,
+  "attack": 85,
+  "defense": 85,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "tickle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "poison-fang",
+      "type": "poison",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "incinerate",
+      "type": "fire",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/303.png"
+}

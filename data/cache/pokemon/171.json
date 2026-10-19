@@ -1,0 +1,40 @@
+{
+  "id": 171,
+  "name": "lanturn",
+  "name_ru": "Лантерн",
+  "types": [
+    "water",
+    "electric"
+  ],
+  "hp": 125,
+  "attack": 58,
+  "defense": 58,
+  "speed": 67,
+  "moves": [
+    {
+      "name": "aqua-tail",
+      "type": "water",
+      "power": 90,
+      "accuracy": 90
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "hyper-beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/171.png"
+}

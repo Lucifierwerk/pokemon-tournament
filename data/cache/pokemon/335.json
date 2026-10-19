@@ -1,0 +1,39 @@
+{
+  "id": 335,
+  "name": "zangoose",
+  "name_ru": "Zangoose",
+  "types": [
+    "normal"
+  ],
+  "hp": 73,
+  "attack": 115,
+  "defense": 60,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "reversal",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "upper-hand",
+      "type": "fighting",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/335.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 129,
+  "name": "magikarp",
+  "name_ru": "Мэгикарп",
+  "types": [
+    "water"
+  ],
+  "hp": 20,
+  "attack": 10,
+  "defense": 55,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "hydro-pump",
+      "type": "water",
+      "power": 110,
+      "accuracy": 80
+    },
+    {
+      "name": "splash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "flail",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/129.png"
+}

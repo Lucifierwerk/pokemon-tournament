@@ -1,0 +1,40 @@
+{
+  "id": 76,
+  "name": "golem",
+  "name_ru": "Голем",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "hp": 80,
+  "attack": 120,
+  "defense": 130,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "bulldoze",
+      "type": "ground",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "focus-punch",
+      "type": "fighting",
+      "power": 150,
+      "accuracy": 100
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png"
+}

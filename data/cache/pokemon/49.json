@@ -1,0 +1,40 @@
+{
+  "id": 49,
+  "name": "venomoth",
+  "name_ru": "Вэномот",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "hp": 70,
+  "attack": 65,
+  "defense": 60,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "stun-spore",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 75
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "u-turn",
+      "type": "bug",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/49.png"
+}

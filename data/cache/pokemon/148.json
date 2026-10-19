@@ -1,0 +1,39 @@
+{
+  "id": 148,
+  "name": "dragonair",
+  "name_ru": "Драгонэйр",
+  "types": [
+    "dragon"
+  ],
+  "hp": 61,
+  "attack": 84,
+  "defense": 65,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "flamethrower",
+      "type": "fire",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/148.png"
+}

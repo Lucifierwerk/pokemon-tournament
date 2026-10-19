@@ -1,0 +1,39 @@
+{
+  "id": 30,
+  "name": "nidorina",
+  "name_ru": "Нидорина",
+  "types": [
+    "poison"
+  ],
+  "hp": 70,
+  "attack": 62,
+  "defense": 67,
+  "speed": 56,
+  "moves": [
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "venom-drench",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/30.png"
+}

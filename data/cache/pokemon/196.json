@@ -1,0 +1,39 @@
+{
+  "id": 196,
+  "name": "espeon",
+  "name_ru": "Эспеон",
+  "types": [
+    "psychic"
+  ],
+  "hp": 65,
+  "attack": 65,
+  "defense": 60,
+  "speed": 110,
+  "moves": [
+    {
+      "name": "bite",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "power-gem",
+      "type": "rock",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "pay-day",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "iron-tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/196.png"
+}

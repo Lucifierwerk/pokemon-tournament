@@ -1,0 +1,39 @@
+{
+  "id": 353,
+  "name": "shuppet",
+  "name_ru": "Shuppet",
+  "types": [
+    "ghost"
+  ],
+  "hp": 44,
+  "attack": 75,
+  "defense": 35,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "confuse-ray",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/353.png"
+}

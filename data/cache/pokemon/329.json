@@ -1,0 +1,40 @@
+{
+  "id": 329,
+  "name": "vibrava",
+  "name_ru": "Vibrava",
+  "types": [
+    "ground",
+    "dragon"
+  ],
+  "hp": 50,
+  "attack": 70,
+  "defense": 50,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hyper-beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "roost",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/329.png"
+}

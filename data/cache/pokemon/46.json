@@ -1,0 +1,40 @@
+{
+  "id": 46,
+  "name": "paras",
+  "name_ru": "Парас",
+  "types": [
+    "bug",
+    "grass"
+  ],
+  "hp": 35,
+  "attack": 70,
+  "defense": 55,
+  "speed": 25,
+  "moves": [
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "slash",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/46.png"
+}

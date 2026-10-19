@@ -1,0 +1,39 @@
+{
+  "id": 428,
+  "name": "lopunny",
+  "name_ru": "Lopunny",
+  "types": [
+    "normal"
+  ],
+  "hp": 65,
+  "attack": 76,
+  "defense": 84,
+  "speed": 105,
+  "moves": [
+    {
+      "name": "low-sweep",
+      "type": "fighting",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "flatter",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/428.png"
+}

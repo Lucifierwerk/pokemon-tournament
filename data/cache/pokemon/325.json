@@ -1,0 +1,39 @@
+{
+  "id": 325,
+  "name": "spoink",
+  "name_ru": "Spoink",
+  "types": [
+    "psychic"
+  ],
+  "hp": 60,
+  "attack": 25,
+  "defense": 35,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "confuse-ray",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "growl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "psybeam",
+      "type": "psychic",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/325.png"
+}

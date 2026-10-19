@@ -1,0 +1,39 @@
+{
+  "id": 99,
+  "name": "kingler",
+  "name_ru": "Кинглер",
+  "types": [
+    "water"
+  ],
+  "hp": 55,
+  "attack": 130,
+  "defense": 115,
+  "speed": 75,
+  "moves": [
+    {
+      "name": "mud-shot",
+      "type": "ground",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "hail",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/99.png"
+}

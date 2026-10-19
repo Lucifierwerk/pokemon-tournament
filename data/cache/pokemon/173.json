@@ -1,0 +1,39 @@
+{
+  "id": 173,
+  "name": "cleffa",
+  "name_ru": "Клеффа",
+  "types": [
+    "fairy"
+  ],
+  "hp": 50,
+  "attack": 25,
+  "defense": 28,
+  "speed": 15,
+  "moves": [
+    {
+      "name": "magic-coat",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hyper-voice",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "flash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "splash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/173.png"
+}

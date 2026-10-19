@@ -1,0 +1,39 @@
+{
+  "id": 314,
+  "name": "illumise",
+  "name_ru": "Illumise",
+  "types": [
+    "bug"
+  ],
+  "hp": 65,
+  "attack": 47,
+  "defense": 75,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "tailwind",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "string-shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/314.png"
+}

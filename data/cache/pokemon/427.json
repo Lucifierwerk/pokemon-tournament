@@ -1,0 +1,39 @@
+{
+  "id": 427,
+  "name": "buneary",
+  "name_ru": "Buneary",
+  "types": [
+    "normal"
+  ],
+  "hp": 55,
+  "attack": 66,
+  "defense": 44,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "copycat",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "switcheroo",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mega-punch",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 85
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/427.png"
+}

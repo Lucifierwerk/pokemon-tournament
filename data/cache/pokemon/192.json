@@ -1,0 +1,39 @@
+{
+  "id": 192,
+  "name": "sunflora",
+  "name_ru": "Санфлора",
+  "types": [
+    "grass"
+  ],
+  "hp": 75,
+  "attack": 75,
+  "defense": 55,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "encore",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "synthesis",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "leaf-storm",
+      "type": "grass",
+      "power": 130,
+      "accuracy": 90
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/192.png"
+}

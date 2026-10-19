@@ -1,0 +1,39 @@
+{
+  "id": 60,
+  "name": "poliwag",
+  "name_ru": "Поливаг",
+  "types": [
+    "water"
+  ],
+  "hp": 40,
+  "attack": 50,
+  "defense": 40,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "psywave",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "chilling-water",
+      "type": "water",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/60.png"
+}

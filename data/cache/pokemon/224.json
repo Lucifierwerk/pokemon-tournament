@@ -1,0 +1,39 @@
+{
+  "id": 224,
+  "name": "octillery",
+  "name_ru": "Октиллери",
+  "types": [
+    "water"
+  ],
+  "hp": 75,
+  "attack": 105,
+  "defense": 75,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "aurora-beam",
+      "type": "ice",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bounce",
+      "type": "flying",
+      "power": 85,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/224.png"
+}

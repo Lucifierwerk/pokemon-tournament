@@ -1,0 +1,40 @@
+{
+  "id": 365,
+  "name": "walrein",
+  "name_ru": "Walrein",
+  "types": [
+    "ice",
+    "water"
+  ],
+  "hp": 110,
+  "attack": 80,
+  "defense": 90,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "rock-tomb",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 95
+    },
+    {
+      "name": "waterfall",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/365.png"
+}

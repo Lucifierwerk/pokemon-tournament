@@ -1,0 +1,40 @@
+{
+  "id": 406,
+  "name": "budew",
+  "name_ru": "Budew",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 40,
+  "attack": 30,
+  "defense": 35,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "grass-whistle",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 55
+    },
+    {
+      "name": "swords-dance",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "psych-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sludge-bomb",
+      "type": "poison",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/406.png"
+}

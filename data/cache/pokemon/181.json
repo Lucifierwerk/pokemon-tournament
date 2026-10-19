@@ -1,0 +1,39 @@
+{
+  "id": 181,
+  "name": "ampharos",
+  "name_ru": "Амфарос",
+  "types": [
+    "electric"
+  ],
+  "hp": 90,
+  "attack": 75,
+  "defense": 85,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "mega-punch",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 85
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "thunder-shock",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/181.png"
+}

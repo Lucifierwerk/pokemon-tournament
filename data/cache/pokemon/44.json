@@ -1,0 +1,40 @@
+{
+  "id": 44,
+  "name": "gloom",
+  "name_ru": "Глум",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 60,
+  "attack": 65,
+  "defense": 70,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "leaf-storm",
+      "type": "grass",
+      "power": 130,
+      "accuracy": 90
+    },
+    {
+      "name": "grassy-terrain",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "gastro-acid",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/44.png"
+}

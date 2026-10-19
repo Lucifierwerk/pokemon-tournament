@@ -1,0 +1,39 @@
+{
+  "id": 293,
+  "name": "whismur",
+  "name_ru": "Whismur",
+  "types": [
+    "normal"
+  ],
+  "hp": 64,
+  "attack": 51,
+  "defense": 23,
+  "speed": 28,
+  "moves": [
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/293.png"
+}

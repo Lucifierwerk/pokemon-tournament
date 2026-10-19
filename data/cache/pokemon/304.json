@@ -1,0 +1,40 @@
+{
+  "id": 304,
+  "name": "aron",
+  "name_ru": "Aron",
+  "types": [
+    "steel",
+    "rock"
+  ],
+  "hp": 50,
+  "attack": 70,
+  "defense": 100,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "aerial-ace",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/304.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 267,
+  "name": "beautifly",
+  "name_ru": "Beautifly",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 60,
+  "attack": 70,
+  "defense": 50,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "whirlwind",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "venoshock",
+      "type": "poison",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "absorb",
+      "type": "grass",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/267.png"
+}

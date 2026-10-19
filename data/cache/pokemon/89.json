@@ -1,0 +1,39 @@
+{
+  "id": 89,
+  "name": "muk",
+  "name_ru": "Мак",
+  "types": [
+    "poison"
+  ],
+  "hp": 105,
+  "attack": 105,
+  "defense": 75,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "mud-bomb",
+      "type": "ground",
+      "power": 65,
+      "accuracy": 85
+    },
+    {
+      "name": "acid-armor",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "torment",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/89.png"
+}

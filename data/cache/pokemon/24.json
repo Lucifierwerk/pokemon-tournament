@@ -1,0 +1,39 @@
+{
+  "id": 24,
+  "name": "arbok",
+  "name_ru": "Арбок",
+  "types": [
+    "poison"
+  ],
+  "hp": 60,
+  "attack": 95,
+  "defense": 69,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    },
+    {
+      "name": "acid-spray",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "gastro-acid",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/24.png"
+}

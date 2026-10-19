@@ -1,0 +1,40 @@
+{
+  "id": 246,
+  "name": "larvitar",
+  "name_ru": "Ларвитар",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "hp": 50,
+  "attack": 64,
+  "defense": 50,
+  "speed": 41,
+  "moves": [
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rock-polish",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/246.png"
+}

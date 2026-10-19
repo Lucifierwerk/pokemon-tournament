@@ -1,0 +1,40 @@
+{
+  "id": 169,
+  "name": "crobat",
+  "name_ru": "Кробат",
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "hp": 85,
+  "attack": 90,
+  "defense": 80,
+  "speed": 130,
+  "moves": [
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "detect",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "cross-poison",
+      "type": "poison",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/169.png"
+}

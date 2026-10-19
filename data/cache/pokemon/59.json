@@ -1,0 +1,39 @@
+{
+  "id": 59,
+  "name": "arcanine",
+  "name_ru": "Аркэнайн",
+  "types": [
+    "fire"
+  ],
+  "hp": 90,
+  "attack": 110,
+  "defense": 80,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "agility",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "psychic-fangs",
+      "type": "psychic",
+      "power": 85,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 423,
+  "name": "gastrodon",
+  "name_ru": "Gastrodon",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "hp": 111,
+  "attack": 83,
+  "defense": 68,
+  "speed": 39,
+  "moves": [
+    {
+      "name": "water-pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "ice-beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "liquidation",
+      "type": "water",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "ancient-power",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/423.png"
+}

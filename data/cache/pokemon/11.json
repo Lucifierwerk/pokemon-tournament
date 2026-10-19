@@ -1,0 +1,39 @@
+{
+  "id": 11,
+  "name": "metapod",
+  "name_ru": "Метапод",
+  "types": [
+    "bug"
+  ],
+  "hp": 50,
+  "attack": 20,
+  "defense": 55,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "iron-defense",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "harden",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "string-shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/11.png"
+}

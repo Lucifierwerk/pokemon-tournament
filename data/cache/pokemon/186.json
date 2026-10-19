@@ -1,0 +1,39 @@
+{
+  "id": 186,
+  "name": "politoed",
+  "name_ru": "Политоэд",
+  "types": [
+    "water"
+  ],
+  "hp": 90,
+  "attack": 75,
+  "defense": 75,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "echoed-voice",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "scald",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/186.png"
+}

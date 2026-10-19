@@ -1,0 +1,40 @@
+{
+  "id": 376,
+  "name": "metagross",
+  "name_ru": "Metagross",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "hp": 80,
+  "attack": 135,
+  "defense": 130,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "expanding-force",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/376.png"
+}

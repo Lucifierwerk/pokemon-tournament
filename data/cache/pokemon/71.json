@@ -1,0 +1,40 @@
+{
+  "id": 71,
+  "name": "victreebel",
+  "name_ru": "Виктрибэл",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 80,
+  "attack": 105,
+  "defense": 65,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "poison-powder",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 75
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "scary-face",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "energy-ball",
+      "type": "grass",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/71.png"
+}

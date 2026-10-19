@@ -1,0 +1,40 @@
+{
+  "id": 281,
+  "name": "kirlia",
+  "name_ru": "Kirlia",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "hp": 38,
+  "attack": 35,
+  "defense": 35,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "flash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "growl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "imprison",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "expanding-force",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/281.png"
+}

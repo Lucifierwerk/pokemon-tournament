@@ -1,0 +1,39 @@
+{
+  "id": 496,
+  "name": "servine",
+  "name_ru": "Servine",
+  "types": [
+    "grass"
+  ],
+  "hp": 60,
+  "attack": 60,
+  "defense": 75,
+  "speed": 83,
+  "moves": [
+    {
+      "name": "snatch",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "vine-whip",
+      "type": "grass",
+      "power": 45,
+      "accuracy": 100
+    },
+    {
+      "name": "bullet-seed",
+      "type": "grass",
+      "power": 25,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/496.png"
+}

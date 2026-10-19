@@ -1,0 +1,39 @@
+{
+  "id": 408,
+  "name": "cranidos",
+  "name_ru": "Cranidos",
+  "types": [
+    "rock"
+  ],
+  "hp": 67,
+  "attack": 125,
+  "defense": 40,
+  "speed": 58,
+  "moves": [
+    {
+      "name": "shock-wave",
+      "type": "electric",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "iron-head",
+      "type": "steel",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-blast",
+      "type": "rock",
+      "power": 25,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/408.png"
+}

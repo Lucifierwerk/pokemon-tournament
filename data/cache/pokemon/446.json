@@ -1,0 +1,39 @@
+{
+  "id": 446,
+  "name": "munchlax",
+  "name_ru": "Munchlax",
+  "types": [
+    "normal"
+  ],
+  "hp": 135,
+  "attack": 85,
+  "defense": 40,
+  "speed": 5,
+  "moves": [
+    {
+      "name": "sandstorm",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "brick-break",
+      "type": "fighting",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/446.png"
+}

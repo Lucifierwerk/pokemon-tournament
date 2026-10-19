@@ -1,0 +1,39 @@
+{
+  "id": 133,
+  "name": "eevee",
+  "name_ru": "Иви",
+  "types": [
+    "normal"
+  ],
+  "hp": 55,
+  "attack": 55,
+  "defense": 50,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "iron-tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sand-attack",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png"
+}

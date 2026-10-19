@@ -1,0 +1,40 @@
+{
+  "id": 411,
+  "name": "bastiodon",
+  "name_ru": "Bastiodon",
+  "types": [
+    "rock",
+    "steel"
+  ],
+  "hp": 60,
+  "attack": 52,
+  "defense": 168,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "earth-power",
+      "type": "ground",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/411.png"
+}

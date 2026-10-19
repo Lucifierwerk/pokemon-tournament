@@ -1,0 +1,40 @@
+{
+  "id": 479,
+  "name": "rotom",
+  "name_ru": "Rotom",
+  "types": [
+    "electric",
+    "ghost"
+  ],
+  "hp": 50,
+  "attack": 50,
+  "defense": 77,
+  "speed": 91,
+  "moves": [
+    {
+      "name": "sucker-punch",
+      "type": "dark",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "trick",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "volt-switch",
+      "type": "electric",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/479.png"
+}

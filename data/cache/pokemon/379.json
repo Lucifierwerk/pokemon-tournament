@@ -1,0 +1,39 @@
+{
+  "id": 379,
+  "name": "registeel",
+  "name_ru": "Registeel",
+  "types": [
+    "steel"
+  ],
+  "hp": 80,
+  "attack": 75,
+  "defense": 150,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "shadow-claw",
+      "type": "ghost",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "dynamic-punch",
+      "type": "fighting",
+      "power": 100,
+      "accuracy": 50
+    },
+    {
+      "name": "flash-cannon",
+      "type": "steel",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "metal-claw",
+      "type": "steel",
+      "power": 50,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/379.png"
+}

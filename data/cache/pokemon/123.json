@@ -1,0 +1,40 @@
+{
+  "id": 123,
+  "name": "scyther",
+  "name_ru": "Сайзер",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 70,
+  "attack": 110,
+  "defense": 80,
+  "speed": 105,
+  "moves": [
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "cut",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 95
+    },
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "air-cutter",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/123.png"
+}

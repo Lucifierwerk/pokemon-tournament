@@ -1,0 +1,6 @@
+{
+  "name": "hydro-pump",
+  "type": "water",
+  "power": 110,
+  "accuracy": 80
+}

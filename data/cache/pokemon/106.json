@@ -1,0 +1,39 @@
+{
+  "id": 106,
+  "name": "hitmonlee",
+  "name_ru": "Хитмонли",
+  "types": [
+    "fighting"
+  ],
+  "hp": 50,
+  "attack": 120,
+  "defense": 53,
+  "speed": 87,
+  "moves": [
+    {
+      "name": "foresight",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "double-kick",
+      "type": "fighting",
+      "power": 30,
+      "accuracy": 100
+    },
+    {
+      "name": "focus-punch",
+      "type": "fighting",
+      "power": 150,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/106.png"
+}

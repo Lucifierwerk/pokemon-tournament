@@ -1,0 +1,40 @@
+{
+  "id": 339,
+  "name": "barboach",
+  "name_ru": "Barboach",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "hp": 50,
+  "attack": 48,
+  "defense": 43,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "zen-headbutt",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 90
+    },
+    {
+      "name": "mud-shot",
+      "type": "ground",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/339.png"
+}

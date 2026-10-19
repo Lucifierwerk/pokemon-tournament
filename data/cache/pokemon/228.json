@@ -1,0 +1,40 @@
+{
+  "id": 228,
+  "name": "houndour",
+  "name_ru": "Хаундур",
+  "types": [
+    "dark",
+    "fire"
+  ],
+  "hp": 45,
+  "attack": 60,
+  "defense": 30,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "taunt",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "smog",
+      "type": "poison",
+      "power": 30,
+      "accuracy": 70
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/228.png"
+}

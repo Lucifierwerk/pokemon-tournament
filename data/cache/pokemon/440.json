@@ -1,0 +1,39 @@
+{
+  "id": 440,
+  "name": "happiny",
+  "name_ru": "Happiny",
+  "types": [
+    "normal"
+  ],
+  "hp": 100,
+  "attack": 5,
+  "defense": 5,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "covet",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "last-resort",
+      "type": "normal",
+      "power": 140,
+      "accuracy": 100
+    },
+    {
+      "name": "zen-headbutt",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 90
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/440.png"
+}

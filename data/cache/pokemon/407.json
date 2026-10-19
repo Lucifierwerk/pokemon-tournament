@@ -1,0 +1,40 @@
+{
+  "id": 407,
+  "name": "roserade",
+  "name_ru": "Roserade",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 60,
+  "attack": 70,
+  "defense": 65,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "nature-power",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "worry-seed",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/407.png"
+}

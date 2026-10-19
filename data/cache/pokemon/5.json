@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "name": "charmeleon",
+  "name_ru": "Чармелеон",
+  "types": [
+    "fire"
+  ],
+  "hp": 58,
+  "attack": 64,
+  "defense": 58,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "growl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "metal-claw",
+      "type": "steel",
+      "power": 50,
+      "accuracy": 95
+    },
+    {
+      "name": "beat-up",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png"
+}

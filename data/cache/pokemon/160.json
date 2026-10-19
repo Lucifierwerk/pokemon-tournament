@@ -1,0 +1,39 @@
+{
+  "id": 160,
+  "name": "feraligatr",
+  "name_ru": "Фераллигатр",
+  "types": [
+    "water"
+  ],
+  "hp": 85,
+  "attack": 105,
+  "defense": 100,
+  "speed": 78,
+  "moves": [
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "trailblaze",
+      "type": "grass",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "fling",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/160.png"
+}

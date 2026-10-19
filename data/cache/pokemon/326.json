@@ -1,0 +1,39 @@
+{
+  "id": 326,
+  "name": "grumpig",
+  "name_ru": "Grumpig",
+  "types": [
+    "psychic"
+  ],
+  "hp": 80,
+  "attack": 45,
+  "defense": 65,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "payback",
+      "type": "dark",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "splash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "magic-coat",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "light-screen",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/326.png"
+}

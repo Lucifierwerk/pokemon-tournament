@@ -1,0 +1,39 @@
+{
+  "id": 150,
+  "name": "mewtwo",
+  "name_ru": "Мьюту",
+  "types": [
+    "psychic"
+  ],
+  "hp": 106,
+  "attack": 110,
+  "defense": 90,
+  "speed": 130,
+  "moves": [
+    {
+      "name": "pay-day",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "lash-out",
+      "type": "dark",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "safeguard",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "stored-power",
+      "type": "psychic",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/150.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 125,
+  "name": "electabuzz",
+  "name_ru": "Электабаз",
+  "types": [
+    "electric"
+  ],
+  "hp": 65,
+  "attack": 83,
+  "defense": 57,
+  "speed": 105,
+  "moves": [
+    {
+      "name": "bide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/125.png"
+}

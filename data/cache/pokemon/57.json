@@ -1,0 +1,39 @@
+{
+  "id": 57,
+  "name": "primeape",
+  "name_ru": "Праймэйп",
+  "types": [
+    "fighting"
+  ],
+  "hp": 65,
+  "attack": 105,
+  "defense": 60,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "screech",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "iron-tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/57.png"
+}

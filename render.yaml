@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: pokemon-tournament
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    # Один воркер: состояние игр хранится в памяти процесса
+    startCommand: gunicorn app:app --workers 1 --threads 8 --timeout 60 --bind 0.0.0.0:$PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: SECRET_KEY
+        generateValue: true

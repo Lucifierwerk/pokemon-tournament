@@ -1,0 +1,40 @@
+{
+  "id": 229,
+  "name": "houndoom",
+  "name_ru": "Хаундум",
+  "types": [
+    "dark",
+    "fire"
+  ],
+  "hp": 75,
+  "attack": 90,
+  "defense": 50,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "inferno",
+      "type": "fire",
+      "power": 100,
+      "accuracy": 50
+    },
+    {
+      "name": "embargo",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "incinerate",
+      "type": "fire",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/229.png"
+}

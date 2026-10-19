@@ -1,0 +1,40 @@
+{
+  "id": 342,
+  "name": "crawdaunt",
+  "name_ru": "Crawdaunt",
+  "types": [
+    "water",
+    "dark"
+  ],
+  "hp": 63,
+  "attack": 120,
+  "defense": 85,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "lash-out",
+      "type": "dark",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/342.png"
+}

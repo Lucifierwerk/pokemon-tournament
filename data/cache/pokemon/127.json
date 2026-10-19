@@ -1,0 +1,39 @@
+{
+  "id": 127,
+  "name": "pinsir",
+  "name_ru": "Пинсир",
+  "types": [
+    "bug"
+  ],
+  "hp": 65,
+  "attack": 125,
+  "defense": 100,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "slash",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-climb",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/127.png"
+}

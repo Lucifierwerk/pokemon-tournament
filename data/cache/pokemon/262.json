@@ -1,0 +1,39 @@
+{
+  "id": 262,
+  "name": "mightyena",
+  "name_ru": "Mightyena",
+  "types": [
+    "dark"
+  ],
+  "hp": 70,
+  "attack": 90,
+  "defense": 70,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "fire-fang",
+      "type": "fire",
+      "power": 65,
+      "accuracy": 95
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "sand-attack",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/262.png"
+}

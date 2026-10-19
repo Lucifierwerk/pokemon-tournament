@@ -1,0 +1,40 @@
+{
+  "id": 347,
+  "name": "anorith",
+  "name_ru": "Anorith",
+  "types": [
+    "rock",
+    "bug"
+  ],
+  "hp": 45,
+  "attack": 95,
+  "defense": 50,
+  "speed": 75,
+  "moves": [
+    {
+      "name": "stealth-rock",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "slash",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "swords-dance",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/347.png"
+}

@@ -1,0 +1,21 @@
+{
+  "id": 201,
+  "name": "unown",
+  "name_ru": "Анноун",
+  "types": [
+    "psychic"
+  ],
+  "hp": 48,
+  "attack": 72,
+  "defense": 48,
+  "speed": 48,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/201.png"
+}

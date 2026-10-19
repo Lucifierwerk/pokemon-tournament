@@ -1,0 +1,40 @@
+{
+  "id": 340,
+  "name": "whiscash",
+  "name_ru": "Whiscash",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "hp": 110,
+  "attack": 78,
+  "defense": 73,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "scald",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hail",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/340.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 188,
+  "name": "skiploom",
+  "name_ru": "Скиплум",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "hp": 55,
+  "attack": 45,
+  "defense": 50,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "acrobatics",
+      "type": "flying",
+      "power": 55,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "tail-whip",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/188.png"
+}

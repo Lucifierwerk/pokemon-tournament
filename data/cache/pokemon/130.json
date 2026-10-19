@@ -1,0 +1,40 @@
+{
+  "id": 130,
+  "name": "gyarados",
+  "name_ru": "Гайрадос",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "hp": 95,
+  "attack": 125,
+  "defense": 79,
+  "speed": 81,
+  "moves": [
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "twister",
+      "type": "dragon",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "dragon-breath",
+      "type": "dragon",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "payback",
+      "type": "dark",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/130.png"
+}

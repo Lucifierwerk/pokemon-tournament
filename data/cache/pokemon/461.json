@@ -1,0 +1,40 @@
+{
+  "id": 461,
+  "name": "weavile",
+  "name_ru": "Weavile",
+  "types": [
+    "dark",
+    "ice"
+  ],
+  "hp": 70,
+  "attack": 120,
+  "defense": 65,
+  "speed": 125,
+  "moves": [
+    {
+      "name": "chilling-water",
+      "type": "water",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "dark-pulse",
+      "type": "dark",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "poison-jab",
+      "type": "poison",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "embargo",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/461.png"
+}

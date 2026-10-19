@@ -1,0 +1,40 @@
+{
+  "id": 373,
+  "name": "salamence",
+  "name_ru": "Salamence",
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "hp": 95,
+  "attack": 135,
+  "defense": 80,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "dual-wingbeat",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "air-slash",
+      "type": "flying",
+      "power": 75,
+      "accuracy": 95
+    },
+    {
+      "name": "temper-flare",
+      "type": "fire",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "flamethrower",
+      "type": "fire",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/373.png"
+}

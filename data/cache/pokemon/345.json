@@ -1,0 +1,40 @@
+{
+  "id": 345,
+  "name": "lileep",
+  "name_ru": "Lileep",
+  "types": [
+    "rock",
+    "grass"
+  ],
+  "hp": 66,
+  "attack": 41,
+  "defense": 77,
+  "speed": 23,
+  "moves": [
+    {
+      "name": "seed-bomb",
+      "type": "grass",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "swallow",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/345.png"
+}

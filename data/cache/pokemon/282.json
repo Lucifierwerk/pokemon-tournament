@@ -1,0 +1,40 @@
+{
+  "id": 282,
+  "name": "gardevoir",
+  "name_ru": "Gardevoir",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "hp": 68,
+  "attack": 65,
+  "defense": 65,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "heal-bell",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mystical-fire",
+      "type": "fire",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "confusion",
+      "type": "psychic",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/282.png"
+}

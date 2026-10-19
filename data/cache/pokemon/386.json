@@ -1,0 +1,39 @@
+{
+  "id": 386,
+  "name": "deoxys-normal",
+  "name_ru": "Deoxys-normal",
+  "types": [
+    "psychic"
+  ],
+  "hp": 50,
+  "attack": 150,
+  "defense": 50,
+  "speed": 150,
+  "moves": [
+    {
+      "name": "avalanche",
+      "type": "ice",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/386.png"
+}

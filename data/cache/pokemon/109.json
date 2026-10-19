@@ -1,0 +1,39 @@
+{
+  "id": 109,
+  "name": "koffing",
+  "name_ru": "Коффинг",
+  "types": [
+    "poison"
+  ],
+  "hp": 40,
+  "attack": 65,
+  "defense": 95,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "belch",
+      "type": "poison",
+      "power": 120,
+      "accuracy": 90
+    },
+    {
+      "name": "acid-spray",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "haze",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/109.png"
+}

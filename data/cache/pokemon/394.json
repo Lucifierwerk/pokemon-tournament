@@ -1,0 +1,39 @@
+{
+  "id": 394,
+  "name": "prinplup",
+  "name_ru": "Prinplup",
+  "types": [
+    "water"
+  ],
+  "hp": 64,
+  "attack": 66,
+  "defense": 68,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "waterfall",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "peck",
+      "type": "flying",
+      "power": 35,
+      "accuracy": 100
+    },
+    {
+      "name": "yawn",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/394.png"
+}

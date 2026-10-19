@@ -1,0 +1,39 @@
+{
+  "id": 287,
+  "name": "slakoth",
+  "name_ru": "Slakoth",
+  "types": [
+    "normal"
+  ],
+  "hp": 60,
+  "attack": 60,
+  "defense": 60,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "mega-punch",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 85
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "chip-away",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "ice-punch",
+      "type": "ice",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/287.png"
+}

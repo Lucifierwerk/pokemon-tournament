@@ -1,0 +1,39 @@
+{
+  "id": 354,
+  "name": "banette",
+  "name_ru": "Banette",
+  "types": [
+    "ghost"
+  ],
+  "hp": 64,
+  "attack": 115,
+  "defense": 65,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "ominous-wind",
+      "type": "ghost",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "burning-jealousy",
+      "type": "fire",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "magic-coat",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "trick-room",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/354.png"
+}

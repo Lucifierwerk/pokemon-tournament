@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎮 Покемон Турнир</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red: #e63946;
+  --yellow: #ffd60a;
+  --blue: #1d3557;
+  --lightblue: #457b9d;
+  --white: #f1faee;
+  --green: #2dc653;
+  --orange: #ff6b2b;
+  --purple: #7b2d8b;
+  --card-bg: rgba(255,255,255,0.08);
+  --shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  min-height: 100vh;
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+.stars {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Ccircle cx='50' cy='80' r='1' fill='white' opacity='0.6'/%3E%3Ccircle cx='150' cy='30' r='1.5' fill='white' opacity='0.4'/%3E%3Ccircle cx='250' cy='120' r='1' fill='white' opacity='0.7'/%3E%3Ccircle cx='350' cy='60' r='1' fill='white' opacity='0.5'/%3E%3Ccircle cx='100' cy='200' r='1.5' fill='white' opacity='0.3'/%3E%3Ccircle cx='300' cy='250' r='1' fill='white' opacity='0.6'/%3E%3Ccircle cx='200' cy='350' r='1' fill='white' opacity='0.4'/%3E%3Ccircle cx='80' cy='320' r='1.5' fill='white' opacity='0.5'/%3E%3Ccircle cx='370' cy='300' r='1' fill='white' opacity='0.7'/%3E%3C/svg%3E") repeat;
+}
+
+.container { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 30px 20px 20px;
+  background: linear-gradient(180deg, rgba(230,57,70,0.3) 0%, transparent 100%);
+}
+.logo {
+  font-family: 'Press Start 2P', monospace;
+  font-size: clamp(16px, 4vw, 32px);
+  color: var(--yellow);
+  text-shadow: 4px 4px 0px var(--red), 8px 8px 0px rgba(0,0,0,0.5);
+  letter-spacing: 2px;
+  animation: titlePulse 3s ease-in-out infinite;
+}
+@keyframes titlePulse {
+  0%,100% { text-shadow: 4px 4px 0px var(--red), 8px 8px 0px rgba(0,0,0,0.5); }
+  50% { text-shadow: 4px 4px 0px var(--orange), 8px 8px 0px rgba(0,0,0,0.5), 0 0 30px rgba(255,214,10,0.4); }
+}
+.subtitle { color: rgba(255,255,255,0.7); margin-top: 10px; font-size: 16px; font-weight: 700; }
+
+/* PANELS */
+.panel {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 20px;
+  padding: 30px;
+  margin: 20px 0;
+  box-shadow: var(--shadow);
+  display: none;
+}
+.panel.active { display: block; animation: panelIn 0.5s ease; }
+@keyframes panelIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.panel-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 14px;
+  color: var(--yellow);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* SETUP */
+.trainer-inputs { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.trainer-row {
+  display: flex; align-items: center; gap: 10px;
+}
+.trainer-num {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: var(--yellow);
+  width: 30px;
+  text-align: center;
+}
+.trainer-input {
+  flex: 1;
+  background: rgba(255,255,255,0.1);
+  border: 2px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: var(--white);
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  transition: border-color 0.3s;
+  outline: none;
+}
+.trainer-input:focus { border-color: var(--yellow); }
+.trainer-input::placeholder { color: rgba(255,255,255,0.4); }
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 14px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+.btn-primary { background: linear-gradient(135deg, var(--red), var(--orange)); color: white; box-shadow: 0 4px 15px rgba(230,57,70,0.4); }
+.btn-green { background: linear-gradient(135deg, var(--green), #1a8a3e); color: white; box-shadow: 0 4px 15px rgba(45,198,83,0.4); }
+.btn-blue { background: linear-gradient(135deg, var(--lightblue), var(--blue)); color: white; box-shadow: 0 4px 15px rgba(69,123,157,0.4); }
+.btn-gold { background: linear-gradient(135deg, var(--yellow), #e6a200); color: #1a1a1a; box-shadow: 0 4px 15px rgba(255,214,10,0.4); }
+.btn-block { display: block; width: 100%; text-align: center; }
+.btn-sm { padding: 8px 16px; font-size: 9px; }
+
+.add-trainer-btn {
+  background: rgba(255,255,255,0.1);
+  border: 2px dashed rgba(255,255,255,0.3);
+  border-radius: 12px;
+  padding: 10px;
+  color: rgba(255,255,255,0.6);
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.2s;
+  width: 100%;
+}
+.add-trainer-btn:hover { border-color: var(--yellow); color: var(--yellow); }
+
+/* ROULETTE */
+#roulette-panel { overflow: hidden; }
+.roulette-trainer-name {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 12px;
+  color: var(--white);
+  text-align: center;
+  margin-bottom: 15px;
+}
+.roulette-trainer-name span { color: var(--yellow); }
+
+.roulette-viewport {
+  width: 100%;
+  overflow: hidden;
+  border: 3px solid var(--yellow);
+  border-radius: 16px;
+  position: relative;
+  background: rgba(0,0,0,0.3);
+  height: 160px;
+}
+.roulette-viewport::before,
+.roulette-viewport::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 80px;
+  z-index: 2;
+  pointer-events: none;
+}
+.roulette-viewport::before { left: 0; background: linear-gradient(90deg, rgba(0,0,0,0.8), transparent); }
+.roulette-viewport::after { right: 0; background: linear-gradient(-90deg, rgba(0,0,0,0.8), transparent); }
+.roulette-indicator {
+  position: absolute;
+  top: 0; bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140px;
+  border: 3px solid var(--yellow);
+  border-radius: 12px;
+  z-index: 3;
+  pointer-events: none;
+  box-shadow: 0 0 20px rgba(255,214,10,0.5), inset 0 0 20px rgba(255,214,10,0.1);
+}
+
+.roulette-strip {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  will-change: transform;
+  width: max-content;
+}
+.roulette-card {
+  width: 120px;
+  height: 140px;
+  flex-shrink: 0;
+  background: rgba(255,255,255,0.1);
+  border: 2px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.1s;
+}
+.roulette-card img { width: 80px; height: 80px; image-rendering: pixelated; }
+.roulette-card-name {
+  font-size: 9px;
+  color: rgba(255,255,255,0.8);
+  font-weight: 700;
+  text-align: center;
+  font-family: 'Press Start 2P', monospace;
+}
+
+/* Assigned Trainers */
+.assigned-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 15px; margin-top: 20px; }
+.assigned-card {
+  background: rgba(255,255,255,0.08);
+  border: 2px solid rgba(255,255,255,0.15);
+  border-radius: 16px;
+  padding: 15px;
+  text-align: center;
+  animation: cardIn 0.5s ease;
+}
+@keyframes cardIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+.assigned-card.winner { border-color: var(--yellow); box-shadow: 0 0 20px rgba(255,214,10,0.3); }
+.assigned-card img { width: 80px; height: 80px; image-rendering: pixelated; }
+.assigned-trainer-name { font-weight: 900; font-size: 14px; color: var(--yellow); margin-bottom: 4px; }
+.assigned-pokemon-name { font-size: 12px; color: rgba(255,255,255,0.8); }
+.pokemon-types { display: flex; gap: 4px; justify-content: center; margin-top: 6px; flex-wrap: wrap; }
+
+/* TYPE BADGES */
+.type-badge {
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.type-normal { background: #a8a77a; color: #fff; }
+.type-fire { background: #ee8130; color: #fff; }
+.type-water { background: #6390f0; color: #fff; }
+.type-electric { background: #f7d02c; color: #333; }
+.type-grass { background: #7ac74c; color: #fff; }
+.type-ice { background: #96d9d6; color: #333; }
+.type-fighting { background: #c22e28; color: #fff; }
+.type-poison { background: #a33ea1; color: #fff; }
+.type-ground { background: #e2bf65; color: #333; }
+.type-flying { background: #a98ff3; color: #fff; }
+.type-psychic { background: #f95587; color: #fff; }
+.type-bug { background: #a6b91a; color: #fff; }
+.type-rock { background: #b6a136; color: #fff; }
+.type-ghost { background: #735797; color: #fff; }
+.type-dragon { background: #6f35fc; color: #fff; }
+.type-dark { background: #705746; color: #fff; }
+.type-steel { background: #b7b7ce; color: #333; }
+.type-fairy { background: #d685ad; color: #fff; }
+
+/* BATTLE */
+.battle-arena {
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 40%, #0f3460 100%);
+  border-radius: 20px;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  min-height: 400px;
+}
+.battle-arena.has-terrain {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+/* dark overlay for readability on image backgrounds */
+.battle-arena.has-terrain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.55) 55%, rgba(0,0,0,0.65) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+.battle-arena > * { position: relative; z-index: 1; }
+.battle-arena .terrain-label {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  z-index: 2;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.85);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+/* Фоны арен: /terrains/<id>.webp */
+.battle-arena::before {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 120px;
+  background: linear-gradient(180deg, transparent, rgba(69,123,157,0.2));
+}
+
+.battle-fighters {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 20px;
+  align-items: start;
+  position: relative;
+  z-index: 1;
+}
+
+.fighter {
+  text-align: center;
+}
+.fighter-trainer { font-size: 12px; font-weight: 900; color: rgba(255,255,255,0.8); margin-bottom: 6px; }
+.fighter-name { font-family: 'Press Start 2P', monospace; font-size: 10px; color: var(--yellow); margin-bottom: 8px; }
+.fighter-sprite-wrap {
+  width: 130px;
+  height: 130px;
+  margin: 0 auto 10px;
+  position: relative;
+}
+.fighter-sprite {
+  width: 130px;
+  height: 130px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.5));
+  transition: transform 0.3s;
+}
+.fighter-2 .fighter-sprite { transform: scaleX(-1); }
+
+.fighter.attacking .fighter-sprite { animation: attackAnim 0.4s ease; }
+.fighter.hit .fighter-sprite-wrap { animation: hitFlash 0.4s ease; }
+@keyframes attackAnim {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(30px); }
+  100% { transform: translateX(0); }
+}
+.fighter-2.attacking .fighter-sprite { animation: attackAnim2 0.4s ease; }
+@keyframes attackAnim2 {
+  0% { transform: scaleX(-1) translateX(0); }
+  50% { transform: scaleX(-1) translateX(30px); }
+  100% { transform: scaleX(-1) translateX(0); }
+}
+@keyframes hitFlash {
+  0%,100% { filter: brightness(1); }
+  25%,75% { filter: brightness(3) saturate(0); }
+  50% { filter: brightness(1); }
+}
+
+.hp-bar-wrap { margin-top: 10px; }
+.hp-label { font-size: 11px; font-weight: 700; margin-bottom: 4px; display: flex; justify-content: space-between; }
+.hp-bar { height: 14px; background: rgba(0,0,0,0.4); border-radius: 7px; overflow: hidden; border: 2px solid rgba(255,255,255,0.2); }
+.hp-fill {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.6s ease, background-color 0.4s;
+}
+.hp-high { background: linear-gradient(90deg, #2dc653, #4ade80); }
+.hp-mid { background: linear-gradient(90deg, #eab308, #fbbf24); }
+.hp-low { background: linear-gradient(90deg, #dc2626, #ef4444); }
+
+.vs-badge {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 20px;
+  color: var(--red);
+  text-shadow: 3px 3px 0 #000;
+  align-self: center;
+  animation: vsPulse 1s ease-in-out infinite;
+}
+@keyframes vsPulse {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+/* BATTLE LOG */
+.battle-log {
+  margin-top: 20px;
+  background: rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 15px;
+  max-height: 200px;
+  overflow-y: auto;
+  position: relative;
+  z-index: 1;
+}
+.log-entry {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  animation: logIn 0.3s ease;
+  line-height: 1.5;
+}
+@keyframes logIn {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.log-start { background: rgba(255,214,10,0.15); border-left: 3px solid var(--yellow); }
+.log-attack { background: rgba(255,107,43,0.15); border-left: 3px solid var(--orange); }
+.log-critical { background: rgba(220,38,38,0.2); border-left: 3px solid var(--red); }
+.log-miss { background: rgba(255,255,255,0.05); border-left: 3px solid rgba(255,255,255,0.3); color: rgba(255,255,255,0.6); }
+.log-faint { background: rgba(100,0,0,0.3); border-left: 3px solid var(--red); }
+.log-victory { background: rgba(255,214,10,0.25); border-left: 3px solid var(--yellow); font-size: 14px; }
+
+/* STANDINGS */
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+.standings-table th {
+  background: rgba(255,214,10,0.2);
+  padding: 12px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  color: var(--yellow);
+  text-align: left;
+}
+.standings-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-weight: 700;
+}
+.standings-table tr:hover td { background: rgba(255,255,255,0.05); }
+.rank-badge {
+  display: inline-block;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 28px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+}
+.rank-1 { background: var(--yellow); color: #333; }
+.rank-2 { background: #b0b0b0; color: #333; }
+.rank-3 { background: #cd7f32; color: #fff; }
+.rank-other { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.7); }
+
+.pokemon-mini { display: flex; align-items: center; gap: 8px; }
+.pokemon-mini img { width: 40px; height: 40px; image-rendering: pixelated; }
+
+/* CHAMPION */
+.champion-display {
+  text-align: center;
+  padding: 40px 20px;
+  animation: championReveal 1s ease;
+}
+@keyframes championReveal {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(1); }
+}
+.champion-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: clamp(10px, 3vw, 20px);
+  color: var(--yellow);
+  text-shadow: 3px 3px 0 var(--orange);
+  margin-bottom: 20px;
+}
+.champion-sprite {
+  width: 200px;
+  height: 200px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 0 30px rgba(255,214,10,0.6));
+  animation: championFloat 3s ease-in-out infinite;
+}
+@keyframes championFloat {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.champion-name { font-family: 'Press Start 2P', monospace; font-size: 18px; color: var(--white); margin: 15px 0 8px; }
+.champion-pokemon { font-size: 16px; color: rgba(255,255,255,0.8); font-weight: 700; }
+
+/* Confetti */
+.confetti-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 999; }
+.confetti-piece {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: -20px;
+  animation: confettiFall linear forwards;
+}
+@keyframes confettiFall {
+  to { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+}
+
+/* STATUS */
+.status-msg {
+  text-align: center;
+  padding: 15px;
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+}
+
+/* MATCH COUNTER */
+.match-counter {
+  text-align: center;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 10px;
+}
+
+/* Progress bar */
+.progress-bar-wrap { background: rgba(0,0,0,0.3); border-radius: 10px; height: 8px; margin: 10px 0; overflow: hidden; }
+.progress-bar-fill { height: 100%; background: linear-gradient(90deg, var(--red), var(--yellow)); border-radius: 10px; transition: width 0.5s; }
+
+.final-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--yellow), var(--orange));
+  color: #1a1a1a;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.btn-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
+
+.loading-overlay {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none; align-items: center; justify-content: center;
+  z-index: 100; flex-direction: column; gap: 20px;
+}
+.loading-overlay.active { display: flex; }
+.pokeball-spin {
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, var(--red) 50%, var(--white) 50%);
+  border: 4px solid #333;
+  position: relative;
+  animation: spin 1s linear infinite;
+}
+.pokeball-spin::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 0; right: 0;
+  height: 4px;
+  background: #333;
+  transform: translateY(-50%);
+}
+.pokeball-spin::after {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 4px solid #333;
+  transform: translate(-50%, -50%);
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.loading-text { font-family: 'Press Start 2P', monospace; font-size: 11px; color: var(--yellow); animation: blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* MISS ANIMATION */
+.fighter.miss .fighter-sprite { animation: missWobble 0.6s ease; }
+@keyframes missWobble {
+  0%   { transform: translateX(0) rotate(0deg); }
+  15%  { transform: translateX(-12px) rotate(-8deg); }
+  30%  { transform: translateX(10px) rotate(6deg); }
+  45%  { transform: translateX(-8px) rotate(-4deg); }
+  60%  { transform: translateX(6px) rotate(3deg); }
+  75%  { transform: translateX(-4px) rotate(-2deg); }
+  100% { transform: translateX(0) rotate(0deg); }
+}
+.fighter-2.miss .fighter-sprite { animation: missWobble2 0.6s ease; }
+@keyframes missWobble2 {
+  0%   { transform: scaleX(-1) translateX(0) rotate(0deg); }
+  15%  { transform: scaleX(-1) translateX(-12px) rotate(-8deg); }
+  30%  { transform: scaleX(-1) translateX(10px) rotate(6deg); }
+  45%  { transform: scaleX(-1) translateX(-8px) rotate(-4deg); }
+  100% { transform: scaleX(-1) translateX(0) rotate(0deg); }
+}
+
+/* FAINT ANIMATION */
+.fighter.fainted .fighter-sprite { animation: faintFall 0.9s ease forwards; }
+@keyframes faintFall {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+  30%  { transform: translateY(-15px) rotate(-20deg); opacity: 1; }
+  60%  { transform: translateY(10px) rotate(40deg); opacity: 0.7; }
+  100% { transform: translateY(50px) rotate(90deg); opacity: 0; }
+}
+.fighter-2.fainted .fighter-sprite { animation: faintFall2 0.9s ease forwards; }
+@keyframes faintFall2 {
+  0%   { transform: scaleX(-1) translateY(0) rotate(0deg); opacity: 1; }
+  30%  { transform: scaleX(-1) translateY(-15px) rotate(20deg); opacity: 1; }
+  60%  { transform: scaleX(-1) translateY(10px) rotate(-40deg); opacity: 0.7; }
+  100% { transform: scaleX(-1) translateY(50px) rotate(-90deg); opacity: 0; }
+}
+
+/* POKEMON CARD MODAL */
+.modal-overlay {
+  position: fixed; top:0; left:0; width:100%; height:100%;
+  background: rgba(0,0,0,0.75);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 200;
+  animation: fadeIn 0.2s ease;
+}
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+.pokemon-modal {
+  background: linear-gradient(135deg, #1a1a3e, #0f2040);
+  border: 2px solid var(--yellow);
+  border-radius: 24px;
+  padding: 30px;
+  max-width: 380px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 0 60px rgba(255,214,10,0.3);
+  animation: modalIn 0.3s cubic-bezier(0.34,1.56,0.64,1);
+  position: relative;
+}
+@keyframes modalIn { from{transform:scale(0.6);opacity:0} to{transform:scale(1);opacity:1} }
+.modal-close {
+  position: absolute; top: 12px; right: 16px;
+  background: none; border: none; color: rgba(255,255,255,0.6);
+  font-size: 22px; cursor: pointer; line-height: 1;
+  transition: color 0.2s;
+}
+.modal-close:hover { color: var(--red); }
+.modal-sprite {
+  width: 140px; height: 140px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 0 20px rgba(255,214,10,0.5));
+  animation: modalFloat 3s ease-in-out infinite;
+}
+@keyframes modalFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+.modal-name { font-family:'Press Start 2P',monospace; font-size:14px; color:var(--yellow); margin:12px 0 6px; }
+.modal-trainer { font-size:12px; color:rgba(255,255,255,0.6); margin-bottom:12px; }
+.modal-types { display:flex; gap:6px; justify-content:center; margin-bottom:16px; flex-wrap:wrap; }
+.modal-stats { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:16px; }
+.stat-row {
+  background: rgba(255,255,255,0.07);
+  border-radius:10px; padding:8px 12px;
+  display:flex; justify-content:space-between; align-items:center;
+}
+.stat-label { font-size:10px; color:rgba(255,255,255,0.6); font-weight:700; }
+.stat-value { font-family:'Press Start 2P',monospace; font-size:10px; color:var(--white); }
+.stat-bar-wrap { grid-column: 1/-1; }
+.stat-full-row {
+  display:flex; align-items:center; gap:8px;
+  background: rgba(255,255,255,0.05); border-radius:8px; padding:6px 10px;
+  margin-bottom:4px;
+}
+.stat-full-label { font-size:10px; color:rgba(255,255,255,0.6); font-weight:700; width:90px; text-align:left; }
+.stat-mini-bar { flex:1; height:8px; background:rgba(0,0,0,0.4); border-radius:4px; overflow:hidden; }
+.stat-mini-fill { height:100%; border-radius:4px; transition: width 0.8s ease; }
+.stat-full-val { font-size:11px; font-weight:900; color:var(--white); width:30px; text-align:right; }
+.modal-moves { text-align:left; }
+.modal-moves-title { font-size:11px; color:rgba(255,255,255,0.5); font-weight:700; margin-bottom:8px; }
+.move-chip {
+  display:inline-block; padding:4px 10px; border-radius:20px; font-size:10px;
+  font-weight:700; margin:3px; border:1px solid rgba(255,255,255,0.15);
+  background:rgba(255,255,255,0.08);
+}
+
+/* Clickable assigned card */
+.assigned-card { cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; }
+.assigned-card:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 8px 24px rgba(255,214,10,0.25); border-color: var(--yellow); }
+
+.btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+.speed-row { display: flex; gap: 6px; justify-content: flex-end; margin-top: 10px; }
+.speed-btn {
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: var(--white);
+  border-radius: 8px; padding: 4px 10px; font-family: 'Press Start 2P', monospace; font-size: 9px; cursor: pointer;
+}
+.speed-btn.active { background: var(--yellow); color: #1a1a1a; border-color: var(--yellow); }
+.table-wrap { overflow-x: auto; }
+
+@media (max-width: 640px) {
+  .container { padding: 10px; }
+  .panel { padding: 16px; border-radius: 14px; }
+  .battle-arena { padding: 40px 10px 14px; min-height: 0; }
+  .battle-fighters { gap: 6px; }
+  .fighter-sprite-wrap, .fighter-sprite { width: 84px; height: 84px; }
+  .fighter-name { font-size: 8px; }
+  .vs-badge { font-size: 14px; }
+  .log-entry { font-size: 12px; }
+  .standings-table th, .standings-table td { padding: 8px 6px; font-size: 12px; }
+  .btn { padding: 12px 16px; font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo, .vs-badge, .champion-sprite, .modal-sprite { animation: none; }
+}
+
+/* Champion panel with standings */
+.champion-standings { margin-top: 20px; }
+
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="loading-overlay" id="loading">
+  <div class="pokeball-spin"></div>
+  <div class="loading-text" id="loading-text">Загрузка...</div>
+</div>
+<div class="confetti-container" id="confetti"></div>
+
+<div class="container">
+  <div class="header">
+    <div class="logo">⚡ PokeBOX by GoROBO ⚡</div>
+    <div class="subtitle">Добро пожаловать в арену!</div>
+  </div>
+
+  <!-- SETUP PANEL -->
+  <div class="panel active" id="setup-panel">
+    <div class="panel-title">🎓 Введите имена тренеров</div>
+    <div class="trainer-inputs" id="trainer-inputs">
+      <div class="trainer-row">
+        <div class="trainer-num">1</div>
+        <input class="trainer-input" type="text" placeholder="Имя тренера 1..." maxlength="20">
+      </div>
+      <div class="trainer-row">
+        <div class="trainer-num">2</div>
+        <input class="trainer-input" type="text" placeholder="Имя тренера 2..." maxlength="20">
+      </div>
+    </div>
+    <button class="add-trainer-btn" id="add-trainer-btn" onclick="addTrainer()">+ Добавить тренера (макс. 10)</button>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="start-btn" onclick="startTournament()">🚀 Начать турнир!</button>
+    </div>
+  </div>
+
+  <!-- ROULETTE PANEL -->
+  <div class="panel" id="roulette-panel">
+    <div class="panel-title">🎰 Получение покемона</div>
+    <div id="current-trainer-label" class="roulette-trainer-name">Тренер: <span id="roulette-trainer-name">...</span></div>
+
+    <div class="roulette-viewport">
+      <div class="roulette-indicator"></div>
+      <div class="roulette-strip" id="roulette-strip"></div>
+    </div>
+
+    <div id="roulette-result" style="text-align:center; margin-top:15px; min-height:80px;"></div>
+    <div id="assigned-list" class="assigned-list"></div>
+
+    <div class="btn-row" id="roulette-btn-row" style="display:none">
+      <button class="btn btn-green" onclick="startTournamentPhase()">⚔️ Начать турнир!</button>
+    </div>
+  </div>
+
+  <!-- TOURNAMENT PANEL -->
+  <div class="panel" id="tournament-panel">
+    <div class="panel-title">🏆 Турнирная таблица</div>
+
+    <div class="match-counter" id="match-counter"></div>
+    <div class="progress-bar-wrap"><div class="progress-bar-fill" id="progress-bar" style="width:0%"></div></div>
+
+    <!-- Battle Arena -->
+    <div class="battle-arena" id="battle-arena" style="display:none">
+      <div class="terrain-label" id="terrain-label" style="display:none">Местность: ...</div>
+      <div id="final-badge-wrap" style="text-align:center; margin-bottom:10px; display:none">
+        <div class="final-badge">🏆 ФИНАЛЬНЫЙ БОЙ 🏆</div>
+      </div>
+      <div class="battle-fighters">
+        <div class="fighter fighter-1" id="fighter1">
+          <div class="fighter-trainer" id="f1-trainer">Тренер 1</div>
+          <div class="fighter-name" id="f1-name">Покемон</div>
+          <div class="fighter-sprite-wrap">
+            <img class="fighter-sprite" id="f1-sprite" src="" alt="">
+          </div>
+          <div class="hp-bar-wrap">
+            <div class="hp-label"><span>HP</span><span id="f1-hp-text">100%</span></div>
+            <div class="hp-bar"><div class="hp-fill hp-high" id="f1-hp" style="width:100%"></div></div>
+          </div>
+          <div class="pokemon-types" id="f1-types"></div>
+        </div>
+
+        <div class="vs-badge">VS</div>
+
+        <div class="fighter fighter-2" id="fighter2">
+          <div class="fighter-trainer" id="f2-trainer">Тренер 2</div>
+          <div class="fighter-name" id="f2-name">Покемон</div>
+          <div class="fighter-sprite-wrap">
+            <img class="fighter-sprite" id="f2-sprite" src="" alt="">
+          </div>
+          <div class="hp-bar-wrap">
+            <div class="hp-label"><span>HP</span><span id="f2-hp-text">100%</span></div>
+            <div class="hp-bar"><div class="hp-fill hp-high" id="f2-hp" style="width:100%"></div></div>
+          </div>
+          <div class="pokemon-types" id="f2-types"></div>
+        </div>
+      </div>
+
+      <div class="battle-log" id="battle-log"></div>
+      <div class="speed-row">
+        <button class="speed-btn active" data-speed="1" onclick="setSpeed(1)">x1</button>
+        <button class="speed-btn" data-speed="2" onclick="setSpeed(2)">x2</button>
+        <button class="speed-btn" data-speed="4" onclick="setSpeed(4)">x4</button>
+        <button class="speed-btn" onclick="skipBattle()">⏭ Итог</button>
+      </div>
+    </div>
+
+    <div class="status-msg" id="status-msg">Готов к бою!</div>
+
+    <div class="btn-row">
+      <button class="btn btn-primary" id="next-battle-btn" onclick="runNextBattle()">⚔️ Следующий бой!</button>
+      <button class="btn btn-gold" id="final-btn" onclick="runFinal()" style="display:none">🏆 ФИНАЛ!</button>
+    </div>
+
+    <div class="panel-title" style="margin-top: 30px; margin-bottom: 10px;">📊 Турнирная таблица</div>
+    <div class="table-wrap">
+    <table class="standings-table" id="standings-table">
+      <thead><tr><th>#</th><th>Тренер</th><th>Покемон</th><th>Победы</th><th>Поражения</th></tr></thead>
+      <tbody id="standings-body"></tbody>
+    </table>
+    </div>
+  </div>
+
+  <!-- CHAMPION PANEL -->
+  <div class="panel" id="champion-panel">
+    <div class="champion-display">
+      <div class="champion-title">🏆 ПОБЕДИТЕЛЬ ТУРНИРА 🏆</div>
+      <img class="champion-sprite" id="champion-sprite" src="" alt="">
+      <div class="champion-name" id="champion-name">...</div>
+      <div class="champion-pokemon" id="champion-pokemon">...</div>
+    </div>
+    <div class="champion-standings">
+      <div class="panel-title" style="margin-bottom:10px;">📊 Итоговая таблица</div>
+      <div class="table-wrap">
+      <table class="standings-table" id="champion-standings-table">
+        <thead><tr><th>#</th><th>Тренер</th><th>Покемон</th><th>Победы</th><th>Поражения</th></tr></thead>
+        <tbody id="champion-standings-body"></tbody>
+      </table>
+      </div>
+    </div>
+    <div class="btn-row" style="margin-top:24px;">
+      <button class="btn btn-primary" onclick="location.reload()">🔄 Новый турнир</button>
+    </div>
+  </div>
+
+  <!-- POKEMON MODAL -->
+  <div id="pokemon-modal" style="display:none"></div>
+
+<script>
+// STATE
+let trainerCount = 2;
+let totalTrainers = 0;
+let starting = false;
+const SPRITE_URL = id => `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`;
+
+function esc(v) {
+  return String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+// fetch JSON; ошибки сервера показываются пользователю
+async function api(url, body) {
+  const opts = body === undefined ? {} : {
+    method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)
+  };
+  let res, data;
+  try {
+    res = await fetch(url, opts);
+    data = await res.json();
+  } catch (e) {
+    throw new Error('Ошибка соединения с сервером!');
+  }
+  if (!res.ok || data.error) throw new Error(data.error || `Ошибка сервера (${res.status})`);
+  return data;
+}
+
+function typeBadges(types) {
+  return (types || []).map(t => `<span class="type-badge type-${esc(t)}">${esc(translateType(t))}</span>`).join('');
+}
+
+// SETUP
+function addTrainer() {
+  if (trainerCount >= 10) return;
+  trainerCount++;
+  const row = document.createElement('div');
+  row.className = 'trainer-row';
+  row.innerHTML = `
+    <div class="trainer-num">${trainerCount}</div>
+    <input class="trainer-input" type="text" placeholder="Имя тренера ${trainerCount}..." maxlength="20">
+  `;
+  document.getElementById('trainer-inputs').appendChild(row);
+  if (trainerCount >= 10) document.getElementById('add-trainer-btn').style.display = 'none';
+}
+
+async function startTournament() {
+  if (starting) return;
+  const inputs = document.querySelectorAll('.trainer-input');
+  const names = Array.from(inputs).map(i => i.value.trim()).filter(n => n);
+  if (names.length < 2) { alert('Введите минимум 2 имени тренера!'); return; }
+  if (new Set(names.map(n => n.toLowerCase())).size !== names.length) { alert('Имена тренеров должны быть разными!'); return; }
+
+  starting = true;
+  document.getElementById('start-btn').disabled = true;
+  showLoading('Подготовка турнира...');
+  try {
+    const data = await api('/start_tournament', {names});
+    totalTrainers = data.count;
+    showPanel('roulette-panel');
+    startRoulette();
+  } catch (e) {
+    alert(e.message);
+    starting = false;
+    document.getElementById('start-btn').disabled = false;
+  } finally {
+    hideLoading();
+  }
+}
+
+// ROULETTE
+function startRoulette() {
+  document.getElementById('assigned-list').innerHTML = '';
+  runRouletteForTrainer(0);
+}
+
+function runRouletteForTrainer(index) {
+  if (index >= totalTrainers) {
+    document.getElementById('roulette-btn-row').style.display = 'flex';
+    document.getElementById('roulette-result').innerHTML = `<div class="status-msg" style="color: var(--yellow); font-family: 'Press Start 2P', monospace; font-size: 12px;">✅ Все покемоны назначены!</div>`;
+    return;
+  }
+
+  document.getElementById('roulette-result').innerHTML = '';
+
+  api('/get_roulette_data', {trainer_index: index})
+    .then(data => animateRoulette(index, data.reel, data.final_id))
+    .catch(e => alert(e.message));
+}
+
+function animateRoulette(trainerIndex, reel, finalId) {
+  showLoading(`Назначение покемона...`);
+
+  api('/confirm_pokemon', {trainer_index: trainerIndex})
+  .then(data => {
+    hideLoading();
+
+    const trainerName = data.trainer;
+    document.getElementById('roulette-trainer-name').textContent = trainerName;
+    document.getElementById('roulette-result').innerHTML = '';
+
+    const CARD_W = 130; // card width (120) + gap (10)
+    const viewport = document.querySelector('.roulette-viewport');
+    const viewW = viewport.offsetWidth;
+    const visibleCount = Math.ceil(viewW / CARD_W) + 2;
+
+    // Filler pool — exclude winner so it only appears once
+    const fillerPool = reel.filter(item => item.id !== finalId);
+
+    // Build a very long strip:
+    // [leftPad] + [long filler scroll] + [winner in the middle] + [rightPad]
+    // Winner is buried at position ~(leftPad + scrollLen) so it's not visible at start
+    const leftPadCount  = visibleCount + 2;          // cards visible before scroll starts
+    const scrollLen     = 22;                         // how many filler cards scroll past
+    const rightPadCount = visibleCount + 2;           // cards after winner (never seen)
+    const winnerIndex   = leftPadCount + scrollLen;   // 0-based index of winner card
+
+    const allCards = [];
+
+    const makeCard = (item, isWinner) => ({
+      id:       item.id,
+      sprite:   item.sprite || SPRITE_URL(item.id),
+      name_ru:  isWinner ? data.pokemon.name_ru : (item.name_ru || `Покемон #${item.id}`),
+      isWinner
+    });
+
+    // Left padding
+    for (let i = 0; i < leftPadCount; i++)
+      allCards.push(makeCard(fillerPool[i % fillerPool.length], false));
+
+    // Scroll section (filler only — winner NOT here yet)
+    for (let i = 0; i < scrollLen; i++)
+      allCards.push(makeCard(fillerPool[(leftPadCount + i) % fillerPool.length], false));
+
+    // Winner card exactly once
+    allCards.push(makeCard({ id: finalId, sprite: data.pokemon.sprite, name_ru: data.pokemon.name_ru }, true));
+
+    // Right padding (never reached visually)
+    for (let i = 0; i < rightPadCount; i++)
+      allCards.push(makeCard(fillerPool[(leftPadCount + scrollLen + 1 + i) % fillerPool.length], false));
+
+    // Build DOM
+    const strip = document.getElementById('roulette-strip');
+    strip.style.transition = 'none';
+    strip.innerHTML = '';
+    strip.innerHTML = allCards.map(item => `
+      <div class="roulette-card">
+        <img src="${esc(item.sprite)}" alt="" decoding="async">
+        <div class="roulette-card-name">${esc(item.name_ru)}</div>
+      </div>`).join('');
+
+    // Start position: strip starts so leftPad cards fill the viewport left side,
+    // meaning the first visible card is index 0 → translateX(0) shows cards 0..N
+    // We want scroll to START with cards filling the screen normally
+    const startX = 0;
+    strip.style.transform = `translateX(${startX}px)`;
+
+    // Target position: winner card is perfectly centered
+    // Center of viewport = viewW/2, center of winner card = winnerIndex*CARD_W + CARD_W/2
+    const targetX = -(winnerIndex * CARD_W + CARD_W / 2 - viewW / 2);
+
+    // JS-driven easing animation (so winner is never visible at start or end of strip)
+    const DURATION = 4200; // ms
+    let startTime = null;
+    let rafId = null;
+
+    // Custom easing: fast start, strong deceleration at end
+    function easeOut(t) {
+      // Quintic ease-out: very fast then very slow
+      return 1 - Math.pow(1 - t, 5);
+    }
+
+    function tick(timestamp) {
+      if (!startTime) startTime = timestamp;
+      const elapsed = timestamp - startTime;
+      const t = Math.min(elapsed / DURATION, 1);
+      const eased = easeOut(t);
+      const currentX = startX + (targetX - startX) * eased;
+      strip.style.transform = `translateX(${currentX}px)`;
+
+      if (t < 1) {
+        rafId = requestAnimationFrame(tick);
+      } else {
+        // Animation done — snap to exact center
+        strip.style.transform = `translateX(${targetX}px)`;
+        onRouletteFinished(data, trainerName, trainerIndex);
+      }
+    }
+
+    // Small delay before spin starts so user can see the strip
+    setTimeout(() => requestAnimationFrame(tick), 300);
+
+  }).catch(e => { hideLoading(); alert(e.message); });
+}
+
+function onRouletteFinished(data, trainerName, trainerIndex) {
+  // Reveal result below roulette
+  document.getElementById('roulette-result').innerHTML = `
+    <div style="animation: cardIn 0.5s ease; text-align:center; padding: 10px 0;">
+      <div style="font-family:'Press Start 2P',monospace; font-size:10px; color:rgba(255,255,255,0.7); margin-bottom:8px;">${esc(trainerName)} получает...</div>
+      <img src="${esc(data.pokemon.sprite)}" alt="" style="width:100px;height:100px;image-rendering:pixelated;filter:drop-shadow(0 0 20px rgba(255,214,10,0.7))">
+      <div style="font-family:'Press Start 2P',monospace; font-size:14px; color:var(--yellow); margin-top:8px;">${esc(data.pokemon.name_ru)}!</div>
+    </div>
+  `;
+
+  // Add card to assigned list — clickable to show pokemon details
+  const assignedList = document.getElementById('assigned-list');
+  const card = document.createElement('div');
+  card.className = 'assigned-card';
+  card.title = 'Нажми для просмотра характеристик';
+  card.innerHTML = `
+    <img src="${esc(data.pokemon.sprite)}" alt="${esc(data.pokemon.name_ru)}">
+    <div class="assigned-trainer-name">${esc(trainerName)}</div>
+    <div class="assigned-pokemon-name">${esc(data.pokemon.name_ru)}</div>
+    <div class="pokemon-types">${typeBadges(data.pokemon.types)}</div>
+    <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:6px;">👆 нажми для деталей</div>
+  `;
+  card.addEventListener('click', () => showPokemonModal(data.pokemon, trainerName));
+  assignedList.appendChild(card);
+
+  // Advance to next trainer
+  setTimeout(() => {
+    if (data.all_assigned) {
+      document.getElementById('roulette-btn-row').style.display = 'flex';
+      document.getElementById('roulette-result').innerHTML = `<div class="status-msg" style="color:var(--yellow);font-family:'Press Start 2P',monospace;font-size:11px;">✅ Все покемоны назначены!</div>`;
+    } else {
+      runRouletteForTrainer(trainerIndex + 1);
+    }
+  }, 1800);
+}
+
+function startTournamentPhase() {
+  showPanel('tournament-panel');
+  refreshStandings();
+}
+
+// BATTLE
+let battleData = null;
+let logPlayIndex = 0;
+let logTimer = null;
+let playSpeed = 1;
+let skipRequested = false;
+const LOG_STEP_MS = 1300;
+
+function setSpeed(x) {
+  playSpeed = x;
+  document.querySelectorAll('.speed-btn[data-speed]').forEach(b => b.classList.toggle('active', +b.dataset.speed === x));
+}
+function skipBattle() { skipRequested = true; }
+
+function runNextBattle(isFinal = false) {
+  document.getElementById('next-battle-btn').disabled = true;
+  document.getElementById('battle-arena').style.display = 'block';
+  document.getElementById('battle-log').innerHTML = '';
+  document.getElementById('final-badge-wrap').style.display = isFinal ? 'block' : 'none';
+
+  showLoading('Симуляция боя...');
+
+  api('/simulate_battle', {is_final: isFinal}).then(data => {
+    hideLoading();
+    battleData = data;
+    setupBattleArena(data);
+    playBattleLog(data.log, () => afterBattle(data));
+  }).catch(e => {
+    hideLoading();
+    alert(e.message);
+    document.getElementById('next-battle-btn').disabled = false;
+    if (isFinal) document.getElementById('final-btn').style.display = 'inline-block';
+  });
+}
+
+function runFinal() {
+  document.getElementById('final-btn').style.display = 'none';
+  runNextBattle(true);
+}
+
+function setupBattleArena(data) {
+  const p1 = data.pokemon1, p2 = data.pokemon2;
+
+  // Terrain styling + label
+  const arena = document.getElementById('battle-arena');
+  const terrainLabel = document.getElementById('terrain-label');
+  const terrainId = data?.terrain?.id;
+  const terrainName = data?.terrain?.name_ru;
+  arena.className = 'battle-arena' + (terrainId ? ' has-terrain' : '');
+  if (terrainId) {
+    arena.style.backgroundImage = `url('/terrains/${encodeURIComponent(terrainId)}.webp')`;
+  } else {
+    arena.style.backgroundImage = '';
+  }
+  if (terrainId && terrainName) {
+    terrainLabel.style.display = 'inline-block';
+    const idxText = data.match_idx ? `Матч ${data.match_idx}: ` : '';
+    terrainLabel.textContent = `${idxText}Местность: ${terrainName}`;
+  } else {
+    terrainLabel.style.display = 'none';
+  }
+
+  document.getElementById('f1-trainer').textContent = data.trainer1;
+  document.getElementById('f2-trainer').textContent = data.trainer2;
+  document.getElementById('f1-name').textContent = p1.name_ru;
+  document.getElementById('f2-name').textContent = p2.name_ru;
+  document.getElementById('f1-sprite').src = p1.sprite;
+  document.getElementById('f2-sprite').src = p2.sprite;
+  document.getElementById('f1-hp').style.width = '100%';
+  document.getElementById('f2-hp').style.width = '100%';
+  document.getElementById('f1-hp').className = 'hp-fill hp-high';
+  document.getElementById('f2-hp').className = 'hp-fill hp-high';
+  document.getElementById('f1-hp-text').textContent = '100%';
+  document.getElementById('f2-hp-text').textContent = '100%';
+  document.getElementById('f1-types').innerHTML = typeBadges(p1.types);
+  document.getElementById('f2-types').innerHTML = typeBadges(p2.types);
+
+  document.getElementById('fighter1').className = 'fighter fighter-1';
+  document.getElementById('fighter2').className = 'fighter fighter-2';
+}
+
+function playBattleLog(log, onDone) {
+  clearTimeout(logTimer);
+  logPlayIndex = 0;
+  skipRequested = false;
+  const logEl = document.getElementById('battle-log');
+
+  const appendEntry = (entry) => {
+    const div = document.createElement('div');
+    div.className = `log-entry log-${entry.event || 'attack'}`;
+    div.textContent = entry.message;
+    logEl.appendChild(div);
+  };
+
+  const step = () => {
+    if (skipRequested) {
+      // Показать оставшиеся записи без анимации
+      for (; logPlayIndex < log.length; logPlayIndex++) appendEntry(log[logPlayIndex]);
+      const last = log[log.length - 1];
+      updateHP(1, last.hp1_pct);
+      updateHP(2, last.hp2_pct);
+      if (last.hp1_pct <= 0) triggerFaintAnim(1);
+      if (last.hp2_pct <= 0) triggerFaintAnim(2);
+      logEl.scrollTop = logEl.scrollHeight;
+      onDone();
+      return;
+    }
+    if (logPlayIndex >= log.length) { onDone(); return; }
+
+    const entry = log[logPlayIndex];
+    updateHP(1, entry.hp1_pct);
+    updateHP(2, entry.hp2_pct);
+
+    const att = entry.attacker;
+    if (att && (entry.event === 'attack' || entry.event === 'critical')) triggerAttackAnim(att);
+    else if (att && entry.event === 'miss') triggerMissAnim(att);
+    else if (att && entry.event === 'faint') triggerFaintAnim(3 - att);
+
+    appendEntry(entry);
+    logEl.scrollTop = logEl.scrollHeight;
+    logPlayIndex++;
+    logTimer = setTimeout(step, LOG_STEP_MS / playSpeed);
+  };
+  logTimer = setTimeout(step, 300);
+}
+
+function updateHP(side, pct) {
+  const fill = document.getElementById(`f${side}-hp`);
+  const text = document.getElementById(`f${side}-hp-text`);
+  pct = Math.max(0, pct);
+  fill.style.width = pct + '%';
+  text.textContent = Math.round(pct) + '%';
+  fill.className = 'hp-fill ' + (pct > 50 ? 'hp-high' : pct > 20 ? 'hp-mid' : 'hp-low');
+}
+
+function triggerAttackAnim(attacker) {
+  const f1 = document.getElementById('fighter1');
+  const f2 = document.getElementById('fighter2');
+  const att = attacker === 1 ? f1 : f2;
+  const def = attacker === 1 ? f2 : f1;
+
+  att.classList.remove('attacking', 'miss', 'fainted');
+  def.classList.remove('hit', 'miss', 'fainted');
+  void att.offsetWidth;
+  att.classList.add('attacking');
+
+  setTimeout(() => {
+    def.classList.add('hit');
+    setTimeout(() => { def.classList.remove('hit'); att.classList.remove('attacking'); }, 400);
+  }, 200);
+}
+
+function triggerMissAnim(attackerSide) {
+  const el = document.getElementById(`fighter${attackerSide}`);
+  el.classList.remove('miss');
+  void el.offsetWidth;
+  el.classList.add('miss');
+  setTimeout(() => el.classList.remove('miss'), 700);
+}
+
+function triggerFaintAnim(side) {
+  const el = document.getElementById(`fighter${side}`);
+  el.classList.remove('fainted');
+  void el.offsetWidth;
+  el.classList.add('fainted');
+}
+
+function afterBattle(data) {
+  document.getElementById('status-msg').textContent = `🏆 Победитель: ${data.winner}!`;
+  refreshStandings();
+
+  if (data.phase === 'done' && data.champion) {
+    setTimeout(() => showChampion(data), 2000 / playSpeed);
+    return;
+  }
+
+  if (data.phase === 'final') {
+    document.getElementById('next-battle-btn').style.display = 'none';
+    document.getElementById('final-btn').style.display = 'inline-block';
+    document.getElementById('status-msg').textContent = `🏆 Победитель группового этапа: ${data.winner}! Готов к финалу?`;
+  } else {
+    document.getElementById('next-battle-btn').disabled = false;
+    document.getElementById('next-battle-btn').textContent = '⚔️ Следующий бой!';
+  }
+}
+
+function standingsRows(standings) {
+  return standings.map((s, i) => `
+    <tr>
+      <td><span class="rank-badge rank-${i < 3 ? i+1 : 'other'}">${i+1}</span></td>
+      <td><strong>${esc(s.name)}</strong></td>
+      <td><div class="pokemon-mini"><img src="${esc(s.sprite)}" alt="${esc(s.pokemon)}"><span>${esc(s.pokemon)}</span></div></td>
+      <td><span style="color:var(--green);font-weight:900;">${s.wins}</span></td>
+      <td><span style="color:var(--red);font-weight:900;">${s.losses}</span></td>
+    </tr>`).join('');
+}
+
+function renderStandings(data) {
+  if (!data.standings) return;
+  const done = data.matches_done || 0;
+  const total = data.matches_total || 1;
+  document.getElementById('match-counter').textContent = `Матч ${done} из ${total}`;
+  document.getElementById('progress-bar').style.width = ((done / total) * 100) + '%';
+  document.getElementById('standings-body').innerHTML = standingsRows(data.standings);
+
+  if (data.all_done && data.phase !== 'done') {
+    document.getElementById('next-battle-btn').style.display = 'none';
+    document.getElementById('final-btn').style.display = 'inline-block';
+  }
+}
+
+function refreshStandings() {
+  // После боя данные уже есть в ответе — лишний запрос не нужен
+  if (battleData && battleData.standings) {
+    renderStandings({...battleData, all_done: battleData.phase === 'final'});
+    return;
+  }
+  api('/tournament_status').then(renderStandings).catch(e => console.error(e));
+}
+
+function showChampion(data) {
+  const championStanding = battleData?.standings?.find(s => s.name === data.champion);
+  showPanel('champion-panel');
+
+  document.getElementById('champion-name').textContent = data.champion;
+  document.getElementById('champion-pokemon').textContent = championStanding ? `Покемон: ${championStanding.pokemon}` : '';
+  if (championStanding) {
+    document.getElementById('champion-sprite').src = championStanding.sprite;
+  }
+
+  // Fill final standings table
+  if (battleData?.standings) {
+    document.getElementById('champion-standings-body').innerHTML = standingsRows(battleData.standings);
+  }
+
+  spawnConfetti();
+}
+
+// POKEMON CARD MODAL
+function showPokemonModal(pokemon, trainerName) {
+  const statColor = (val) => {
+    if (val >= 100) return '#2dc653';
+    if (val >= 70)  return '#ffd60a';
+    if (val >= 45)  return '#ff6b2b';
+    return '#e63946';
+  };
+  const stats = [
+    { label: 'HP',     val: pokemon.hp },
+    { label: 'Атака',  val: pokemon.attack },
+    { label: 'Защита', val: pokemon.defense },
+    { label: 'Скорость', val: pokemon.speed },
+  ];
+  const moves = (pokemon.moves || []).slice(0, 4);
+  const moveName = (m) => m.name_ru || m.name.replace(/-/g,' ');
+
+  const modalEl = document.getElementById('pokemon-modal');
+  modalEl.style.display = 'flex';
+  modalEl.innerHTML = `
+    <div class="modal-overlay" onclick="closePokemonModal(event)">
+      <div class="pokemon-modal" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closePokemonModal()">✕</button>
+        <img class="modal-sprite" src="${esc(pokemon.sprite)}" alt="${esc(pokemon.name_ru)}">
+        <div class="modal-name">${esc(pokemon.name_ru)}</div>
+        <div class="modal-trainer">Тренер: ${esc(trainerName)}</div>
+        <div class="modal-types">${typeBadges(pokemon.types)}</div>
+        <div>
+          ${stats.map(s => `
+            <div class="stat-full-row">
+              <div class="stat-full-label">${s.label}</div>
+              <div class="stat-mini-bar"><div class="stat-mini-fill" style="width:${Math.min(100, s.val/2)}%;background:${statColor(s.val)}"></div></div>
+              <div class="stat-full-val">${s.val}</div>
+            </div>
+          `).join('')}
+        </div>
+        ${moves.length ? `
+        <div class="modal-moves" style="margin-top:14px;">
+          <div class="modal-moves-title">⚔️ АТАКИ:</div>
+          ${moves.map(m => `<span class="move-chip type-badge type-${esc(m.type||'normal')}">${esc(moveName(m))} <span style="opacity:0.7">(${m.power||'—'})</span></span>`).join('')}
+        </div>` : ''}
+      </div>
+    </div>
+  `;
+}
+
+function closePokemonModal(event) {
+  if (!event || event.target.classList.contains('modal-overlay')) {
+    document.getElementById('pokemon-modal').style.display = 'none';
+  }
+}
+
+// CONFETTI
+function spawnConfetti() {
+  const container = document.getElementById('confetti');
+  const colors = ['#ffd60a','#e63946','#2dc653','#457b9d','#ff6b2b','#7b2d8b','#fff'];
+
+  for (let i = 0; i < 80; i++) {
+    setTimeout(() => {
+      const piece = document.createElement('div');
+      piece.className = 'confetti-piece';
+      piece.style.left = Math.random() * 100 + 'vw';
+      piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+      piece.style.width = (Math.random() * 12 + 6) + 'px';
+      piece.style.height = (Math.random() * 12 + 6) + 'px';
+      piece.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+      piece.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      piece.style.animationDelay = '0s';
+      container.appendChild(piece);
+      setTimeout(() => piece.remove(), 6000);
+    }, i * 50);
+  }
+}
+
+// UTILS
+function showPanel(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function showLoading(text = 'Загрузка...') {
+  document.getElementById('loading-text').textContent = text;
+  document.getElementById('loading').classList.add('active');
+}
+
+function hideLoading() {
+  document.getElementById('loading').classList.remove('active');
+}
+
+function translateType(t) {
+  const map = {
+    normal:'Норм', fire:'Огонь', water:'Вода', electric:'Электро',
+    grass:'Трава', ice:'Лёд', fighting:'Борьба', poison:'Яд',
+    ground:'Земля', flying:'Полёт', psychic:'Психо', bug:'Жук',
+    rock:'Камень', ghost:'Призрак', dragon:'Дракон', dark:'Тьма',
+    steel:'Сталь', fairy:'Фея'
+  };
+  return map[t] || t;
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && document.getElementById('setup-panel').classList.contains('active')) {
+    startTournament();
+  } else if (e.key === 'Escape') {
+    closePokemonModal();
+  }
+});
+
+// Прогрев кэша браузера фонами арен, пока идёт рулетка
+['grassland','forest','cave','beach','mountain','city','volcano','icefield','dojo','powerplant','champion_arena']
+  .forEach(id => { const img = new Image(); img.src = `/terrains/${id}.webp`; });
+</script>
+</body>
+</html>

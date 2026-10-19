@@ -1,0 +1,39 @@
+{
+  "id": 377,
+  "name": "regirock",
+  "name_ru": "Regirock",
+  "types": [
+    "rock"
+  ],
+  "hp": 80,
+  "attack": 100,
+  "defense": 200,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "gravity",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "focus-blast",
+      "type": "fighting",
+      "power": 120,
+      "accuracy": 70
+    },
+    {
+      "name": "thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "rollout",
+      "type": "rock",
+      "power": 30,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/377.png"
+}

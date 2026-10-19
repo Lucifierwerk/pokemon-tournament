@@ -1,0 +1,40 @@
+{
+  "id": 468,
+  "name": "togekiss",
+  "name_ru": "Togekiss",
+  "types": [
+    "fairy",
+    "flying"
+  ],
+  "hp": 85,
+  "attack": 50,
+  "defense": 95,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "roost",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "yawn",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "follow-me",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/468.png"
+}

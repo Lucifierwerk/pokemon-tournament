@@ -1,0 +1,40 @@
+{
+  "id": 41,
+  "name": "zubat",
+  "name_ru": "Зубат",
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "hp": 40,
+  "attack": 45,
+  "defense": 35,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "torment",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "venoshock",
+      "type": "poison",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/41.png"
+}

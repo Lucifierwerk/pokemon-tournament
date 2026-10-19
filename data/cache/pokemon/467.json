@@ -1,0 +1,39 @@
+{
+  "id": 467,
+  "name": "magmortar",
+  "name_ru": "Magmortar",
+  "types": [
+    "fire"
+  ],
+  "hp": 75,
+  "attack": 95,
+  "defense": 67,
+  "speed": 83,
+  "moves": [
+    {
+      "name": "will-o-wisp",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "scary-face",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-slide",
+      "type": "rock",
+      "power": 75,
+      "accuracy": 90
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/467.png"
+}

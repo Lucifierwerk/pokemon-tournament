@@ -1,0 +1,6 @@
+{
+  "name": "earthquake",
+  "type": "ground",
+  "power": 100,
+  "accuracy": 100
+}

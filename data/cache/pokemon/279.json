@@ -1,0 +1,40 @@
+{
+  "id": 279,
+  "name": "pelipper",
+  "name_ru": "Pelipper",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "hp": 60,
+  "attack": 50,
+  "defense": 100,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "weather-ball",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "sky-drop",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "water-sport",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/279.png"
+}

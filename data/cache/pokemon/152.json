@@ -1,0 +1,39 @@
+{
+  "id": 152,
+  "name": "chikorita",
+  "name_ru": "Чикорита",
+  "types": [
+    "grass"
+  ],
+  "hp": 45,
+  "attack": 49,
+  "defense": 65,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "energy-ball",
+      "type": "grass",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "work-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/152.png"
+}

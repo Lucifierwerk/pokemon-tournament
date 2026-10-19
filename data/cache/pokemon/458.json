@@ -1,0 +1,40 @@
+{
+  "id": 458,
+  "name": "mantyke",
+  "name_ru": "Mantyke",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "hp": 45,
+  "attack": 20,
+  "defense": 50,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "tailwind",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/458.png"
+}

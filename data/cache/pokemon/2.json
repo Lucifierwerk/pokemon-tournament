@@ -1,0 +1,40 @@
+{
+  "id": 2,
+  "name": "ivysaur",
+  "name_ru": "Айвизавр",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 60,
+  "attack": 62,
+  "defense": 63,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "flash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "work-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png"
+}

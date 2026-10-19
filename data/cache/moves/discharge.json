@@ -1,0 +1,6 @@
+{
+  "name": "discharge",
+  "type": "electric",
+  "power": 80,
+  "accuracy": 100
+}

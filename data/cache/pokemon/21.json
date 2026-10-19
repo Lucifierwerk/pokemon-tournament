@@ -1,0 +1,40 @@
+{
+  "id": 21,
+  "name": "spearow",
+  "name_ru": "Спироу",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 40,
+  "attack": 60,
+  "defense": 30,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "ominous-wind",
+      "type": "ghost",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "fury-attack",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/21.png"
+}

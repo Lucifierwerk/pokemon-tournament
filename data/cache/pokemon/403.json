@@ -1,0 +1,39 @@
+{
+  "id": 403,
+  "name": "shinx",
+  "name_ru": "Shinx",
+  "types": [
+    "electric"
+  ],
+  "hp": 45,
+  "attack": 65,
+  "defense": 34,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "electro-ball",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "double-kick",
+      "type": "fighting",
+      "power": 30,
+      "accuracy": 100
+    },
+    {
+      "name": "tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "snarl",
+      "type": "dark",
+      "power": 55,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/403.png"
+}

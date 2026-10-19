@@ -1,0 +1,40 @@
+{
+  "id": 81,
+  "name": "magnemite",
+  "name_ru": "Мэгнемайт",
+  "types": [
+    "electric",
+    "steel"
+  ],
+  "hp": 25,
+  "attack": 35,
+  "defense": 70,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "iron-head",
+      "type": "steel",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "rollout",
+      "type": "rock",
+      "power": 30,
+      "accuracy": 90
+    },
+    {
+      "name": "thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/81.png"
+}

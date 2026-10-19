@@ -1,0 +1,6 @@
+{
+  "name": "volt-switch",
+  "type": "electric",
+  "power": 70,
+  "accuracy": 100
+}

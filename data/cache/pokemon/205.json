@@ -1,0 +1,40 @@
+{
+  "id": 205,
+  "name": "forretress",
+  "name_ru": "Фортресс",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "hp": 75,
+  "attack": 90,
+  "defense": 140,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "reversal",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "heavy-slam",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/205.png"
+}

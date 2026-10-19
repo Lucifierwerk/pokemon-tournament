@@ -1,0 +1,39 @@
+{
+  "id": 495,
+  "name": "snivy",
+  "name_ru": "Snivy",
+  "types": [
+    "grass"
+  ],
+  "hp": 45,
+  "attack": 45,
+  "defense": 55,
+  "speed": 63,
+  "moves": [
+    {
+      "name": "grassy-glide",
+      "type": "grass",
+      "power": 55,
+      "accuracy": 100
+    },
+    {
+      "name": "nature-power",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "solar-beam",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "torment",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/495.png"
+}

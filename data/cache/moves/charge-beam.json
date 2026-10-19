@@ -1,0 +1,6 @@
+{
+  "name": "charge-beam",
+  "type": "electric",
+  "power": 50,
+  "accuracy": 90
+}

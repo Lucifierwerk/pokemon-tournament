@@ -1,0 +1,40 @@
+{
+  "id": 170,
+  "name": "chinchou",
+  "name_ru": "Чинчоу",
+  "types": [
+    "water",
+    "electric"
+  ],
+  "hp": 75,
+  "attack": 38,
+  "defense": 38,
+  "speed": 67,
+  "moves": [
+    {
+      "name": "bounce",
+      "type": "flying",
+      "power": 85,
+      "accuracy": 85
+    },
+    {
+      "name": "hydro-pump",
+      "type": "water",
+      "power": 110,
+      "accuracy": 80
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "thunderbolt",
+      "type": "electric",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/170.png"
+}

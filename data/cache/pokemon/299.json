@@ -1,0 +1,39 @@
+{
+  "id": 299,
+  "name": "nosepass",
+  "name_ru": "Nosepass",
+  "types": [
+    "rock"
+  ],
+  "hp": 30,
+  "attack": 45,
+  "defense": 135,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "head-smash",
+      "type": "rock",
+      "power": 150,
+      "accuracy": 80
+    },
+    {
+      "name": "rock-slide",
+      "type": "rock",
+      "power": 75,
+      "accuracy": 90
+    },
+    {
+      "name": "lock-on",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/299.png"
+}

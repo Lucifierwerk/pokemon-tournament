@@ -1,0 +1,40 @@
+{
+  "id": 302,
+  "name": "sableye",
+  "name_ru": "Sableye",
+  "types": [
+    "dark",
+    "ghost"
+  ],
+  "hp": 50,
+  "attack": 75,
+  "defense": 75,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "feint",
+      "type": "normal",
+      "power": 30,
+      "accuracy": 100
+    },
+    {
+      "name": "thunder-punch",
+      "type": "electric",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "water-pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/302.png"
+}

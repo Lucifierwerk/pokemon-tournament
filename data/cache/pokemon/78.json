@@ -1,0 +1,39 @@
+{
+  "id": 78,
+  "name": "rapidash",
+  "name_ru": "Рэпидэш",
+  "types": [
+    "fire"
+  ],
+  "hp": 65,
+  "attack": 100,
+  "defense": 70,
+  "speed": 105,
+  "moves": [
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "horn-drill",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 30
+    },
+    {
+      "name": "heat-wave",
+      "type": "fire",
+      "power": 95,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/78.png"
+}

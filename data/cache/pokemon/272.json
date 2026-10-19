@@ -1,0 +1,40 @@
+{
+  "id": 272,
+  "name": "ludicolo",
+  "name_ru": "Ludicolo",
+  "types": [
+    "water",
+    "grass"
+  ],
+  "hp": 80,
+  "attack": 70,
+  "defense": 70,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "giga-drain",
+      "type": "grass",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "nature-power",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/272.png"
+}

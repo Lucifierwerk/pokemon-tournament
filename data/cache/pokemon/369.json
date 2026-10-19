@@ -1,0 +1,40 @@
+{
+  "id": 369,
+  "name": "relicanth",
+  "name_ru": "Relicanth",
+  "types": [
+    "water",
+    "rock"
+  ],
+  "hp": 100,
+  "attack": 90,
+  "defense": 130,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "flail",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "head-smash",
+      "type": "rock",
+      "power": 150,
+      "accuracy": 80
+    },
+    {
+      "name": "whirlpool",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/369.png"
+}

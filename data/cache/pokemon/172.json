@@ -1,0 +1,39 @@
+{
+  "id": 172,
+  "name": "pichu",
+  "name_ru": "Пичу",
+  "types": [
+    "electric"
+  ],
+  "hp": 20,
+  "attack": 40,
+  "defense": 15,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "defense-curl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "light-screen",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/172.png"
+}

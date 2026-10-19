@@ -1,0 +1,39 @@
+{
+  "id": 470,
+  "name": "leafeon",
+  "name_ru": "Leafeon",
+  "types": [
+    "grass"
+  ],
+  "hp": 65,
+  "attack": 110,
+  "defense": 130,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "magical-leaf",
+      "type": "grass",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "flash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/470.png"
+}

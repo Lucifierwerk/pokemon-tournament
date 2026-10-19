@@ -1,0 +1,40 @@
+{
+  "id": 251,
+  "name": "celebi",
+  "name_ru": "Селеби",
+  "types": [
+    "psychic",
+    "grass"
+  ],
+  "hp": 100,
+  "attack": 100,
+  "defense": 100,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "grass-knot",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "psycho-cut",
+      "type": "psychic",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/251.png"
+}

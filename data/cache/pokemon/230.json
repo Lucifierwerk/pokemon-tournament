@@ -1,0 +1,40 @@
+{
+  "id": 230,
+  "name": "kingdra",
+  "name_ru": "Кингдра",
+  "types": [
+    "water",
+    "dragon"
+  ],
+  "hp": 75,
+  "attack": 95,
+  "defense": 95,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "scary-face",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "liquidation",
+      "type": "water",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "waterfall",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "breaking-swipe",
+      "type": "dragon",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/230.png"
+}

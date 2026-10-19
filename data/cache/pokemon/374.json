@@ -1,0 +1,40 @@
+{
+  "id": 374,
+  "name": "beldum",
+  "name_ru": "Beldum",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "hp": 40,
+  "attack": 55,
+  "defense": 80,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "steel-beam",
+      "type": "steel",
+      "power": 140,
+      "accuracy": 95
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/374.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 341,
+  "name": "corphish",
+  "name_ru": "Corphish",
+  "types": [
+    "water"
+  ],
+  "hp": 43,
+  "attack": 80,
+  "defense": 65,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "taunt",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "dig",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "payback",
+      "type": "dark",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "trump-card",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/341.png"
+}

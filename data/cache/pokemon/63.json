@@ -1,0 +1,39 @@
+{
+  "id": 63,
+  "name": "abra",
+  "name_ru": "Абра",
+  "types": [
+    "psychic"
+  ],
+  "hp": 25,
+  "attack": 20,
+  "defense": 15,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "thunder-wave",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "barrier",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "psyshock",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/63.png"
+}

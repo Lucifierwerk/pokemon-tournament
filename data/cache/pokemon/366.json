@@ -1,0 +1,39 @@
+{
+  "id": 366,
+  "name": "clamperl",
+  "name_ru": "Clamperl",
+  "types": [
+    "water"
+  ],
+  "hp": 35,
+  "attack": 64,
+  "defense": 85,
+  "speed": 32,
+  "moves": [
+    {
+      "name": "shell-smash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "barrier",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "clamp",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "name": "mud-sport",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/366.png"
+}

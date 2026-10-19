@@ -1,0 +1,40 @@
+{
+  "id": 395,
+  "name": "empoleon",
+  "name_ru": "Empoleon",
+  "types": [
+    "water",
+    "steel"
+  ],
+  "hp": 84,
+  "attack": 86,
+  "defense": 88,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "chilling-water",
+      "type": "water",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "flip-turn",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/395.png"
+}

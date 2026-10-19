@@ -1,0 +1,40 @@
+{
+  "id": 391,
+  "name": "monferno",
+  "name_ru": "Monferno",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "hp": 64,
+  "attack": 78,
+  "defense": 52,
+  "speed": 81,
+  "moves": [
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "fake-out",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/391.png"
+}

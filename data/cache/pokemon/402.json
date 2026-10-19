@@ -1,0 +1,39 @@
+{
+  "id": 402,
+  "name": "kricketune",
+  "name_ru": "Kricketune",
+  "types": [
+    "bug"
+  ],
+  "hp": 77,
+  "attack": 85,
+  "defense": 51,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/402.png"
+}

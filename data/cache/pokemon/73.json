@@ -1,0 +1,40 @@
+{
+  "id": 73,
+  "name": "tentacruel",
+  "name_ru": "Тентакруэль",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "hp": 80,
+  "attack": 70,
+  "defense": 65,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "ice-beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/73.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 219,
+  "name": "magcargo",
+  "name_ru": "Мэгкарго",
+  "types": [
+    "fire",
+    "rock"
+  ],
+  "hp": 60,
+  "attack": 50,
+  "defense": 120,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "after-you",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bulldoze",
+      "type": "ground",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "infestation",
+      "type": "bug",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-slide",
+      "type": "rock",
+      "power": 75,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/219.png"
+}

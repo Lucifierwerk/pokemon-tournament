@@ -1,0 +1,40 @@
+{
+  "id": 357,
+  "name": "tropius",
+  "name_ru": "Tropius",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "hp": 99,
+  "attack": 68,
+  "defense": 83,
+  "speed": 51,
+  "moves": [
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "grass-knot",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/357.png"
+}

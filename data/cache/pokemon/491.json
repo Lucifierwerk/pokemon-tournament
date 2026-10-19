@@ -1,0 +1,39 @@
+{
+  "id": 491,
+  "name": "darkrai",
+  "name_ru": "Darkrai",
+  "types": [
+    "dark"
+  ],
+  "hp": 70,
+  "attack": 90,
+  "defense": 90,
+  "speed": 125,
+  "moves": [
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "snarl",
+      "type": "dark",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "knock-off",
+      "type": "dark",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/491.png"
+}

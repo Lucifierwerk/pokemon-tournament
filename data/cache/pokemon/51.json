@@ -1,0 +1,39 @@
+{
+  "id": 51,
+  "name": "dugtrio",
+  "name_ru": "Дагтрио",
+  "types": [
+    "ground"
+  ],
+  "hp": 35,
+  "attack": 100,
+  "defense": 50,
+  "speed": 120,
+  "moves": [
+    {
+      "name": "rock-blast",
+      "type": "rock",
+      "power": 25,
+      "accuracy": 90
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "smack-down",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/51.png"
+}

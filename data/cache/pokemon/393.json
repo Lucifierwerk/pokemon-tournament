@@ -1,0 +1,39 @@
+{
+  "id": 393,
+  "name": "piplup",
+  "name_ru": "Piplup",
+  "types": [
+    "water"
+  ],
+  "hp": 53,
+  "attack": 51,
+  "defense": 53,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "fury-attack",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85
+    },
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "snowscape",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "disarming-voice",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/393.png"
+}

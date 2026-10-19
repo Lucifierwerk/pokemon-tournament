@@ -1,0 +1,40 @@
+{
+  "id": 500,
+  "name": "emboar",
+  "name_ru": "Emboar",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "hp": 110,
+  "attack": 123,
+  "defense": 65,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "overheat",
+      "type": "fire",
+      "power": 130,
+      "accuracy": 90
+    },
+    {
+      "name": "rollout",
+      "type": "rock",
+      "power": 30,
+      "accuracy": 90
+    },
+    {
+      "name": "solar-beam",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "brick-break",
+      "type": "fighting",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/500.png"
+}

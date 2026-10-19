@@ -1,0 +1,39 @@
+{
+  "id": 417,
+  "name": "pachirisu",
+  "name_ru": "Pachirisu",
+  "types": [
+    "electric"
+  ],
+  "hp": 60,
+  "attack": 45,
+  "defense": 70,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "nuzzle",
+      "type": "electric",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "shock-wave",
+      "type": "electric",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "electro-ball",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/417.png"
+}

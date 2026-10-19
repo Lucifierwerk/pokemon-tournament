@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "name": "rattata",
+  "name_ru": "Раттата",
+  "types": [
+    "normal"
+  ],
+  "hp": 30,
+  "attack": 56,
+  "defense": 35,
+  "speed": 72,
+  "moves": [
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "ice-beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "final-gambit",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "reversal",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png"
+}

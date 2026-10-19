@@ -1,0 +1,40 @@
+{
+  "id": 82,
+  "name": "magneton",
+  "name_ru": "Мэгнетон",
+  "types": [
+    "electric",
+    "steel"
+  ],
+  "hp": 50,
+  "attack": 60,
+  "defense": 95,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "iron-head",
+      "type": "steel",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "electro-ball",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "thunder-wave",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/82.png"
+}

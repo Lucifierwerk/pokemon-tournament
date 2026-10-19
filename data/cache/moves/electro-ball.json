@@ -1,0 +1,6 @@
+{
+  "name": "electro-ball",
+  "type": "electric",
+  "power": 40,
+  "accuracy": 100
+}

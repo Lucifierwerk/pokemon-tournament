@@ -1,0 +1,40 @@
+{
+  "id": 414,
+  "name": "mothim",
+  "name_ru": "Mothim",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 70,
+  "attack": 94,
+  "defense": 50,
+  "speed": 66,
+  "moves": [
+    {
+      "name": "twister",
+      "type": "dragon",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "poison-powder",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 75
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/414.png"
+}

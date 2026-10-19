@@ -1,0 +1,40 @@
+{
+  "id": 434,
+  "name": "stunky",
+  "name_ru": "Stunky",
+  "types": [
+    "poison",
+    "dark"
+  ],
+  "hp": 63,
+  "attack": 63,
+  "defense": 47,
+  "speed": 74,
+  "moves": [
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "iron-tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75
+    },
+    {
+      "name": "fury-swipes",
+      "type": "normal",
+      "power": 18,
+      "accuracy": 80
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/434.png"
+}

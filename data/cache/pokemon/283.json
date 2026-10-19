@@ -1,0 +1,40 @@
+{
+  "id": 283,
+  "name": "surskit",
+  "name_ru": "Surskit",
+  "types": [
+    "bug",
+    "water"
+  ],
+  "hp": 40,
+  "attack": 30,
+  "defense": 32,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "surf",
+      "type": "water",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "agility",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/283.png"
+}

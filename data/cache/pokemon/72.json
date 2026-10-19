@@ -1,0 +1,40 @@
+{
+  "id": 72,
+  "name": "tentacool",
+  "name_ru": "Тентакул",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "hp": 40,
+  "attack": 40,
+  "defense": 35,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "skull-bash",
+      "type": "normal",
+      "power": 130,
+      "accuracy": 100
+    },
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "waterfall",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "poison-sting",
+      "type": "poison",
+      "power": 15,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/72.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 243,
+  "name": "raikou",
+  "name_ru": "Райкоу",
+  "types": [
+    "electric"
+  ],
+  "hp": 90,
+  "attack": 85,
+  "defense": 75,
+  "speed": 115,
+  "moves": [
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "dig",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/243.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 350,
+  "name": "milotic",
+  "name_ru": "Milotic",
+  "types": [
+    "water"
+  ],
+  "hp": 95,
+  "attack": 60,
+  "defense": 79,
+  "speed": 81,
+  "moves": [
+    {
+      "name": "ice-beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "safeguard",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "aqua-tail",
+      "type": "water",
+      "power": 90,
+      "accuracy": 90
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/350.png"
+}

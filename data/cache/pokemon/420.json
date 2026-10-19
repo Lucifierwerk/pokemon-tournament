@@ -1,0 +1,39 @@
+{
+  "id": 420,
+  "name": "cherubi",
+  "name_ru": "Cherubi",
+  "types": [
+    "grass"
+  ],
+  "hp": 45,
+  "attack": 35,
+  "defense": 45,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "petal-blizzard",
+      "type": "grass",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "nature-power",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bullet-seed",
+      "type": "grass",
+      "power": 25,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/420.png"
+}

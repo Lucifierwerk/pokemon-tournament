@@ -1,0 +1,39 @@
+{
+  "id": 289,
+  "name": "slaking",
+  "name_ru": "Slaking",
+  "types": [
+    "normal"
+  ],
+  "hp": 150,
+  "attack": 160,
+  "defense": 100,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "aerial-ace",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/289.png"
+}

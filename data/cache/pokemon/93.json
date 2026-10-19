@@ -1,0 +1,40 @@
+{
+  "id": 93,
+  "name": "haunter",
+  "name_ru": "Хаунтер",
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "hp": 45,
+  "attack": 50,
+  "defense": 45,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "imprison",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "haze",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/93.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 348,
+  "name": "armaldo",
+  "name_ru": "Armaldo",
+  "types": [
+    "rock",
+    "bug"
+  ],
+  "hp": 75,
+  "attack": 125,
+  "defense": 100,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "hone-claws",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/348.png"
+}

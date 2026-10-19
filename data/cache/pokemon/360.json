@@ -1,0 +1,39 @@
+{
+  "id": 360,
+  "name": "wynaut",
+  "name_ru": "Wynaut",
+  "types": [
+    "psychic"
+  ],
+  "hp": 95,
+  "attack": 23,
+  "defense": 48,
+  "speed": 23,
+  "moves": [
+    {
+      "name": "safeguard",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "amnesia",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "charm",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/360.png"
+}

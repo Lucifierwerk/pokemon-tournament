@@ -1,0 +1,39 @@
+{
+  "id": 151,
+  "name": "mew",
+  "name_ru": "Мью",
+  "types": [
+    "psychic"
+  ],
+  "hp": 100,
+  "attack": 100,
+  "defense": 100,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "close-combat",
+      "type": "fighting",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "heat-wave",
+      "type": "fire",
+      "power": 95,
+      "accuracy": 90
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    },
+    {
+      "name": "confuse-ray",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png"
+}

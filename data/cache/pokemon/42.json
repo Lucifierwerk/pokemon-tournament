@@ -1,0 +1,40 @@
+{
+  "id": 42,
+  "name": "golbat",
+  "name_ru": "Голбат",
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "hp": 75,
+  "attack": 80,
+  "defense": 70,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "leech-life",
+      "type": "bug",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "supersonic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 55
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/42.png"
+}

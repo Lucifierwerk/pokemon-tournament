@@ -1,0 +1,39 @@
+{
+  "id": 90,
+  "name": "shellder",
+  "name_ru": "Шеллдер",
+  "types": [
+    "water"
+  ],
+  "hp": 30,
+  "attack": 65,
+  "defense": 100,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "hail",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "chilling-water",
+      "type": "water",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "barrier",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hydro-pump",
+      "type": "water",
+      "power": 110,
+      "accuracy": 80
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/90.png"
+}

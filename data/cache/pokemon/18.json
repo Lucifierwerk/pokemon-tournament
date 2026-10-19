@@ -1,0 +1,40 @@
+{
+  "id": 18,
+  "name": "pidgeot",
+  "name_ru": "Пиджиот",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 83,
+  "attack": 80,
+  "defense": 75,
+  "speed": 101,
+  "moves": [
+    {
+      "name": "aerial-ace",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "u-turn",
+      "type": "bug",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/18.png"
+}

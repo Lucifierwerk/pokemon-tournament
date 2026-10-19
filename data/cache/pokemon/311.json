@@ -1,0 +1,39 @@
+{
+  "id": 311,
+  "name": "plusle",
+  "name_ru": "Plusle",
+  "types": [
+    "electric"
+  ],
+  "hp": 60,
+  "attack": 50,
+  "defense": 40,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "metronome",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "magnet-rise",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/311.png"
+}

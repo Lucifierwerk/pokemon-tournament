@@ -1,0 +1,40 @@
+{
+  "id": 277,
+  "name": "swellow",
+  "name_ru": "Swellow",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 60,
+  "attack": 85,
+  "defense": 60,
+  "speed": 125,
+  "moves": [
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "tailwind",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/277.png"
+}

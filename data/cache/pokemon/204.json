@@ -1,0 +1,39 @@
+{
+  "id": 204,
+  "name": "pineco",
+  "name_ru": "Пайнко",
+  "types": [
+    "bug"
+  ],
+  "hp": 50,
+  "attack": 65,
+  "defense": 90,
+  "speed": 15,
+  "moves": [
+    {
+      "name": "reversal",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "dig",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "bide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/204.png"
+}

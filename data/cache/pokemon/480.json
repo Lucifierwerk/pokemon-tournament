@@ -1,0 +1,39 @@
+{
+  "id": 480,
+  "name": "uxie",
+  "name_ru": "Uxie",
+  "types": [
+    "psychic"
+  ],
+  "hp": 75,
+  "attack": 75,
+  "defense": 130,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mystical-power",
+      "type": "psychic",
+      "power": 70,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/480.png"
+}

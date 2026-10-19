@@ -1,0 +1,39 @@
+{
+  "id": 35,
+  "name": "clefairy",
+  "name_ru": "Клефейри",
+  "types": [
+    "fairy"
+  ],
+  "hp": 70,
+  "attack": 45,
+  "defense": 48,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "wish",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "skill-swap",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "recycle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "after-you",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/35.png"
+}

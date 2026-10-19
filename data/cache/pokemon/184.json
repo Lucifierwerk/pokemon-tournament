@@ -1,0 +1,40 @@
+{
+  "id": 184,
+  "name": "azumarill",
+  "name_ru": "Азумарилл",
+  "types": [
+    "water",
+    "fairy"
+  ],
+  "hp": 100,
+  "attack": 50,
+  "defense": 80,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "slam",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 75
+    },
+    {
+      "name": "focus-punch",
+      "type": "fighting",
+      "power": 150,
+      "accuracy": 100
+    },
+    {
+      "name": "charm",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "ice-spinner",
+      "type": "ice",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/184.png"
+}

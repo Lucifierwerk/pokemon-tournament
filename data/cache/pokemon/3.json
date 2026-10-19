@@ -1,0 +1,40 @@
+{
+  "id": 3,
+  "name": "venusaur",
+  "name_ru": "Венузавр",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 80,
+  "attack": 82,
+  "defense": 83,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "leaf-storm",
+      "type": "grass",
+      "power": 130,
+      "accuracy": 90
+    },
+    {
+      "name": "vine-whip",
+      "type": "grass",
+      "power": 45,
+      "accuracy": 100
+    },
+    {
+      "name": "magical-leaf",
+      "type": "grass",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png"
+}

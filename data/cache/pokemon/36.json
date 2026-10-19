@@ -1,0 +1,39 @@
+{
+  "id": 36,
+  "name": "clefable",
+  "name_ru": "Клефэйбл",
+  "types": [
+    "fairy"
+  ],
+  "hp": 95,
+  "attack": 70,
+  "defense": 73,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "meteor-mash",
+      "type": "steel",
+      "power": 90,
+      "accuracy": 90
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "copycat",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "submission",
+      "type": "fighting",
+      "power": 80,
+      "accuracy": 80
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/36.png"
+}

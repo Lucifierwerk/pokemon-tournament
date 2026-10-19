@@ -1,0 +1,40 @@
+{
+  "id": 183,
+  "name": "marill",
+  "name_ru": "Мэрилл",
+  "types": [
+    "water",
+    "fairy"
+  ],
+  "hp": 70,
+  "attack": 20,
+  "defense": 50,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "sing",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 55
+    },
+    {
+      "name": "ice-beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/183.png"
+}

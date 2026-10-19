@@ -1,0 +1,39 @@
+{
+  "id": 136,
+  "name": "flareon",
+  "name_ru": "Флэреон",
+  "types": [
+    "fire"
+  ],
+  "hp": 65,
+  "attack": 130,
+  "defense": 60,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "iron-tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75
+    },
+    {
+      "name": "flame-charge",
+      "type": "fire",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "scorching-sands",
+      "type": "ground",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "baby-doll-eyes",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/136.png"
+}

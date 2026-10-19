@@ -1,0 +1,39 @@
+{
+  "id": 313,
+  "name": "volbeat",
+  "name_ru": "Volbeat",
+  "types": [
+    "bug"
+  ],
+  "hp": 65,
+  "attack": 73,
+  "defense": 75,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "play-rough",
+      "type": "fairy",
+      "power": 90,
+      "accuracy": 90
+    },
+    {
+      "name": "encore",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "ominous-wind",
+      "type": "ghost",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/313.png"
+}

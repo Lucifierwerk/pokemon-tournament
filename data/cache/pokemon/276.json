@@ -1,0 +1,40 @@
+{
+  "id": 276,
+  "name": "taillow",
+  "name_ru": "Taillow",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 40,
+  "attack": 55,
+  "defense": 30,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "air-slash",
+      "type": "flying",
+      "power": 75,
+      "accuracy": 95
+    },
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "brave-bird",
+      "type": "flying",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/276.png"
+}

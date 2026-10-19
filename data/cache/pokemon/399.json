@@ -1,0 +1,39 @@
+{
+  "id": 399,
+  "name": "bidoof",
+  "name_ru": "Bidoof",
+  "types": [
+    "normal"
+  ],
+  "hp": 59,
+  "attack": 45,
+  "defense": 40,
+  "speed": 31,
+  "moves": [
+    {
+      "name": "work-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "swords-dance",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "blizzard",
+      "type": "ice",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/399.png"
+}

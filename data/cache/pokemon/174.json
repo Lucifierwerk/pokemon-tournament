@@ -1,0 +1,40 @@
+{
+  "id": 174,
+  "name": "igglybuff",
+  "name_ru": "Иглибаф",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "hp": 90,
+  "attack": 30,
+  "defense": 15,
+  "speed": 15,
+  "moves": [
+    {
+      "name": "pound",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "echoed-voice",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "encore",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "disarming-voice",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/174.png"
+}

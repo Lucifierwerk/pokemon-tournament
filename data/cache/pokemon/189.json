@@ -1,0 +1,40 @@
+{
+  "id": 189,
+  "name": "jumpluff",
+  "name_ru": "Джамплаф",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "hp": 75,
+  "attack": 55,
+  "defense": 70,
+  "speed": 110,
+  "moves": [
+    {
+      "name": "flash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "infestation",
+      "type": "bug",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "dazzling-gleam",
+      "type": "fairy",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/189.png"
+}

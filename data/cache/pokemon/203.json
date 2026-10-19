@@ -1,0 +1,40 @@
+{
+  "id": 203,
+  "name": "girafarig",
+  "name_ru": "Жирафариг",
+  "types": [
+    "normal",
+    "psychic"
+  ],
+  "hp": 70,
+  "attack": 80,
+  "defense": 65,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "grass-knot",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "psychic-noise",
+      "type": "psychic",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "low-kick",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/203.png"
+}

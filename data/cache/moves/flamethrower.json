@@ -1,0 +1,6 @@
+{
+  "name": "flamethrower",
+  "type": "fire",
+  "power": 90,
+  "accuracy": 100
+}

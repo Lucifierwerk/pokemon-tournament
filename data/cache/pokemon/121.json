@@ -1,0 +1,40 @@
+{
+  "id": 121,
+  "name": "starmie",
+  "name_ru": "Старми",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "hp": 60,
+  "attack": 75,
+  "defense": 85,
+  "speed": 115,
+  "moves": [
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "wonder-room",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "scald",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/121.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 85,
+  "name": "dodrio",
+  "name_ru": "Додрио",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 60,
+  "attack": 110,
+  "defense": 70,
+  "speed": 110,
+  "moves": [
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png"
+}

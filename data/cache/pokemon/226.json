@@ -1,0 +1,40 @@
+{
+  "id": 226,
+  "name": "mantine",
+  "name_ru": "Мантин",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "hp": 85,
+  "attack": 40,
+  "defense": 70,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "body-press",
+      "type": "fighting",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "seed-bomb",
+      "type": "grass",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/226.png"
+}

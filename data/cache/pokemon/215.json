@@ -1,0 +1,40 @@
+{
+  "id": 215,
+  "name": "sneasel",
+  "name_ru": "Снизл",
+  "types": [
+    "dark",
+    "ice"
+  ],
+  "hp": 55,
+  "attack": 95,
+  "defense": 55,
+  "speed": 115,
+  "moves": [
+    {
+      "name": "knock-off",
+      "type": "dark",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "low-sweep",
+      "type": "fighting",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/215.png"
+}

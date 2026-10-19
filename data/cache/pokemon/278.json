@@ -1,0 +1,40 @@
+{
+  "id": 278,
+  "name": "wingull",
+  "name_ru": "Wingull",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "hp": 40,
+  "attack": 30,
+  "defense": 30,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "air-slash",
+      "type": "flying",
+      "power": 75,
+      "accuracy": 95
+    },
+    {
+      "name": "steel-wing",
+      "type": "steel",
+      "power": 70,
+      "accuracy": 90
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "waterfall",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/278.png"
+}

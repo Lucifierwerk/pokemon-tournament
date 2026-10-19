@@ -1,0 +1,39 @@
+{
+  "id": 239,
+  "name": "elekid",
+  "name_ru": "Элекид",
+  "types": [
+    "electric"
+  ],
+  "hp": 45,
+  "attack": 63,
+  "defense": 37,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "leer",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "magnet-rise",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "detect",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/239.png"
+}

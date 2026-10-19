@@ -1,0 +1,40 @@
+{
+  "id": 478,
+  "name": "froslass",
+  "name_ru": "Froslass",
+  "types": [
+    "ice",
+    "ghost"
+  ],
+  "hp": 70,
+  "attack": 80,
+  "defense": 70,
+  "speed": 110,
+  "moves": [
+    {
+      "name": "ice-shard",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "will-o-wisp",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "taunt",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "frost-breath",
+      "type": "ice",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/478.png"
+}

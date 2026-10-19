@@ -1,0 +1,40 @@
+{
+  "id": 225,
+  "name": "delibird",
+  "name_ru": "Делибёрд",
+  "types": [
+    "ice",
+    "flying"
+  ],
+  "hp": 45,
+  "attack": 55,
+  "defense": 45,
+  "speed": 75,
+  "moves": [
+    {
+      "name": "reversal",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "spikes",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/225.png"
+}

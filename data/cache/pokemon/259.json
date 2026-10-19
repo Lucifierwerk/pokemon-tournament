@@ -1,0 +1,40 @@
+{
+  "id": 259,
+  "name": "marshtomp",
+  "name_ru": "Marshtomp",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "hp": 70,
+  "attack": 85,
+  "defense": 70,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bulldoze",
+      "type": "ground",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/259.png"
+}

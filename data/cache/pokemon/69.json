@@ -1,0 +1,40 @@
+{
+  "id": 69,
+  "name": "bellsprout",
+  "name_ru": "Бэлсправт",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 50,
+  "attack": 75,
+  "defense": 35,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mega-drain",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "growth",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "swords-dance",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/69.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 474,
+  "name": "porygon-z",
+  "name_ru": "Porygon-z",
+  "types": [
+    "normal"
+  ],
+  "hp": 85,
+  "attack": 80,
+  "defense": 70,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "psych-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "magnet-rise",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "psybeam",
+      "type": "psychic",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "gravity",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/474.png"
+}

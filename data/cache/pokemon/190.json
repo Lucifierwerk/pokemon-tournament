@@ -1,0 +1,39 @@
+{
+  "id": 190,
+  "name": "aipom",
+  "name_ru": "Айпом",
+  "types": [
+    "normal"
+  ],
+  "hp": 55,
+  "attack": 70,
+  "defense": 55,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "upper-hand",
+      "type": "fighting",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "dig",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "smack-down",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/190.png"
+}

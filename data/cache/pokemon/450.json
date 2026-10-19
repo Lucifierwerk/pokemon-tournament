@@ -1,0 +1,39 @@
+{
+  "id": 450,
+  "name": "hippowdon",
+  "name_ru": "Hippowdon",
+  "types": [
+    "ground"
+  ],
+  "hp": 108,
+  "attack": 112,
+  "defense": 118,
+  "speed": 47,
+  "moves": [
+    {
+      "name": "muddy-water",
+      "type": "water",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "thunder-fang",
+      "type": "electric",
+      "power": 65,
+      "accuracy": 95
+    },
+    {
+      "name": "ice-fang",
+      "type": "ice",
+      "power": 65,
+      "accuracy": 95
+    },
+    {
+      "name": "mud-shot",
+      "type": "ground",
+      "power": 55,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/450.png"
+}

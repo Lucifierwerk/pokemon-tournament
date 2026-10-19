@@ -1,0 +1,39 @@
+{
+  "id": 182,
+  "name": "bellossom",
+  "name_ru": "Беллоссом",
+  "types": [
+    "grass"
+  ],
+  "hp": 75,
+  "attack": 80,
+  "defense": 95,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "teeter-dance",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/182.png"
+}

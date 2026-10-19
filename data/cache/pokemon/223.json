@@ -1,0 +1,39 @@
+{
+  "id": 223,
+  "name": "remoraid",
+  "name_ru": "Ремурейд",
+  "types": [
+    "water"
+  ],
+  "hp": 35,
+  "attack": 65,
+  "defense": 35,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "ice-beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "flail",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "lock-on",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/223.png"
+}

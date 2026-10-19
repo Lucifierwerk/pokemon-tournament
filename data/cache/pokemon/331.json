@@ -1,0 +1,39 @@
+{
+  "id": 331,
+  "name": "cacnea",
+  "name_ru": "Cacnea",
+  "types": [
+    "grass"
+  ],
+  "hp": 50,
+  "attack": 85,
+  "defense": 40,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "feint-attack",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/331.png"
+}

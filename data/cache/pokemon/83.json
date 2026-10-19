@@ -1,0 +1,40 @@
+{
+  "id": 83,
+  "name": "farfetchd",
+  "name_ru": "Фарфетч'д",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 52,
+  "attack": 90,
+  "defense": 55,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "knock-off",
+      "type": "dark",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png"
+}

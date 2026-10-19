@@ -1,0 +1,39 @@
+{
+  "id": 104,
+  "name": "cubone",
+  "name_ru": "Кьюбон",
+  "types": [
+    "ground"
+  ],
+  "hp": 50,
+  "attack": 50,
+  "defense": 95,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-slide",
+      "type": "rock",
+      "power": 75,
+      "accuracy": 90
+    },
+    {
+      "name": "focus-punch",
+      "type": "fighting",
+      "power": 150,
+      "accuracy": 100
+    },
+    {
+      "name": "bubble-beam",
+      "type": "water",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/104.png"
+}

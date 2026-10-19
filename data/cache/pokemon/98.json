@@ -1,0 +1,39 @@
+{
+  "id": 98,
+  "name": "krabby",
+  "name_ru": "Крэbbi",
+  "types": [
+    "water"
+  ],
+  "hp": 30,
+  "attack": 105,
+  "defense": 90,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "brine",
+      "type": "water",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "amnesia",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "dive",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/98.png"
+}

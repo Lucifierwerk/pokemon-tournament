@@ -1,0 +1,40 @@
+{
+  "id": 62,
+  "name": "poliwrath",
+  "name_ru": "Поливрас",
+  "types": [
+    "water",
+    "fighting"
+  ],
+  "hp": 90,
+  "attack": 95,
+  "defense": 95,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "pound",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "ice-punch",
+      "type": "ice",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "mind-reader",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/62.png"
+}

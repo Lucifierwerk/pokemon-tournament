@@ -1,0 +1,39 @@
+{
+  "id": 114,
+  "name": "tangela",
+  "name_ru": "Тангела",
+  "types": [
+    "grass"
+  ],
+  "hp": 65,
+  "attack": 55,
+  "defense": 115,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bind",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/114.png"
+}

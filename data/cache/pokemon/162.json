@@ -1,0 +1,39 @@
+{
+  "id": 162,
+  "name": "furret",
+  "name_ru": "Ферет",
+  "types": [
+    "normal"
+  ],
+  "hp": 85,
+  "attack": 76,
+  "defense": 64,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "dynamic-punch",
+      "type": "fighting",
+      "power": 100,
+      "accuracy": 50
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "growl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/162.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 452,
+  "name": "drapion",
+  "name_ru": "Drapion",
+  "types": [
+    "poison",
+    "dark"
+  ],
+  "hp": 70,
+  "attack": 90,
+  "defense": 110,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "lash-out",
+      "type": "dark",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "roar",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/452.png"
+}

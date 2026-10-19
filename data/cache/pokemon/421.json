@@ -1,0 +1,39 @@
+{
+  "id": 421,
+  "name": "cherrim",
+  "name_ru": "Cherrim",
+  "types": [
+    "grass"
+  ],
+  "hp": 70,
+  "attack": 60,
+  "defense": 70,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "rollout",
+      "type": "rock",
+      "power": 30,
+      "accuracy": 90
+    },
+    {
+      "name": "grassy-glide",
+      "type": "grass",
+      "power": 55,
+      "accuracy": 100
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/421.png"
+}

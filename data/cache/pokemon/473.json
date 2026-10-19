@@ -1,0 +1,40 @@
+{
+  "id": 473,
+  "name": "mamoswine",
+  "name_ru": "Mamoswine",
+  "types": [
+    "ice",
+    "ground"
+  ],
+  "hp": 110,
+  "attack": 130,
+  "defense": 80,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    },
+    {
+      "name": "heavy-slam",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/473.png"
+}

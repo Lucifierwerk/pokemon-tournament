@@ -1,0 +1,39 @@
+{
+  "id": 412,
+  "name": "burmy",
+  "name_ru": "Burmy",
+  "types": [
+    "bug"
+  ],
+  "hp": 40,
+  "attack": 29,
+  "defense": 45,
+  "speed": 36,
+  "moves": [
+    {
+      "name": "struggle-bug",
+      "type": "bug",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "electroweb",
+      "type": "electric",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/412.png"
+}

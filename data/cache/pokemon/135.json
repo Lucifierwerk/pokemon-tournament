@@ -1,0 +1,39 @@
+{
+  "id": 135,
+  "name": "jolteon",
+  "name_ru": "Джолтеон",
+  "types": [
+    "electric"
+  ],
+  "hp": 65,
+  "attack": 65,
+  "defense": 60,
+  "speed": 130,
+  "moves": [
+    {
+      "name": "weather-ball",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/135.png"
+}

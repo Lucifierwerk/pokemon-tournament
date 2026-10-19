@@ -1,0 +1,39 @@
+{
+  "id": 180,
+  "name": "flaaffy",
+  "name_ru": "Флэффи",
+  "types": [
+    "electric"
+  ],
+  "hp": 70,
+  "attack": 55,
+  "defense": 55,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "shock-wave",
+      "type": "electric",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "dazzling-gleam",
+      "type": "fairy",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/180.png"
+}

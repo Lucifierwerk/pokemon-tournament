@@ -1,0 +1,40 @@
+{
+  "id": 168,
+  "name": "ariados",
+  "name_ru": "Ариадос",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "hp": 70,
+  "attack": 90,
+  "defense": 70,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "foul-play",
+      "type": "dark",
+      "power": 95,
+      "accuracy": 100
+    },
+    {
+      "name": "absorb",
+      "type": "grass",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "poison-sting",
+      "type": "poison",
+      "power": 15,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/168.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 269,
+  "name": "dustox",
+  "name_ru": "Dustox",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "hp": 60,
+  "attack": 50,
+  "defense": 70,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "confusion",
+      "type": "psychic",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "poison-powder",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 75
+    },
+    {
+      "name": "solar-beam",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "giga-drain",
+      "type": "grass",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/269.png"
+}

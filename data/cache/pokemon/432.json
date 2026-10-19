@@ -1,0 +1,39 @@
+{
+  "id": 432,
+  "name": "purugly",
+  "name_ru": "Purugly",
+  "types": [
+    "normal"
+  ],
+  "hp": 71,
+  "attack": 82,
+  "defense": 64,
+  "speed": 112,
+  "moves": [
+    {
+      "name": "shock-wave",
+      "type": "electric",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "fury-swipes",
+      "type": "normal",
+      "power": 18,
+      "accuracy": 80
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/432.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 372,
+  "name": "shelgon",
+  "name_ru": "Shelgon",
+  "types": [
+    "dragon"
+  ],
+  "hp": 65,
+  "attack": 95,
+  "defense": 100,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "shadow-claw",
+      "type": "ghost",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-tomb",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/372.png"
+}

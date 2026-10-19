@@ -1,0 +1,39 @@
+{
+  "id": 77,
+  "name": "ponyta",
+  "name_ru": "Понита",
+  "types": [
+    "fire"
+  ],
+  "hp": 50,
+  "attack": 85,
+  "defense": 55,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "fire-blast",
+      "type": "fire",
+      "power": 110,
+      "accuracy": 85
+    },
+    {
+      "name": "stomp",
+      "type": "normal",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "charm",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/77.png"
+}

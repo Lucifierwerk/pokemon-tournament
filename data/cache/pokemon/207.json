@@ -1,0 +1,40 @@
+{
+  "id": 207,
+  "name": "gligar",
+  "name_ru": "Глайгар",
+  "types": [
+    "ground",
+    "flying"
+  ],
+  "hp": 65,
+  "attack": 75,
+  "defense": 105,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "tailwind",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "cut",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 95
+    },
+    {
+      "name": "sludge-bomb",
+      "type": "poison",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/207.png"
+}

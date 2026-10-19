@@ -1,0 +1,40 @@
+{
+  "id": 416,
+  "name": "vespiquen",
+  "name_ru": "Vespiquen",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 70,
+  "attack": 80,
+  "defense": 102,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "ominous-wind",
+      "type": "ghost",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/416.png"
+}

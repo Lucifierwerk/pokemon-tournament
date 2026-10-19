@@ -1,0 +1,39 @@
+{
+  "id": 463,
+  "name": "lickilicky",
+  "name_ru": "Lickilicky",
+  "types": [
+    "normal"
+  ],
+  "hp": 110,
+  "attack": 85,
+  "defense": 95,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "screech",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "supersonic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 55
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/463.png"
+}

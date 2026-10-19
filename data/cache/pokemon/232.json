@@ -1,0 +1,39 @@
+{
+  "id": 232,
+  "name": "donphan",
+  "name_ru": "Донфан",
+  "types": [
+    "ground"
+  ],
+  "hp": 90,
+  "attack": 120,
+  "defense": 120,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "brutal-swing",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "growl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "bounce",
+      "type": "flying",
+      "power": 85,
+      "accuracy": 85
+    },
+    {
+      "name": "high-horsepower",
+      "type": "ground",
+      "power": 95,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/232.png"
+}

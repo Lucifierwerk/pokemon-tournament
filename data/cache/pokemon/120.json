@@ -1,0 +1,39 @@
+{
+  "id": 120,
+  "name": "staryu",
+  "name_ru": "Стари",
+  "types": [
+    "water"
+  ],
+  "hp": 30,
+  "attack": 45,
+  "defense": 55,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rapid-spin",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/120.png"
+}

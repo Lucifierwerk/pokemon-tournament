@@ -1,0 +1,6 @@
+{
+  "name": "shadow-ball",
+  "type": "ghost",
+  "power": 80,
+  "accuracy": 100
+}

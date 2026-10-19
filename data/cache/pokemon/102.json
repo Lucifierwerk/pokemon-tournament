@@ -1,0 +1,40 @@
+{
+  "id": 102,
+  "name": "exeggcute",
+  "name_ru": "Экзегьют",
+  "types": [
+    "grass",
+    "psychic"
+  ],
+  "hp": 60,
+  "attack": 40,
+  "defense": 80,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "telekinesis",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "ancient-power",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "solar-beam",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/102.png"
+}

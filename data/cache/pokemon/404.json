@@ -1,0 +1,39 @@
+{
+  "id": 404,
+  "name": "luxio",
+  "name_ru": "Luxio",
+  "types": [
+    "electric"
+  ],
+  "hp": 60,
+  "attack": 85,
+  "defense": 49,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "leer",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/404.png"
+}

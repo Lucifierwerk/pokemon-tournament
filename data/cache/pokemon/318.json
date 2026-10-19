@@ -1,0 +1,40 @@
+{
+  "id": 318,
+  "name": "carvanha",
+  "name_ru": "Carvanha",
+  "types": [
+    "water",
+    "dark"
+  ],
+  "hp": 45,
+  "attack": 90,
+  "defense": 20,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "zen-headbutt",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 90
+    },
+    {
+      "name": "agility",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "snarl",
+      "type": "dark",
+      "power": 55,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/318.png"
+}

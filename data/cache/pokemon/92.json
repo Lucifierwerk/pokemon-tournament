@@ -1,0 +1,40 @@
+{
+  "id": 92,
+  "name": "gastly",
+  "name_ru": "Гэстли",
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "hp": 30,
+  "attack": 35,
+  "defense": 30,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "hex",
+      "type": "ghost",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "corrosive-gas",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png"
+}

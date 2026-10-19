@@ -1,0 +1,39 @@
+{
+  "id": 466,
+  "name": "electivire",
+  "name_ru": "Electivire",
+  "types": [
+    "electric"
+  ],
+  "hp": 75,
+  "attack": 123,
+  "defense": 67,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "torment",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/466.png"
+}

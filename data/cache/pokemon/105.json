@@ -1,0 +1,39 @@
+{
+  "id": 105,
+  "name": "marowak",
+  "name_ru": "Мэровак",
+  "types": [
+    "ground"
+  ],
+  "hp": 60,
+  "attack": 80,
+  "defense": 110,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sandstorm",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/105.png"
+}

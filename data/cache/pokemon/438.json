@@ -1,0 +1,39 @@
+{
+  "id": 438,
+  "name": "bonsly",
+  "name_ru": "Bonsly",
+  "types": [
+    "rock"
+  ],
+  "hp": 50,
+  "attack": 80,
+  "defense": 95,
+  "speed": 10,
+  "moves": [
+    {
+      "name": "stealth-rock",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "block",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sand-tomb",
+      "type": "ground",
+      "power": 35,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/438.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 316,
+  "name": "gulpin",
+  "name_ru": "Gulpin",
+  "types": [
+    "poison"
+  ],
+  "hp": 70,
+  "attack": 43,
+  "defense": 53,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "clear-smog",
+      "type": "poison",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/316.png"
+}

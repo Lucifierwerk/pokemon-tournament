@@ -1,0 +1,40 @@
+{
+  "id": 131,
+  "name": "lapras",
+  "name_ru": "Лапрас",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "hp": 130,
+  "attack": 85,
+  "defense": 80,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "iron-head",
+      "type": "steel",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "ice-shard",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/131.png"
+}

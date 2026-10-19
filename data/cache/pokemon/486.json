@@ -1,0 +1,39 @@
+{
+  "id": 486,
+  "name": "regigigas",
+  "name_ru": "Regigigas",
+  "types": [
+    "normal"
+  ],
+  "hp": 110,
+  "attack": 160,
+  "defense": 110,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "thunderbolt",
+      "type": "electric",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "heat-crash",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/486.png"
+}

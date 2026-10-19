@@ -1,0 +1,40 @@
+{
+  "id": 142,
+  "name": "aerodactyl",
+  "name_ru": "Аэродактиль",
+  "types": [
+    "rock",
+    "flying"
+  ],
+  "hp": 80,
+  "attack": 105,
+  "defense": 65,
+  "speed": 130,
+  "moves": [
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "ice-fang",
+      "type": "ice",
+      "power": 65,
+      "accuracy": 95
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "rock-tomb",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/142.png"
+}

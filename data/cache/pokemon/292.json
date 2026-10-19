@@ -1,0 +1,40 @@
+{
+  "id": 292,
+  "name": "shedinja",
+  "name_ru": "Shedinja",
+  "types": [
+    "bug",
+    "ghost"
+  ],
+  "hp": 1,
+  "attack": 90,
+  "defense": 45,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "string-shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "hone-claws",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/292.png"
+}

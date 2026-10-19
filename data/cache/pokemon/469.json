@@ -1,0 +1,40 @@
+{
+  "id": 469,
+  "name": "yanmega",
+  "name_ru": "Yanmega",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 86,
+  "attack": 76,
+  "defense": 86,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "shadow-ball",
+      "type": "ghost",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "gust",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/469.png"
+}

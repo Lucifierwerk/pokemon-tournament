@@ -1,0 +1,39 @@
+{
+  "id": 209,
+  "name": "snubbull",
+  "name_ru": "Снаббулл",
+  "types": [
+    "fairy"
+  ],
+  "hp": 60,
+  "attack": 80,
+  "defense": 50,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "solar-beam",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mega-punch",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 85
+    },
+    {
+      "name": "covet",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/209.png"
+}

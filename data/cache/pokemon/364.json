@@ -1,0 +1,40 @@
+{
+  "id": 364,
+  "name": "sealeo",
+  "name_ru": "Sealeo",
+  "types": [
+    "ice",
+    "water"
+  ],
+  "hp": 90,
+  "attack": 60,
+  "defense": 70,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "aurora-beam",
+      "type": "ice",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "water-pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "brine",
+      "type": "water",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/364.png"
+}

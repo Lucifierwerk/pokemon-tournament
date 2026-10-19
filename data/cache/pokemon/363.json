@@ -1,0 +1,40 @@
+{
+  "id": 363,
+  "name": "spheal",
+  "name_ru": "Spheal",
+  "types": [
+    "ice",
+    "water"
+  ],
+  "hp": 70,
+  "attack": 40,
+  "defense": 50,
+  "speed": 25,
+  "moves": [
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-tomb",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 95
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/363.png"
+}

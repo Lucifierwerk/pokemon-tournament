@@ -1,0 +1,39 @@
+{
+  "id": 424,
+  "name": "ambipom",
+  "name_ru": "Ambipom",
+  "types": [
+    "normal"
+  ],
+  "hp": 75,
+  "attack": 100,
+  "defense": 66,
+  "speed": 115,
+  "moves": [
+    {
+      "name": "hyper-beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "slam",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 75
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "shadow-claw",
+      "type": "ghost",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/424.png"
+}

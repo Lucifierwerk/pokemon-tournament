@@ -1,0 +1,40 @@
+{
+  "id": 284,
+  "name": "masquerain",
+  "name_ru": "Masquerain",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 70,
+  "attack": 60,
+  "defense": 62,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "haze",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "surf",
+      "type": "water",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/284.png"
+}

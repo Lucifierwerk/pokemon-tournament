@@ -1,0 +1,39 @@
+{
+  "id": 64,
+  "name": "kadabra",
+  "name_ru": "Кадабра",
+  "types": [
+    "psychic"
+  ],
+  "hp": 40,
+  "attack": 35,
+  "defense": 30,
+  "speed": 105,
+  "moves": [
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "psychic",
+      "type": "psychic",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "dream-eater",
+      "type": "psychic",
+      "power": 100,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/64.png"
+}

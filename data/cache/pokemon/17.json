@@ -1,0 +1,40 @@
+{
+  "id": 17,
+  "name": "pidgeotto",
+  "name_ru": "Пиджиотто",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 63,
+  "attack": 60,
+  "defense": 55,
+  "speed": 71,
+  "moves": [
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "sand-attack",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "work-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/17.png"
+}

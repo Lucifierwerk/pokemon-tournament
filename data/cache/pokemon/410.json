@@ -1,0 +1,40 @@
+{
+  "id": 410,
+  "name": "shieldon",
+  "name_ru": "Shieldon",
+  "types": [
+    "rock",
+    "steel"
+  ],
+  "hp": 30,
+  "attack": 42,
+  "defense": 118,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-polish",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hard-press",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/410.png"
+}

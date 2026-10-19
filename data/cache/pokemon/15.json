@@ -1,0 +1,40 @@
+{
+  "id": 15,
+  "name": "beedrill",
+  "name_ru": "Бидрилл",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "hp": 65,
+  "attack": 90,
+  "defense": 40,
+  "speed": 75,
+  "moves": [
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "false-swipe",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/15.png"
+}

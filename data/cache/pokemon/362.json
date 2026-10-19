@@ -1,0 +1,39 @@
+{
+  "id": 362,
+  "name": "glalie",
+  "name_ru": "Glalie",
+  "types": [
+    "ice"
+  ],
+  "hp": 80,
+  "attack": 80,
+  "defense": 80,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "icicle-crash",
+      "type": "ice",
+      "power": 85,
+      "accuracy": 90
+    },
+    {
+      "name": "defense-curl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "explosion",
+      "type": "normal",
+      "power": 250,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/362.png"
+}

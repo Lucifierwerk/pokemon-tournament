@@ -1,0 +1,39 @@
+{
+  "id": 297,
+  "name": "hariyama",
+  "name_ru": "Hariyama",
+  "types": [
+    "fighting"
+  ],
+  "hp": 144,
+  "attack": 120,
+  "defense": 60,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "arm-thrust",
+      "type": "fighting",
+      "power": 15,
+      "accuracy": 100
+    },
+    {
+      "name": "brine",
+      "type": "water",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "reversal",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "fling",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/297.png"
+}

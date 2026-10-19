@@ -1,0 +1,40 @@
+{
+  "id": 475,
+  "name": "gallade",
+  "name_ru": "Gallade",
+  "types": [
+    "psychic",
+    "fighting"
+  ],
+  "hp": 68,
+  "attack": 125,
+  "defense": 65,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "vacuum-wave",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "dream-eater",
+      "type": "psychic",
+      "power": 100,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/475.png"
+}

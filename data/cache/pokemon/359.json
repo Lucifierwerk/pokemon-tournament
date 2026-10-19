@@ -1,0 +1,39 @@
+{
+  "id": 359,
+  "name": "absol",
+  "name_ru": "Absol",
+  "types": [
+    "dark"
+  ],
+  "hp": 65,
+  "attack": 130,
+  "defense": 60,
+  "speed": 75,
+  "moves": [
+    {
+      "name": "hone-claws",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "psycho-cut",
+      "type": "psychic",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/359.png"
+}

@@ -1,0 +1,13 @@
+{
+  "double_damage_to": [
+    "fighting",
+    "dragon",
+    "dark"
+  ],
+  "half_damage_to": [
+    "poison",
+    "steel",
+    "fire"
+  ],
+  "no_damage_to": []
+}

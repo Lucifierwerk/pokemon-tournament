@@ -1,0 +1,40 @@
+{
+  "id": 13,
+  "name": "weedle",
+  "name_ru": "Видл",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "hp": 40,
+  "attack": 35,
+  "defense": 30,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "string-shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "electroweb",
+      "type": "electric",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "poison-sting",
+      "type": "poison",
+      "power": 15,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/13.png"
+}

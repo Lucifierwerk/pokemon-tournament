@@ -1,0 +1,39 @@
+{
+  "id": 179,
+  "name": "mareep",
+  "name_ru": "Мэрип",
+  "types": [
+    "electric"
+  ],
+  "hp": 55,
+  "attack": 40,
+  "defense": 40,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/179.png"
+}

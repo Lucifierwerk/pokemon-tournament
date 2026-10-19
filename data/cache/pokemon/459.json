@@ -1,0 +1,40 @@
+{
+  "id": 459,
+  "name": "snover",
+  "name_ru": "Snover",
+  "types": [
+    "grass",
+    "ice"
+  ],
+  "hp": 60,
+  "attack": 62,
+  "defense": 50,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "ice-spinner",
+      "type": "ice",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "iron-tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/459.png"
+}

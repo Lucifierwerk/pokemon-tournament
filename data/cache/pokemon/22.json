@@ -1,0 +1,40 @@
+{
+  "id": 22,
+  "name": "fearow",
+  "name_ru": "Фироу",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 65,
+  "attack": 90,
+  "defense": 65,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "whirlwind",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mirror-move",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/22.png"
+}

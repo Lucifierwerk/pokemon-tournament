@@ -1,0 +1,39 @@
+{
+  "id": 481,
+  "name": "mesprit",
+  "name_ru": "Mesprit",
+  "types": [
+    "psychic"
+  ],
+  "hp": 80,
+  "attack": 105,
+  "defense": 105,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "blizzard",
+      "type": "ice",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "shock-wave",
+      "type": "electric",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "energy-ball",
+      "type": "grass",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/481.png"
+}

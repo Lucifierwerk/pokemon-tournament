@@ -1,0 +1,6 @@
+{
+  "name": "poison-powder",
+  "type": "poison",
+  "power": 40,
+  "accuracy": 75
+}

@@ -1,0 +1,40 @@
+{
+  "id": 453,
+  "name": "croagunk",
+  "name_ru": "Croagunk",
+  "types": [
+    "poison",
+    "fighting"
+  ],
+  "hp": 48,
+  "attack": 61,
+  "defense": 40,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "low-kick",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "wake-up-slap",
+      "type": "fighting",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "role-play",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/453.png"
+}

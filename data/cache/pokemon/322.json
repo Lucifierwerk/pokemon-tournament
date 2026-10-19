@@ -1,0 +1,40 @@
+{
+  "id": 322,
+  "name": "numel",
+  "name_ru": "Numel",
+  "types": [
+    "fire",
+    "ground"
+  ],
+  "hp": 60,
+  "attack": 60,
+  "defense": 40,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "fire-spin",
+      "type": "fire",
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "zen-headbutt",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/322.png"
+}

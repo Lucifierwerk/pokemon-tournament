@@ -1,0 +1,40 @@
+{
+  "id": 487,
+  "name": "giratina-altered",
+  "name_ru": "Giratina-altered",
+  "types": [
+    "ghost",
+    "dragon"
+  ],
+  "hp": 150,
+  "attack": 100,
+  "defense": 120,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "shadow-ball",
+      "type": "ghost",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/487.png"
+}

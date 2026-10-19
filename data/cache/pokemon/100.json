@@ -1,0 +1,39 @@
+{
+  "id": 100,
+  "name": "voltorb",
+  "name_ru": "Волторб",
+  "types": [
+    "electric"
+  ],
+  "hp": 40,
+  "attack": 30,
+  "defense": 50,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "metal-sound",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "electroweb",
+      "type": "electric",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "reflect",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png"
+}

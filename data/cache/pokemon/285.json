@@ -1,0 +1,39 @@
+{
+  "id": 285,
+  "name": "shroomish",
+  "name_ru": "Shroomish",
+  "types": [
+    "grass"
+  ],
+  "hp": 60,
+  "attack": 40,
+  "defense": 60,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "pounce",
+      "type": "bug",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/285.png"
+}

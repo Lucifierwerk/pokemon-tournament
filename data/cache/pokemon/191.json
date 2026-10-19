@@ -1,0 +1,39 @@
+{
+  "id": 191,
+  "name": "sunkern",
+  "name_ru": "Санкерн",
+  "types": [
+    "grass"
+  ],
+  "hp": 30,
+  "attack": 30,
+  "defense": 30,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "cut",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 95
+    },
+    {
+      "name": "uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/191.png"
+}

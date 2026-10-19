@@ -1,0 +1,40 @@
+{
+  "id": 140,
+  "name": "kabuto",
+  "name_ru": "Кабуто",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "hp": 30,
+  "attack": 80,
+  "defense": 90,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "ancient-power",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "confuse-ray",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/140.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 254,
+  "name": "sceptile",
+  "name_ru": "Sceptile",
+  "types": [
+    "grass"
+  ],
+  "hp": 70,
+  "attack": 85,
+  "defense": 65,
+  "speed": 120,
+  "moves": [
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "breaking-swipe",
+      "type": "dragon",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "agility",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "grassy-terrain",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/254.png"
+}

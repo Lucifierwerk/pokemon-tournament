@@ -1,0 +1,39 @@
+{
+  "id": 206,
+  "name": "dunsparce",
+  "name_ru": "Данспарс",
+  "types": [
+    "normal"
+  ],
+  "hp": 100,
+  "attack": 70,
+  "defense": 70,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "stealth-rock",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "lunge",
+      "type": "bug",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "air-slash",
+      "type": "flying",
+      "power": 75,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/206.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 457,
+  "name": "lumineon",
+  "name_ru": "Lumineon",
+  "types": [
+    "water"
+  ],
+  "hp": 69,
+  "attack": 69,
+  "defense": 76,
+  "speed": 91,
+  "moves": [
+    {
+      "name": "psych-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "surf",
+      "type": "water",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/457.png"
+}

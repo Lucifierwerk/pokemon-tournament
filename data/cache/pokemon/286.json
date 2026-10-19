@@ -1,0 +1,40 @@
+{
+  "id": 286,
+  "name": "breloom",
+  "name_ru": "Breloom",
+  "types": [
+    "grass",
+    "fighting"
+  ],
+  "hp": 60,
+  "attack": 130,
+  "defense": 80,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sky-uppercut",
+      "type": "fighting",
+      "power": 85,
+      "accuracy": 90
+    },
+    {
+      "name": "energy-ball",
+      "type": "grass",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-slide",
+      "type": "rock",
+      "power": 75,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/286.png"
+}

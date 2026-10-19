@@ -1,0 +1,39 @@
+{
+  "id": 118,
+  "name": "goldeen",
+  "name_ru": "Голдин",
+  "types": [
+    "water"
+  ],
+  "hp": 45,
+  "attack": 67,
+  "defense": 60,
+  "speed": 63,
+  "moves": [
+    {
+      "name": "flail",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "whirlpool",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "name": "quick-attack",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/118.png"
+}

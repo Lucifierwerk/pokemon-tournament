@@ -1,0 +1,39 @@
+{
+  "id": 309,
+  "name": "electrike",
+  "name_ru": "Electrike",
+  "types": [
+    "electric"
+  ],
+  "hp": 40,
+  "attack": 45,
+  "defense": 40,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "ice-fang",
+      "type": "ice",
+      "power": 65,
+      "accuracy": 95
+    },
+    {
+      "name": "discharge",
+      "type": "electric",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/309.png"
+}

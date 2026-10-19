@@ -1,0 +1,39 @@
+{
+  "id": 258,
+  "name": "mudkip",
+  "name_ru": "Mudkip",
+  "types": [
+    "water"
+  ],
+  "hp": 50,
+  "attack": 70,
+  "defense": 50,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "amnesia",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/258.png"
+}

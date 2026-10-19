@@ -1,0 +1,39 @@
+{
+  "id": 185,
+  "name": "sudowoodo",
+  "name_ru": "Судовудо",
+  "types": [
+    "rock"
+  ],
+  "hp": 70,
+  "attack": 100,
+  "defense": 115,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "sucker-punch",
+      "type": "dark",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "hyper-beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/185.png"
+}

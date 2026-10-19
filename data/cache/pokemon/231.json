@@ -1,0 +1,39 @@
+{
+  "id": 231,
+  "name": "phanpy",
+  "name_ru": "Фэнпи",
+  "types": [
+    "ground"
+  ],
+  "hp": 90,
+  "attack": 60,
+  "defense": 60,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/231.png"
+}

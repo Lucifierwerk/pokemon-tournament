@@ -1,0 +1,39 @@
+{
+  "id": 352,
+  "name": "kecleon",
+  "name_ru": "Kecleon",
+  "types": [
+    "normal"
+  ],
+  "hp": 60,
+  "attack": 90,
+  "defense": 70,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "mega-punch",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 85
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-tomb",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 95
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/352.png"
+}

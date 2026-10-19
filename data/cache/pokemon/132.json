@@ -1,0 +1,21 @@
+{
+  "id": 132,
+  "name": "ditto",
+  "name_ru": "Дитто",
+  "types": [
+    "normal"
+  ],
+  "hp": 48,
+  "attack": 48,
+  "defense": 48,
+  "speed": 48,
+  "moves": [
+    {
+      "name": "transform",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png"
+}

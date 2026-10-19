@@ -1,0 +1,39 @@
+{
+  "id": 317,
+  "name": "swalot",
+  "name_ru": "Swalot",
+  "types": [
+    "poison"
+  ],
+  "hp": 100,
+  "attack": 73,
+  "defense": 83,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "water-pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/317.png"
+}

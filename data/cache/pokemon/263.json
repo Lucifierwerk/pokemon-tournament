@@ -1,0 +1,39 @@
+{
+  "id": 263,
+  "name": "zigzagoon",
+  "name_ru": "Zigzagoon",
+  "types": [
+    "normal"
+  ],
+  "hp": 38,
+  "attack": 30,
+  "defense": 41,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "rollout",
+      "type": "rock",
+      "power": 30,
+      "accuracy": 90
+    },
+    {
+      "name": "bestow",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/263.png"
+}

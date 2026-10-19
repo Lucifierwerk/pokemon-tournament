@@ -1,0 +1,39 @@
+{
+  "id": 320,
+  "name": "wailmer",
+  "name_ru": "Wailmer",
+  "types": [
+    "water"
+  ],
+  "hp": 130,
+  "attack": 70,
+  "defense": 35,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "weather-ball",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "steel-roller",
+      "type": "steel",
+      "power": 130,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/320.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 274,
+  "name": "nuzleaf",
+  "name_ru": "Nuzleaf",
+  "types": [
+    "grass",
+    "dark"
+  ],
+  "hp": 70,
+  "attack": 70,
+  "defense": 40,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rock-slide",
+      "type": "rock",
+      "power": 75,
+      "accuracy": 90
+    },
+    {
+      "name": "defog",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "cut",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/274.png"
+}

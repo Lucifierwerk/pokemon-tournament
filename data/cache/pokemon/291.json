@@ -1,0 +1,40 @@
+{
+  "id": 291,
+  "name": "ninjask",
+  "name_ru": "Ninjask",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 61,
+  "attack": 90,
+  "defense": 45,
+  "speed": 160,
+  "moves": [
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "laser-focus",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "struggle-bug",
+      "type": "bug",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/291.png"
+}

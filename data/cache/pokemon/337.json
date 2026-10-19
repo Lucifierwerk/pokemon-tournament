@@ -1,0 +1,40 @@
+{
+  "id": 337,
+  "name": "lunatone",
+  "name_ru": "Lunatone",
+  "types": [
+    "rock",
+    "psychic"
+  ],
+  "hp": 90,
+  "attack": 55,
+  "defense": 65,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rollout",
+      "type": "rock",
+      "power": 30,
+      "accuracy": 90
+    },
+    {
+      "name": "reflect",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hyper-beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/337.png"
+}

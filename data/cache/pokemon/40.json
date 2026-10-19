@@ -1,0 +1,40 @@
+{
+  "id": 40,
+  "name": "wigglytuff",
+  "name_ru": "Виглитаф",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "hp": 140,
+  "attack": 70,
+  "defense": 45,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "echoed-voice",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "spit-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "trailblaze",
+      "type": "grass",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "last-resort",
+      "type": "normal",
+      "power": 140,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/40.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 392,
+  "name": "infernape",
+  "name_ru": "Infernape",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "hp": 76,
+  "attack": 104,
+  "defense": 71,
+  "speed": 108,
+  "moves": [
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "taunt",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "agility",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "upper-hand",
+      "type": "fighting",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/392.png"
+}

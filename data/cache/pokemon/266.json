@@ -1,0 +1,39 @@
+{
+  "id": 266,
+  "name": "silcoon",
+  "name_ru": "Silcoon",
+  "types": [
+    "bug"
+  ],
+  "hp": 50,
+  "attack": 35,
+  "defense": 55,
+  "speed": 15,
+  "moves": [
+    {
+      "name": "string-shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "harden",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "poison-sting",
+      "type": "poison",
+      "power": 15,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/266.png"
+}

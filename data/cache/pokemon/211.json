@@ -1,0 +1,40 @@
+{
+  "id": 211,
+  "name": "qwilfish",
+  "name_ru": "Квилфиш",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "hp": 65,
+  "attack": 95,
+  "defense": 85,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "fell-stinger",
+      "type": "bug",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "poison-tail",
+      "type": "poison",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/211.png"
+}

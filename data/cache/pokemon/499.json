@@ -1,0 +1,40 @@
+{
+  "id": 499,
+  "name": "pignite",
+  "name_ru": "Pignite",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "hp": 90,
+  "attack": 93,
+  "defense": 55,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "will-o-wisp",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "thrash",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "bulk-up",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/499.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 101,
+  "name": "electrode",
+  "name_ru": "Электрод",
+  "types": [
+    "electric"
+  ],
+  "hp": 60,
+  "attack": 50,
+  "defense": 70,
+  "speed": 150,
+  "moves": [
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "hyper-beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "teleport",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/101.png"
+}

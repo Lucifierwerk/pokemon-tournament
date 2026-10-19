@@ -1,0 +1,39 @@
+{
+  "id": 355,
+  "name": "duskull",
+  "name_ru": "Duskull",
+  "types": [
+    "ghost"
+  ],
+  "hp": 20,
+  "attack": 40,
+  "defense": 90,
+  "speed": 25,
+  "moves": [
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "leech-life",
+      "type": "bug",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/355.png"
+}

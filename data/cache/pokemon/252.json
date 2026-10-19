@@ -1,0 +1,39 @@
+{
+  "id": 252,
+  "name": "treecko",
+  "name_ru": "Treecko",
+  "types": [
+    "grass"
+  ],
+  "hp": 40,
+  "attack": 45,
+  "defense": 35,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mega-punch",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 85
+    },
+    {
+      "name": "crunch",
+      "type": "dark",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "flash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/252.png"
+}

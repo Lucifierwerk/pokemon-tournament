@@ -1,0 +1,39 @@
+{
+  "id": 387,
+  "name": "turtwig",
+  "name_ru": "Turtwig",
+  "types": [
+    "grass"
+  ],
+  "hp": 55,
+  "attack": 68,
+  "defense": 64,
+  "speed": 31,
+  "moves": [
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "absorb",
+      "type": "grass",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "stealth-rock",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/387.png"
+}

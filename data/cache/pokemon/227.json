@@ -1,0 +1,40 @@
+{
+  "id": 227,
+  "name": "skarmory",
+  "name_ru": "Скармори",
+  "types": [
+    "steel",
+    "flying"
+  ],
+  "hp": 65,
+  "attack": 80,
+  "defense": 140,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "brave-bird",
+      "type": "flying",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "wing-attack",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "sky-drop",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/227.png"
+}

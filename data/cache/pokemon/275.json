@@ -1,0 +1,40 @@
+{
+  "id": 275,
+  "name": "shiftry",
+  "name_ru": "Shiftry",
+  "types": [
+    "grass",
+    "dark"
+  ],
+  "hp": 90,
+  "attack": 100,
+  "defense": 60,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "bounce",
+      "type": "flying",
+      "power": 85,
+      "accuracy": 85
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "energy-ball",
+      "type": "grass",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/275.png"
+}

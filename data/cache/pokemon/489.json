@@ -1,0 +1,39 @@
+{
+  "id": 489,
+  "name": "phione",
+  "name_ru": "Phione",
+  "types": [
+    "water"
+  ],
+  "hp": 80,
+  "attack": 80,
+  "defense": 80,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "heal-bell",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "ice-beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/489.png"
+}

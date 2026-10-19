@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "name": "nidoran-m",
+  "name_ru": "Нидоран♂",
+  "types": [
+    "poison"
+  ],
+  "hp": 46,
+  "attack": 57,
+  "defense": 40,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "leer",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "amnesia",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "disable",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/32.png"
+}

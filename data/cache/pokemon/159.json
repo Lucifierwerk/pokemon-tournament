@@ -1,0 +1,39 @@
+{
+  "id": 159,
+  "name": "croconaw",
+  "name_ru": "Крокенау",
+  "types": [
+    "water"
+  ],
+  "hp": 65,
+  "attack": 80,
+  "defense": 80,
+  "speed": 58,
+  "moves": [
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "water-pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "metal-claw",
+      "type": "steel",
+      "power": 50,
+      "accuracy": 95
+    },
+    {
+      "name": "uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/159.png"
+}

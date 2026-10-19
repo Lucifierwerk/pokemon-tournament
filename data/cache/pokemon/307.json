@@ -1,0 +1,40 @@
+{
+  "id": 307,
+  "name": "meditite",
+  "name_ru": "Meditite",
+  "types": [
+    "fighting",
+    "psychic"
+  ],
+  "hp": 30,
+  "attack": 40,
+  "defense": 55,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "bullet-punch",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/307.png"
+}

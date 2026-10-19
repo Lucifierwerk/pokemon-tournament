@@ -1,0 +1,39 @@
+{
+  "id": 328,
+  "name": "trapinch",
+  "name_ru": "Trapinch",
+  "types": [
+    "ground"
+  ],
+  "hp": 45,
+  "attack": 100,
+  "defense": 45,
+  "speed": 10,
+  "moves": [
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "stealth-rock",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/328.png"
+}

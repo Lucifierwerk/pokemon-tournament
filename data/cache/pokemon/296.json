@@ -1,0 +1,39 @@
+{
+  "id": 296,
+  "name": "makuhita",
+  "name_ru": "Makuhita",
+  "types": [
+    "fighting"
+  ],
+  "hp": 72,
+  "attack": 60,
+  "defense": 30,
+  "speed": 25,
+  "moves": [
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "poison-jab",
+      "type": "poison",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "retaliate",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/296.png"
+}

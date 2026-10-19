@@ -1,0 +1,40 @@
+{
+  "id": 396,
+  "name": "starly",
+  "name_ru": "Starly",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 40,
+  "attack": 55,
+  "defense": 30,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "quick-attack",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "wing-attack",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "air-cutter",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/396.png"
+}

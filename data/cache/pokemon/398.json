@@ -1,0 +1,40 @@
+{
+  "id": 398,
+  "name": "staraptor",
+  "name_ru": "Staraptor",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 85,
+  "attack": 120,
+  "defense": 70,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "air-cutter",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 95
+    },
+    {
+      "name": "roost",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "whirlwind",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "twister",
+      "type": "dragon",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/398.png"
+}

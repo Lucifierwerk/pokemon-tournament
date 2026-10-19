@@ -1,0 +1,39 @@
+{
+  "id": 312,
+  "name": "minun",
+  "name_ru": "Minun",
+  "types": [
+    "electric"
+  ],
+  "hp": 60,
+  "attack": 40,
+  "defense": 50,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "baton-pass",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "electro-ball",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "entrainment",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/312.png"
+}

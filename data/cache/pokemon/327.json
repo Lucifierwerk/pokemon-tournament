@@ -1,0 +1,39 @@
+{
+  "id": 327,
+  "name": "spinda",
+  "name_ru": "Spinda",
+  "types": [
+    "normal"
+  ],
+  "hp": 60,
+  "attack": 60,
+  "defense": 60,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "role-play",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sunny-day",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rapid-spin",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "covet",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/327.png"
+}

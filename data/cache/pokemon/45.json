@@ -1,0 +1,40 @@
+{
+  "id": 45,
+  "name": "vileplume",
+  "name_ru": "Вайлплюм",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 75,
+  "attack": 80,
+  "defense": 85,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "dazzling-gleam",
+      "type": "fairy",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "sleep-powder",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 75
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hyper-beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/45.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 107,
+  "name": "hitmonchan",
+  "name_ru": "Хитмончан",
+  "types": [
+    "fighting"
+  ],
+  "hp": 50,
+  "attack": 105,
+  "defense": 79,
+  "speed": 76,
+  "moves": [
+    {
+      "name": "revenge",
+      "type": "fighting",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/107.png"
+}

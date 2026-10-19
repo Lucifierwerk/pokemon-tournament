@@ -1,0 +1,40 @@
+{
+  "id": 425,
+  "name": "drifloon",
+  "name_ru": "Drifloon",
+  "types": [
+    "ghost",
+    "flying"
+  ],
+  "hp": 90,
+  "attack": 50,
+  "defense": 34,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "flash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "trick",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/425.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 34,
+  "name": "nidoking",
+  "name_ru": "Нидокинг",
+  "types": [
+    "poison",
+    "ground"
+  ],
+  "hp": 81,
+  "attack": 102,
+  "defense": 77,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "water-pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "echoed-voice",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "drill-run",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/34.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 256,
+  "name": "combusken",
+  "name_ru": "Combusken",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "hp": 60,
+  "attack": 85,
+  "defense": 60,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "reversal",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/256.png"
+}

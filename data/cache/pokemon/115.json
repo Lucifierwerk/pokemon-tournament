@@ -1,0 +1,39 @@
+{
+  "id": 115,
+  "name": "kangaskhan",
+  "name_ru": "Кангаскан",
+  "types": [
+    "normal"
+  ],
+  "hp": 105,
+  "attack": 95,
+  "defense": 80,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "leer",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "hammer-arm",
+      "type": "fighting",
+      "power": 100,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/115.png"
+}

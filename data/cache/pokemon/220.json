@@ -1,0 +1,40 @@
+{
+  "id": 220,
+  "name": "swinub",
+  "name_ru": "Свайнаб",
+  "types": [
+    "ice",
+    "ground"
+  ],
+  "hp": 50,
+  "attack": 50,
+  "defense": 40,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "smack-down",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "roar",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "freeze-dry",
+      "type": "ice",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/220.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 405,
+  "name": "luxray",
+  "name_ru": "Luxray",
+  "types": [
+    "electric"
+  ],
+  "hp": 80,
+  "attack": 120,
+  "defense": 79,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "flash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "spark",
+      "type": "electric",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "thunderbolt",
+      "type": "electric",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/405.png"
+}

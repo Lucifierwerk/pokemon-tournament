@@ -1,0 +1,40 @@
+{
+  "id": 103,
+  "name": "exeggutor",
+  "name_ru": "Экзегьютор",
+  "types": [
+    "grass",
+    "psychic"
+  ],
+  "hp": 95,
+  "attack": 95,
+  "defense": 85,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "explosion",
+      "type": "normal",
+      "power": 250,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/103.png"
+}

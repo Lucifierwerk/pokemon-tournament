@@ -1,0 +1,39 @@
+{
+  "id": 154,
+  "name": "meganium",
+  "name_ru": "Меганиум",
+  "types": [
+    "grass"
+  ],
+  "hp": 80,
+  "attack": 82,
+  "defense": 100,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "safeguard",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/154.png"
+}

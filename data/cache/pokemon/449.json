@@ -1,0 +1,39 @@
+{
+  "id": 449,
+  "name": "hippopotas",
+  "name_ru": "Hippopotas",
+  "types": [
+    "ground"
+  ],
+  "hp": 68,
+  "attack": 72,
+  "defense": 78,
+  "speed": 32,
+  "moves": [
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "thunder-fang",
+      "type": "electric",
+      "power": 65,
+      "accuracy": 95
+    },
+    {
+      "name": "sand-tomb",
+      "type": "ground",
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/449.png"
+}

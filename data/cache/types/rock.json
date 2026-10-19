@@ -1,0 +1,14 @@
+{
+  "double_damage_to": [
+    "flying",
+    "bug",
+    "fire",
+    "ice"
+  ],
+  "half_damage_to": [
+    "fighting",
+    "ground",
+    "steel"
+  ],
+  "no_damage_to": []
+}

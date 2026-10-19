@@ -1,0 +1,40 @@
+{
+  "id": 280,
+  "name": "ralts",
+  "name_ru": "Ralts",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "hp": 28,
+  "attack": 25,
+  "defense": 25,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "grass-knot",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "disarming-voice",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/280.png"
+}

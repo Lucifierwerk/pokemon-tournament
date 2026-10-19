@@ -1,0 +1,40 @@
+{
+  "id": 476,
+  "name": "probopass",
+  "name_ru": "Probopass",
+  "types": [
+    "rock",
+    "steel"
+  ],
+  "hp": 60,
+  "attack": 55,
+  "defense": 145,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "magic-coat",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "metal-sound",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rock-throw",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/476.png"
+}

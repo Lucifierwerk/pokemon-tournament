@@ -1,0 +1,39 @@
+{
+  "id": 56,
+  "name": "mankey",
+  "name_ru": "Мэнки",
+  "types": [
+    "fighting"
+  ],
+  "hp": 40,
+  "attack": 80,
+  "defense": 35,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/56.png"
+}

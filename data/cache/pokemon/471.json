@@ -1,0 +1,39 @@
+{
+  "id": 471,
+  "name": "glaceon",
+  "name_ru": "Glaceon",
+  "types": [
+    "ice"
+  ],
+  "hp": 65,
+  "attack": 60,
+  "defense": 110,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "focus-energy",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/471.png"
+}

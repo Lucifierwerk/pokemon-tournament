@@ -1,0 +1,40 @@
+{
+  "id": 164,
+  "name": "noctowl",
+  "name_ru": "Ноктаул",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 100,
+  "attack": 50,
+  "defense": 50,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "dream-eater",
+      "type": "psychic",
+      "power": 100,
+      "accuracy": 100
+    },
+    {
+      "name": "growl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "psycho-shift",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "recycle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/164.png"
+}

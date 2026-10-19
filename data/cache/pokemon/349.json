@@ -1,0 +1,39 @@
+{
+  "id": 349,
+  "name": "feebas",
+  "name_ru": "Feebas",
+  "types": [
+    "water"
+  ],
+  "hp": 20,
+  "attack": 15,
+  "defense": 20,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "surf",
+      "type": "water",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "mist",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/349.png"
+}

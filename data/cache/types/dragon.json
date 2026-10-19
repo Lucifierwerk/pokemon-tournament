@@ -1,0 +1,11 @@
+{
+  "double_damage_to": [
+    "dragon"
+  ],
+  "half_damage_to": [
+    "steel"
+  ],
+  "no_damage_to": [
+    "fairy"
+  ]
+}

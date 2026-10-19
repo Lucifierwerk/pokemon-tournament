@@ -1,0 +1,39 @@
+{
+  "id": 217,
+  "name": "ursaring",
+  "name_ru": "Урсаринг",
+  "types": [
+    "normal"
+  ],
+  "hp": 90,
+  "attack": 130,
+  "defense": 75,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "torment",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/217.png"
+}

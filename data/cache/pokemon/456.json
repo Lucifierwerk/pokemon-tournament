@@ -1,0 +1,39 @@
+{
+  "id": 456,
+  "name": "finneon",
+  "name_ru": "Finneon",
+  "types": [
+    "water"
+  ],
+  "hp": 49,
+  "attack": 49,
+  "defense": 56,
+  "speed": 66,
+  "moves": [
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "psybeam",
+      "type": "psychic",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "tickle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/456.png"
+}

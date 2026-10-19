@@ -1,0 +1,40 @@
+{
+  "id": 308,
+  "name": "medicham",
+  "name_ru": "Medicham",
+  "types": [
+    "fighting",
+    "psychic"
+  ],
+  "hp": 60,
+  "attack": 60,
+  "defense": 75,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "psychic-terrain",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "low-kick",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/308.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 384,
+  "name": "rayquaza",
+  "name_ru": "Rayquaza",
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "hp": 105,
+  "attack": 150,
+  "defense": 90,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "defog",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "aerial-ace",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "ancient-power",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/384.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 332,
+  "name": "cacturne",
+  "name_ru": "Cacturne",
+  "types": [
+    "grass",
+    "dark"
+  ],
+  "hp": 70,
+  "attack": 115,
+  "defense": 60,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic-spikes",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "role-play",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/332.png"
+}

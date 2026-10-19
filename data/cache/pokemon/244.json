@@ -1,0 +1,39 @@
+{
+  "id": 244,
+  "name": "entei",
+  "name_ru": "Энтей",
+  "types": [
+    "fire"
+  ],
+  "hp": 115,
+  "attack": 115,
+  "defense": 85,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "flame-charge",
+      "type": "fire",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "flame-wheel",
+      "type": "fire",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "ember",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/244.png"
+}

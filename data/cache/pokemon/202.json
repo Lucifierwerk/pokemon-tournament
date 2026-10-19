@@ -1,0 +1,39 @@
+{
+  "id": 202,
+  "name": "wobbuffet",
+  "name_ru": "Вобаффет",
+  "types": [
+    "psychic"
+  ],
+  "hp": 190,
+  "attack": 33,
+  "defense": 58,
+  "speed": 33,
+  "moves": [
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "charm",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "destiny-bond",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "encore",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/202.png"
+}

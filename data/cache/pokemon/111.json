@@ -1,0 +1,40 @@
+{
+  "id": 111,
+  "name": "rhyhorn",
+  "name_ru": "Райхорн",
+  "types": [
+    "ground",
+    "rock"
+  ],
+  "hp": 80,
+  "attack": 85,
+  "defense": 95,
+  "speed": 25,
+  "moves": [
+    {
+      "name": "aqua-tail",
+      "type": "water",
+      "power": 90,
+      "accuracy": 90
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/111.png"
+}

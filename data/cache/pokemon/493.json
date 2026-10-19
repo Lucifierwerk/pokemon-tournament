@@ -1,0 +1,39 @@
+{
+  "id": 493,
+  "name": "arceus",
+  "name_ru": "Arceus",
+  "types": [
+    "normal"
+  ],
+  "hp": 120,
+  "attack": 120,
+  "defense": 120,
+  "speed": 120,
+  "moves": [
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "refresh",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "taunt",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "foul-play",
+      "type": "dark",
+      "power": 95,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/493.png"
+}

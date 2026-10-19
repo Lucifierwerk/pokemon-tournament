@@ -1,0 +1,40 @@
+{
+  "id": 208,
+  "name": "steelix",
+  "name_ru": "Стиликс",
+  "types": [
+    "steel",
+    "ground"
+  ],
+  "hp": 75,
+  "attack": 85,
+  "defense": 200,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "high-horsepower",
+      "type": "ground",
+      "power": 95,
+      "accuracy": 95
+    },
+    {
+      "name": "screech",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "fire-fang",
+      "type": "fire",
+      "power": 65,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/208.png"
+}

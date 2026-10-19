@@ -1,0 +1,39 @@
+{
+  "id": 175,
+  "name": "togepi",
+  "name_ru": "Тогепи",
+  "types": [
+    "fairy"
+  ],
+  "hp": 35,
+  "attack": 20,
+  "defense": 65,
+  "speed": 20,
+  "moves": [
+    {
+      "name": "work-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "extrasensory",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "hyper-voice",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/175.png"
+}

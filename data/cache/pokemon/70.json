@@ -1,0 +1,40 @@
+{
+  "id": 70,
+  "name": "weepinbell",
+  "name_ru": "Випинбэл",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "hp": 65,
+  "attack": 90,
+  "defense": 50,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "sleep-powder",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 75
+    },
+    {
+      "name": "sweet-scent",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/70.png"
+}

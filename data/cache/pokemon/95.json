@@ -1,0 +1,40 @@
+{
+  "id": 95,
+  "name": "onix",
+  "name_ru": "Оникс",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "hp": 35,
+  "attack": 45,
+  "defense": 160,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "slam",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 75
+    },
+    {
+      "name": "dragon-tail",
+      "type": "dragon",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "taunt",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-climb",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png"
+}

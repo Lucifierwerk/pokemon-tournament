@@ -1,0 +1,40 @@
+{
+  "id": 381,
+  "name": "latios",
+  "name_ru": "Latios",
+  "types": [
+    "dragon",
+    "psychic"
+  ],
+  "hp": 80,
+  "attack": 90,
+  "defense": 80,
+  "speed": 110,
+  "moves": [
+    {
+      "name": "chilling-water",
+      "type": "water",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "whirlpool",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "name": "shadow-claw",
+      "type": "ghost",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/381.png"
+}

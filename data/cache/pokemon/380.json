@@ -1,0 +1,40 @@
+{
+  "id": 380,
+  "name": "latias",
+  "name_ru": "Latias",
+  "types": [
+    "dragon",
+    "psychic"
+  ],
+  "hp": 80,
+  "attack": 80,
+  "defense": 90,
+  "speed": 110,
+  "moves": [
+    {
+      "name": "psywave",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "tri-attack",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "defog",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "dream-eater",
+      "type": "psychic",
+      "power": 100,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/380.png"
+}

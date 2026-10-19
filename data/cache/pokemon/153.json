@@ -1,0 +1,39 @@
+{
+  "id": 153,
+  "name": "bayleef",
+  "name_ru": "Байлиф",
+  "types": [
+    "grass"
+  ],
+  "hp": 60,
+  "attack": 62,
+  "defense": 80,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "seed-bomb",
+      "type": "grass",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "poison-powder",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 75
+    },
+    {
+      "name": "energy-ball",
+      "type": "grass",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/153.png"
+}

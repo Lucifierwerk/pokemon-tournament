@@ -1,0 +1,40 @@
+{
+  "id": 194,
+  "name": "wooper",
+  "name_ru": "Вупер",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "hp": 55,
+  "attack": 45,
+  "defense": 45,
+  "speed": 15,
+  "moves": [
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/194.png"
+}

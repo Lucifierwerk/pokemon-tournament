@@ -1,0 +1,39 @@
+{
+  "id": 336,
+  "name": "seviper",
+  "name_ru": "Seviper",
+  "types": [
+    "poison"
+  ],
+  "hp": 73,
+  "attack": 100,
+  "defense": 60,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "lash-out",
+      "type": "dark",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "giga-drain",
+      "type": "grass",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/336.png"
+}

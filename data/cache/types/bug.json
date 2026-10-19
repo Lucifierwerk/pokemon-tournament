@@ -1,0 +1,17 @@
+{
+  "double_damage_to": [
+    "grass",
+    "psychic",
+    "dark"
+  ],
+  "half_damage_to": [
+    "fighting",
+    "flying",
+    "poison",
+    "ghost",
+    "steel",
+    "fire",
+    "fairy"
+  ],
+  "no_damage_to": []
+}

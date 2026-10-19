@@ -1,0 +1,40 @@
+{
+  "id": 333,
+  "name": "swablu",
+  "name_ru": "Swablu",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 45,
+  "attack": 40,
+  "defense": 60,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "perish-song",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "peck",
+      "type": "flying",
+      "power": 35,
+      "accuracy": 100
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "moonblast",
+      "type": "fairy",
+      "power": 95,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/333.png"
+}

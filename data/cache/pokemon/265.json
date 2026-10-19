@@ -1,0 +1,39 @@
+{
+  "id": 265,
+  "name": "wurmple",
+  "name_ru": "Wurmple",
+  "types": [
+    "bug"
+  ],
+  "hp": 45,
+  "attack": 45,
+  "defense": 35,
+  "speed": 20,
+  "moves": [
+    {
+      "name": "string-shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "electroweb",
+      "type": "electric",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "poison-sting",
+      "type": "poison",
+      "power": 15,
+      "accuracy": 100
+    },
+    {
+      "name": "tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/265.png"
+}

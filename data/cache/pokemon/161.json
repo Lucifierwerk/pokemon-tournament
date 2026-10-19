@@ -1,0 +1,39 @@
+{
+  "id": 161,
+  "name": "sentret",
+  "name_ru": "Сентрет",
+  "types": [
+    "normal"
+  ],
+  "hp": 35,
+  "attack": 46,
+  "defense": 34,
+  "speed": 20,
+  "moves": [
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "trailblaze",
+      "type": "grass",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/161.png"
+}

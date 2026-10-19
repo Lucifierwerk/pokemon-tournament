@@ -1,0 +1,40 @@
+{
+  "id": 12,
+  "name": "butterfree",
+  "name_ru": "Баттерфри",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 60,
+  "attack": 45,
+  "defense": 50,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "rage-powder",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/12.png"
+}

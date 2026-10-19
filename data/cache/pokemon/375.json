@@ -1,0 +1,40 @@
+{
+  "id": 375,
+  "name": "metang",
+  "name_ru": "Metang",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "hp": 60,
+  "attack": 75,
+  "defense": 100,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "sandstorm",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "defense-curl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/375.png"
+}

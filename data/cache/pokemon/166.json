@@ -1,0 +1,40 @@
+{
+  "id": 166,
+  "name": "ledian",
+  "name_ru": "Лединн",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 55,
+  "attack": 35,
+  "defense": 50,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "bug-buzz",
+      "type": "bug",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "air-cutter",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 95
+    },
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/166.png"
+}

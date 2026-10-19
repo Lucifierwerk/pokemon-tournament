@@ -1,0 +1,40 @@
+{
+  "id": 444,
+  "name": "gabite",
+  "name_ru": "Gabite",
+  "types": [
+    "dragon",
+    "ground"
+  ],
+  "hp": 68,
+  "attack": 90,
+  "defense": 65,
+  "speed": 82,
+  "moves": [
+    {
+      "name": "scary-face",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "iron-head",
+      "type": "steel",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "hone-claws",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/444.png"
+}

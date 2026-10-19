@@ -1,0 +1,39 @@
+{
+  "id": 497,
+  "name": "serperior",
+  "name_ru": "Serperior",
+  "types": [
+    "grass"
+  ],
+  "hp": 75,
+  "attack": 75,
+  "defense": 95,
+  "speed": 113,
+  "moves": [
+    {
+      "name": "swords-dance",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "leaf-tornado",
+      "type": "grass",
+      "power": 65,
+      "accuracy": 90
+    },
+    {
+      "name": "sweet-scent",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "grass-knot",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/497.png"
+}

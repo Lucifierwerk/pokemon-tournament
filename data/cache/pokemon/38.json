@@ -1,0 +1,39 @@
+{
+  "id": 38,
+  "name": "ninetales",
+  "name_ru": "Найнтейлс",
+  "types": [
+    "fire"
+  ],
+  "hp": 73,
+  "attack": 76,
+  "defense": 75,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "quick-attack",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "disable",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "overheat",
+      "type": "fire",
+      "power": 130,
+      "accuracy": 90
+    },
+    {
+      "name": "extrasensory",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/38.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 346,
+  "name": "cradily",
+  "name_ru": "Cradily",
+  "types": [
+    "rock",
+    "grass"
+  ],
+  "hp": 86,
+  "attack": 81,
+  "defense": 97,
+  "speed": 43,
+  "moves": [
+    {
+      "name": "bullet-seed",
+      "type": "grass",
+      "power": 25,
+      "accuracy": 100
+    },
+    {
+      "name": "meteor-beam",
+      "type": "rock",
+      "power": 120,
+      "accuracy": 90
+    },
+    {
+      "name": "stone-edge",
+      "type": "rock",
+      "power": 100,
+      "accuracy": 80
+    },
+    {
+      "name": "psych-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/346.png"
+}

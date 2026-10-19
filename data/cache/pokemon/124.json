@@ -1,0 +1,40 @@
+{
+  "id": 124,
+  "name": "jynx",
+  "name_ru": "Джинкс",
+  "types": [
+    "ice",
+    "psychic"
+  ],
+  "hp": 65,
+  "attack": 50,
+  "defense": 35,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "fake-tears",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mega-punch",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 85
+    },
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "seismic-toss",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/124.png"
+}

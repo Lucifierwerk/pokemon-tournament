@@ -1,0 +1,40 @@
+{
+  "id": 426,
+  "name": "drifblim",
+  "name_ru": "Drifblim",
+  "types": [
+    "ghost",
+    "flying"
+  ],
+  "hp": 150,
+  "attack": 80,
+  "defense": 44,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "tailwind",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "destiny-bond",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "defog",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "recycle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/426.png"
+}

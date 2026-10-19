@@ -1,0 +1,39 @@
+{
+  "id": 324,
+  "name": "torkoal",
+  "name_ru": "Torkoal",
+  "types": [
+    "fire"
+  ],
+  "hp": 70,
+  "attack": 85,
+  "defense": 140,
+  "speed": 20,
+  "moves": [
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "stealth-rock",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "solar-beam",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "flail",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/324.png"
+}

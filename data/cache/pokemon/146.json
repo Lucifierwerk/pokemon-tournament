@@ -1,0 +1,40 @@
+{
+  "id": 146,
+  "name": "moltres",
+  "name_ru": "Молтрес",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "hp": 90,
+  "attack": 100,
+  "defense": 90,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "weather-ball",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "u-turn",
+      "type": "bug",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "burn-up",
+      "type": "fire",
+      "power": 130,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/146.png"
+}

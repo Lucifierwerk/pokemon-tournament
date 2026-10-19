@@ -1,0 +1,40 @@
+{
+  "id": 330,
+  "name": "flygon",
+  "name_ru": "Flygon",
+  "types": [
+    "ground",
+    "dragon"
+  ],
+  "hp": 80,
+  "attack": 100,
+  "defense": 80,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "vacuum-wave",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/330.png"
+}

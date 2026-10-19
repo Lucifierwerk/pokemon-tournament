@@ -1,0 +1,39 @@
+{
+  "id": 488,
+  "name": "cresselia",
+  "name_ru": "Cresselia",
+  "types": [
+    "psychic"
+  ],
+  "hp": 120,
+  "attack": 70,
+  "defense": 110,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "telekinesis",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "psychic",
+      "type": "psychic",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "stored-power",
+      "type": "psychic",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/488.png"
+}

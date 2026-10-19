@@ -1,0 +1,6 @@
+{
+  "name": "corrosive-gas",
+  "type": "poison",
+  "power": 40,
+  "accuracy": 100
+}

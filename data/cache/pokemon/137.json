@@ -1,0 +1,39 @@
+{
+  "id": 137,
+  "name": "porygon",
+  "name_ru": "Порайгон",
+  "types": [
+    "normal"
+  ],
+  "hp": 65,
+  "attack": 60,
+  "defense": 70,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "aerial-ace",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "psybeam",
+      "type": "psychic",
+      "power": 65,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/137.png"
+}

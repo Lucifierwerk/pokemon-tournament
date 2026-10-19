@@ -1,0 +1,40 @@
+{
+  "id": 47,
+  "name": "parasect",
+  "name_ru": "Парасект",
+  "types": [
+    "bug",
+    "grass"
+  ],
+  "hp": 60,
+  "attack": 95,
+  "defense": 80,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "bide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "cut",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/47.png"
+}

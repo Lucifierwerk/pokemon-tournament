@@ -1,0 +1,40 @@
+{
+  "id": 290,
+  "name": "nincada",
+  "name_ru": "Nincada",
+  "types": [
+    "bug",
+    "ground"
+  ],
+  "hp": 31,
+  "attack": 45,
+  "defense": 90,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "x-scissor",
+      "type": "bug",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "fury-swipes",
+      "type": "normal",
+      "power": 18,
+      "accuracy": 80
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/290.png"
+}

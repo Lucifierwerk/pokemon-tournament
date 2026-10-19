@@ -1,0 +1,40 @@
+{
+  "id": 454,
+  "name": "toxicroak",
+  "name_ru": "Toxicroak",
+  "types": [
+    "poison",
+    "fighting"
+  ],
+  "hp": 83,
+  "attack": 106,
+  "defense": 65,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "focus-blast",
+      "type": "fighting",
+      "power": 120,
+      "accuracy": 70
+    },
+    {
+      "name": "low-sweep",
+      "type": "fighting",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/454.png"
+}

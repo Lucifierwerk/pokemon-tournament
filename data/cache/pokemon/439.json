@@ -1,0 +1,40 @@
+{
+  "id": 439,
+  "name": "mime-jr",
+  "name_ru": "Mime-jr",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "hp": 20,
+  "attack": 25,
+  "defense": 45,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/439.png"
+}

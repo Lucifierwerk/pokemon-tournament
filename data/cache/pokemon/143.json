@@ -1,0 +1,39 @@
+{
+  "id": 143,
+  "name": "snorlax",
+  "name_ru": "Снорлакс",
+  "types": [
+    "normal"
+  ],
+  "hp": 160,
+  "attack": 110,
+  "defense": 65,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-slide",
+      "type": "rock",
+      "power": 75,
+      "accuracy": 90
+    },
+    {
+      "name": "self-destruct",
+      "type": "normal",
+      "power": 200,
+      "accuracy": 100
+    },
+    {
+      "name": "block",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png"
+}

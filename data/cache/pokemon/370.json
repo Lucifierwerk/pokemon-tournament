@@ -1,0 +1,39 @@
+{
+  "id": 370,
+  "name": "luvdisc",
+  "name_ru": "Luvdisc",
+  "types": [
+    "water"
+  ],
+  "hp": 43,
+  "attack": 30,
+  "defense": 55,
+  "speed": 97,
+  "moves": [
+    {
+      "name": "double-edge",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "soak",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/370.png"
+}

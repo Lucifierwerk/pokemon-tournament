@@ -1,0 +1,40 @@
+{
+  "id": 298,
+  "name": "azurill",
+  "name_ru": "Azurill",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "hp": 50,
+  "attack": 20,
+  "defense": 40,
+  "speed": 20,
+  "moves": [
+    {
+      "name": "present",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "whirlpool",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/298.png"
+}

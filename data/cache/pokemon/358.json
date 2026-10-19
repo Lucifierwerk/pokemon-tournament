@@ -1,0 +1,39 @@
+{
+  "id": 358,
+  "name": "chimecho",
+  "name_ru": "Chimecho",
+  "types": [
+    "psychic"
+  ],
+  "hp": 75,
+  "attack": 50,
+  "defense": 80,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "energy-ball",
+      "type": "grass",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "yawn",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "grass-knot",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/358.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 117,
+  "name": "seadra",
+  "name_ru": "Сидра",
+  "types": [
+    "water"
+  ],
+  "hp": 55,
+  "attack": 65,
+  "defense": 95,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "hyper-beam",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "outrage",
+      "type": "dragon",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "clear-smog",
+      "type": "poison",
+      "power": 50,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/117.png"
+}

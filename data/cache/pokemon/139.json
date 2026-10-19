@@ -1,0 +1,40 @@
+{
+  "id": 139,
+  "name": "omastar",
+  "name_ru": "Омастар",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "hp": 70,
+  "attack": 60,
+  "defense": 125,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "sleep-talk",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/139.png"
+}

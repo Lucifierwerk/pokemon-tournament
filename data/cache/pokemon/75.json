@@ -1,0 +1,40 @@
+{
+  "id": 75,
+  "name": "graveler",
+  "name_ru": "Грэвлер",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "hp": 55,
+  "attack": 95,
+  "defense": 115,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mud-shot",
+      "type": "ground",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/75.png"
+}

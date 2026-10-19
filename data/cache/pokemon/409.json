@@ -1,0 +1,39 @@
+{
+  "id": 409,
+  "name": "rampardos",
+  "name_ru": "Rampardos",
+  "types": [
+    "rock"
+  ],
+  "hp": 97,
+  "attack": 165,
+  "defense": 60,
+  "speed": 58,
+  "moves": [
+    {
+      "name": "slam",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 75
+    },
+    {
+      "name": "rock-polish",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "zen-headbutt",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 90
+    },
+    {
+      "name": "leer",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/409.png"
+}

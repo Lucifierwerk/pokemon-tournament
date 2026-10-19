@@ -1,0 +1,39 @@
+{
+  "id": 368,
+  "name": "gorebyss",
+  "name_ru": "Gorebyss",
+  "types": [
+    "water"
+  ],
+  "hp": 55,
+  "attack": 84,
+  "defense": 105,
+  "speed": 52,
+  "moves": [
+    {
+      "name": "hydro-pump",
+      "type": "water",
+      "power": 110,
+      "accuracy": 80
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "iron-defense",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/368.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 29,
+  "name": "nidoran-f",
+  "name_ru": "Нидоран♀",
+  "types": [
+    "poison"
+  ],
+  "hp": 55,
+  "attack": 47,
+  "defense": 52,
+  "speed": 41,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "growl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "flatter",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/29.png"
+}

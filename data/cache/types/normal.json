@@ -1,0 +1,10 @@
+{
+  "double_damage_to": [],
+  "half_damage_to": [
+    "rock",
+    "steel"
+  ],
+  "no_damage_to": [
+    "ghost"
+  ]
+}

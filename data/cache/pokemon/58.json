@@ -1,0 +1,39 @@
+{
+  "id": 58,
+  "name": "growlithe",
+  "name_ru": "Гроулит",
+  "types": [
+    "fire"
+  ],
+  "hp": 55,
+  "attack": 70,
+  "defense": 45,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "overheat",
+      "type": "fire",
+      "power": 130,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png"
+}

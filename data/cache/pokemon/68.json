@@ -1,0 +1,39 @@
+{
+  "id": 68,
+  "name": "machamp",
+  "name_ru": "Мэйчэмп",
+  "types": [
+    "fighting"
+  ],
+  "hp": 90,
+  "attack": 130,
+  "defense": 80,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "knock-off",
+      "type": "dark",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "low-sweep",
+      "type": "fighting",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png"
+}

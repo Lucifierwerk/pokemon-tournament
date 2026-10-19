@@ -1,0 +1,39 @@
+{
+  "id": 116,
+  "name": "horsea",
+  "name_ru": "Хорси",
+  "types": [
+    "water"
+  ],
+  "hp": 30,
+  "attack": 40,
+  "defense": 70,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "octazooka",
+      "type": "water",
+      "power": 65,
+      "accuracy": 85
+    },
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "disable",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "flip-turn",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/116.png"
+}

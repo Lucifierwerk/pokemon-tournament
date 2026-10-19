@@ -1,0 +1,40 @@
+{
+  "id": 178,
+  "name": "xatu",
+  "name_ru": "Ксату",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "hp": 65,
+  "attack": 75,
+  "defense": 70,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "ally-switch",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "roost",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "sucker-punch",
+      "type": "dark",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/178.png"
+}

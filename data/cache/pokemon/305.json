@@ -1,0 +1,40 @@
+{
+  "id": 305,
+  "name": "lairon",
+  "name_ru": "Lairon",
+  "types": [
+    "steel",
+    "rock"
+  ],
+  "hp": 60,
+  "attack": 90,
+  "defense": 140,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "magnet-rise",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/305.png"
+}

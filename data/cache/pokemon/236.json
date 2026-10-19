@@ -1,0 +1,39 @@
+{
+  "id": 236,
+  "name": "tyrogue",
+  "name_ru": "Тайрог",
+  "types": [
+    "fighting"
+  ],
+  "hp": 35,
+  "attack": 35,
+  "defense": 35,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "bulldoze",
+      "type": "ground",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "bullet-punch",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "work-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mind-reader",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/236.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 165,
+  "name": "ledyba",
+  "name_ru": "Ледиба",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "hp": 40,
+  "attack": 20,
+  "defense": 30,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "struggle-bug",
+      "type": "bug",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/165.png"
+}

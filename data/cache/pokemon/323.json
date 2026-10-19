@@ -1,0 +1,40 @@
+{
+  "id": 323,
+  "name": "camerupt",
+  "name_ru": "Camerupt",
+  "types": [
+    "fire",
+    "ground"
+  ],
+  "hp": 70,
+  "attack": 100,
+  "defense": 70,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "fissure",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 30
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/323.png"
+}

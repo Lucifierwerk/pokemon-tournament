@@ -1,0 +1,39 @@
+{
+  "id": 113,
+  "name": "chansey",
+  "name_ru": "Чэнси",
+  "types": [
+    "normal"
+  ],
+  "hp": 250,
+  "attack": 5,
+  "defense": 5,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "wild-charge",
+      "type": "electric",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "seismic-toss",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/113.png"
+}

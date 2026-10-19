@@ -1,0 +1,40 @@
+{
+  "id": 167,
+  "name": "spinarak",
+  "name_ru": "Спинарак",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "hp": 40,
+  "attack": 60,
+  "defense": 40,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "hone-claws",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bug-buzz",
+      "type": "bug",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/167.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 6,
+  "name": "charizard",
+  "name_ru": "Чаризард",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "hp": 78,
+  "attack": 84,
+  "defense": 78,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "fling",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "brick-break",
+      "type": "fighting",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "toxic",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 234,
+  "name": "stantler",
+  "name_ru": "Стэнтлер",
+  "types": [
+    "normal"
+  ],
+  "hp": 73,
+  "attack": 95,
+  "defense": 62,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "future-sight",
+      "type": "psychic",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "sand-attack",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "stored-power",
+      "type": "psychic",
+      "power": 20,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/234.png"
+}

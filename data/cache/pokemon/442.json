@@ -1,0 +1,40 @@
+{
+  "id": 442,
+  "name": "spiritomb",
+  "name_ru": "Spiritomb",
+  "types": [
+    "ghost",
+    "dark"
+  ],
+  "hp": 50,
+  "attack": 92,
+  "defense": 108,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "nasty-plot",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "burning-jealousy",
+      "type": "fire",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "sucker-punch",
+      "type": "dark",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "taunt",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/442.png"
+}

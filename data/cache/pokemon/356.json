@@ -1,0 +1,39 @@
+{
+  "id": 356,
+  "name": "dusclops",
+  "name_ru": "Dusclops",
+  "types": [
+    "ghost"
+  ],
+  "hp": 40,
+  "attack": 70,
+  "defense": 130,
+  "speed": 25,
+  "moves": [
+    {
+      "name": "revenge",
+      "type": "fighting",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "snatch",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "telekinesis",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/356.png"
+}

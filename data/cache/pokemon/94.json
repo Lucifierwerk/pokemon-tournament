@@ -1,0 +1,40 @@
+{
+  "id": 94,
+  "name": "gengar",
+  "name_ru": "Генгар",
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "hp": 60,
+  "attack": 65,
+  "defense": 60,
+  "speed": 110,
+  "moves": [
+    {
+      "name": "acid-spray",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "laser-focus",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png"
+}

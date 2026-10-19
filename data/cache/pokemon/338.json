@@ -1,0 +1,40 @@
+{
+  "id": 338,
+  "name": "solrock",
+  "name_ru": "Solrock",
+  "types": [
+    "rock",
+    "psychic"
+  ],
+  "hp": 90,
+  "attack": 95,
+  "defense": 85,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "swift",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "rock-blast",
+      "type": "rock",
+      "power": 25,
+      "accuracy": 90
+    },
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "will-o-wisp",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/338.png"
+}

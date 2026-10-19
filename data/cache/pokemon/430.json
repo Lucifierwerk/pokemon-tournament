@@ -1,0 +1,40 @@
+{
+  "id": 430,
+  "name": "honchkrow",
+  "name_ru": "Honchkrow",
+  "types": [
+    "dark",
+    "flying"
+  ],
+  "hp": 100,
+  "attack": 125,
+  "defense": 52,
+  "speed": 71,
+  "moves": [
+    {
+      "name": "calm-mind",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "haze",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "superpower",
+      "type": "fighting",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "brave-bird",
+      "type": "flying",
+      "power": 120,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/430.png"
+}

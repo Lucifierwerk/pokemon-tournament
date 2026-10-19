@@ -1,0 +1,39 @@
+{
+  "id": 53,
+  "name": "persian",
+  "name_ru": "Пёрсиан",
+  "types": [
+    "normal"
+  ],
+  "hp": 65,
+  "attack": 70,
+  "defense": 60,
+  "speed": 115,
+  "moves": [
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "metal-claw",
+      "type": "steel",
+      "power": 50,
+      "accuracy": 95
+    },
+    {
+      "name": "gunk-shot",
+      "type": "poison",
+      "power": 120,
+      "accuracy": 80
+    },
+    {
+      "name": "take-down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/53.png"
+}

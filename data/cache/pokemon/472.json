@@ -1,0 +1,40 @@
+{
+  "id": 472,
+  "name": "gliscor",
+  "name_ru": "Gliscor",
+  "types": [
+    "ground",
+    "flying"
+  ],
+  "hp": 75,
+  "attack": 95,
+  "defense": 125,
+  "speed": 95,
+  "moves": [
+    {
+      "name": "earth-power",
+      "type": "ground",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/472.png"
+}

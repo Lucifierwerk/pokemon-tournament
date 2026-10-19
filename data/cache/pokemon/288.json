@@ -1,0 +1,39 @@
+{
+  "id": 288,
+  "name": "vigoroth",
+  "name_ru": "Vigoroth",
+  "types": [
+    "normal"
+  ],
+  "hp": 80,
+  "attack": 80,
+  "defense": 80,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "mud-shot",
+      "type": "ground",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "flamethrower",
+      "type": "fire",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/288.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 54,
+  "name": "psyduck",
+  "name_ru": "Псайдак",
+  "types": [
+    "water"
+  ],
+  "hp": 50,
+  "attack": 52,
+  "defense": 48,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "skull-bash",
+      "type": "normal",
+      "power": 130,
+      "accuracy": 100
+    },
+    {
+      "name": "amnesia",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "role-play",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png"
+}

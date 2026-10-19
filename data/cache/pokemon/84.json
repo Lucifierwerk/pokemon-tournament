@@ -1,0 +1,40 @@
+{
+  "id": 84,
+  "name": "doduo",
+  "name_ru": "Додуо",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 35,
+  "attack": 85,
+  "defense": 45,
+  "speed": 75,
+  "moves": [
+    {
+      "name": "bide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "low-kick",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "aerial-ace",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/84.png"
+}

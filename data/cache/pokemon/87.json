@@ -1,0 +1,40 @@
+{
+  "id": 87,
+  "name": "dewgong",
+  "name_ru": "Дьюгонг",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "hp": 90,
+  "attack": 70,
+  "defense": 80,
+  "speed": 70,
+  "moves": [
+    {
+      "name": "entrainment",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "muddy-water",
+      "type": "water",
+      "power": 90,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/87.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 145,
+  "name": "zapdos",
+  "name_ru": "Зэпдос",
+  "types": [
+    "electric",
+    "flying"
+  ],
+  "hp": 90,
+  "attack": 90,
+  "defense": 85,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "drill-peck",
+      "type": "flying",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png"
+}

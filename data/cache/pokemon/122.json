@@ -1,0 +1,40 @@
+{
+  "id": 122,
+  "name": "mr-mime",
+  "name_ru": "Мистер Майм",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "hp": 40,
+  "attack": 45,
+  "defense": 65,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "psyshock",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "copycat",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "light-screen",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "metronome",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/122.png"
+}

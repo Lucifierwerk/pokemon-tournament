@@ -1,0 +1,40 @@
+{
+  "id": 198,
+  "name": "murkrow",
+  "name_ru": "Мёркроу",
+  "types": [
+    "dark",
+    "flying"
+  ],
+  "hp": 60,
+  "attack": 85,
+  "defense": 42,
+  "speed": 91,
+  "moves": [
+    {
+      "name": "natural-gift",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "endure",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/198.png"
+}

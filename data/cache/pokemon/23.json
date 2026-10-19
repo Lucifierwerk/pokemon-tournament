@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "name": "ekans",
+  "name_ru": "Экэнс",
+  "types": [
+    "poison"
+  ],
+  "hp": 35,
+  "attack": 60,
+  "defense": 44,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "trailblaze",
+      "type": "grass",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "swallow",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/23.png"
+}

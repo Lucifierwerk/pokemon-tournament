@@ -1,0 +1,39 @@
+{
+  "id": 9,
+  "name": "blastoise",
+  "name_ru": "Бластоиз",
+  "types": [
+    "water"
+  ],
+  "hp": 79,
+  "attack": 83,
+  "defense": 100,
+  "speed": 78,
+  "moves": [
+    {
+      "name": "helping-hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "false-swipe",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "skull-bash",
+      "type": "normal",
+      "power": 130,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png"
+}

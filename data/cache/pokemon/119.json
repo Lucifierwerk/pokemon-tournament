@@ -1,0 +1,39 @@
+{
+  "id": 119,
+  "name": "seaking",
+  "name_ru": "Сикинг",
+  "types": [
+    "water"
+  ],
+  "hp": 80,
+  "attack": 92,
+  "defense": 65,
+  "speed": 68,
+  "moves": [
+    {
+      "name": "dive",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "quick-attack",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/119.png"
+}

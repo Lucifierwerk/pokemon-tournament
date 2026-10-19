@@ -1,0 +1,39 @@
+{
+  "id": 300,
+  "name": "skitty",
+  "name_ru": "Skitty",
+  "types": [
+    "normal"
+  ],
+  "hp": 50,
+  "attack": 45,
+  "defense": 45,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "wild-charge",
+      "type": "electric",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "dig",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "foresight",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/300.png"
+}

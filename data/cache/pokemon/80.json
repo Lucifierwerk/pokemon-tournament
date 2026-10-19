@@ -1,0 +1,40 @@
+{
+  "id": 80,
+  "name": "slowbro",
+  "name_ru": "Слоубро",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "hp": 95,
+  "attack": 75,
+  "defense": 110,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "metronome",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "razor-shell",
+      "type": "water",
+      "power": 75,
+      "accuracy": 95
+    },
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png"
+}

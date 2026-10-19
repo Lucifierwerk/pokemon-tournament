@@ -1,0 +1,40 @@
+{
+  "id": 483,
+  "name": "dialga",
+  "name_ru": "Dialga",
+  "types": [
+    "steel",
+    "dragon"
+  ],
+  "hp": 100,
+  "attack": 120,
+  "defense": 120,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "bulldoze",
+      "type": "ground",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "rain-dance",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-tomb",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/483.png"
+}

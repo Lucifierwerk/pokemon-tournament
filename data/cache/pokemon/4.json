@@ -1,0 +1,39 @@
+{
+  "id": 4,
+  "name": "charmander",
+  "name_ru": "Чармандер",
+  "types": [
+    "fire"
+  ],
+  "hp": 39,
+  "attack": 52,
+  "defense": 43,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "defense-curl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "air-cutter",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 95
+    },
+    {
+      "name": "work-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png"
+}

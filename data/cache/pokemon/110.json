@@ -1,0 +1,39 @@
+{
+  "id": 110,
+  "name": "weezing",
+  "name_ru": "Уизинг",
+  "types": [
+    "poison"
+  ],
+  "hp": 65,
+  "attack": 90,
+  "defense": 120,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "will-o-wisp",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "double-hit",
+      "type": "normal",
+      "power": 35,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "round",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/110.png"
+}

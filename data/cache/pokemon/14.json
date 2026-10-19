@@ -1,0 +1,40 @@
+{
+  "id": 14,
+  "name": "kakuna",
+  "name_ru": "Какуна",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "hp": 45,
+  "attack": 25,
+  "defense": 50,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "iron-defense",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "string-shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "harden",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/14.png"
+}

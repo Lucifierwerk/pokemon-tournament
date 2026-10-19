@@ -1,0 +1,40 @@
+{
+  "id": 445,
+  "name": "garchomp",
+  "name_ru": "Garchomp",
+  "types": [
+    "dragon",
+    "ground"
+  ],
+  "hp": 108,
+  "attack": 130,
+  "defense": 95,
+  "speed": 102,
+  "moves": [
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "dig",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "dragon-cheer",
+      "type": "dragon",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png"
+}

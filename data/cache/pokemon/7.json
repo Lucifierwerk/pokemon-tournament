@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "name": "squirtle",
+  "name_ru": "Сквиртл",
+  "types": [
+    "water"
+  ],
+  "hp": 44,
+  "attack": 48,
+  "defense": 65,
+  "speed": 43,
+  "moves": [
+    {
+      "name": "whirlpool",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85
+    },
+    {
+      "name": "strength",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "work-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png"
+}

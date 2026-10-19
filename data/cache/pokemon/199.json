@@ -1,0 +1,40 @@
+{
+  "id": 199,
+  "name": "slowking",
+  "name_ru": "Слоукинг",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "hp": 95,
+  "attack": 75,
+  "defense": 80,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "water-pulse",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "psyshock",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/199.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 485,
+  "name": "heatran",
+  "name_ru": "Heatran",
+  "types": [
+    "fire",
+    "steel"
+  ],
+  "hp": 91,
+  "attack": 90,
+  "defense": 106,
+  "speed": 77,
+  "moves": [
+    {
+      "name": "heat-wave",
+      "type": "fire",
+      "power": 95,
+      "accuracy": 90
+    },
+    {
+      "name": "explosion",
+      "type": "normal",
+      "power": 250,
+      "accuracy": 100
+    },
+    {
+      "name": "solar-beam",
+      "type": "grass",
+      "power": 120,
+      "accuracy": 100
+    },
+    {
+      "name": "scary-face",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/485.png"
+}

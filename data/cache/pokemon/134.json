@@ -1,0 +1,39 @@
+{
+  "id": 134,
+  "name": "vaporeon",
+  "name_ru": "Вэпореон",
+  "types": [
+    "water"
+  ],
+  "hp": 130,
+  "attack": 65,
+  "defense": 60,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "aqua-ring",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "skull-bash",
+      "type": "normal",
+      "power": 130,
+      "accuracy": 100
+    },
+    {
+      "name": "retaliate",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/134.png"
+}

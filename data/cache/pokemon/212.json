@@ -1,0 +1,40 @@
+{
+  "id": 212,
+  "name": "scizor",
+  "name_ru": "Сайзор",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "hp": 70,
+  "attack": 130,
+  "defense": 100,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "tera-blast",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "vacuum-wave",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "leer",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/212.png"
+}

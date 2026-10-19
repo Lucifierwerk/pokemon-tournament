@@ -1,0 +1,40 @@
+{
+  "id": 436,
+  "name": "bronzor",
+  "name_ru": "Bronzor",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "hp": 57,
+  "attack": 24,
+  "defense": 86,
+  "speed": 23,
+  "moves": [
+    {
+      "name": "psywave",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "ancient-power",
+      "type": "rock",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "zen-headbutt",
+      "type": "psychic",
+      "power": 80,
+      "accuracy": 90
+    },
+    {
+      "name": "future-sight",
+      "type": "psychic",
+      "power": 120,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/436.png"
+}

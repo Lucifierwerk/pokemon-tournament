@@ -1,0 +1,39 @@
+{
+  "id": 273,
+  "name": "seedot",
+  "name_ru": "Seedot",
+  "types": [
+    "grass"
+  ],
+  "hp": 40,
+  "attack": 40,
+  "defense": 50,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "grassy-glide",
+      "type": "grass",
+      "power": 55,
+      "accuracy": 100
+    },
+    {
+      "name": "leaf-storm",
+      "type": "grass",
+      "power": 130,
+      "accuracy": 90
+    },
+    {
+      "name": "explosion",
+      "type": "normal",
+      "power": 250,
+      "accuracy": 100
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/273.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 138,
+  "name": "omanyte",
+  "name_ru": "Оманайт",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "hp": 35,
+  "attack": 40,
+  "defense": 100,
+  "speed": 35,
+  "moves": [
+    {
+      "name": "rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-polish",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "gyro-ball",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/138.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 343,
+  "name": "baltoy",
+  "name_ru": "Baltoy",
+  "types": [
+    "ground",
+    "psychic"
+  ],
+  "hp": 40,
+  "attack": 40,
+  "defense": 55,
+  "speed": 55,
+  "moves": [
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "earthquake",
+      "type": "ground",
+      "power": 100,
+      "accuracy": 100
+    },
+    {
+      "name": "grass-knot",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "signal-beam",
+      "type": "bug",
+      "power": 75,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/343.png"
+}

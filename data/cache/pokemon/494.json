@@ -1,0 +1,40 @@
+{
+  "id": 494,
+  "name": "victini",
+  "name_ru": "Victini",
+  "types": [
+    "psychic",
+    "fire"
+  ],
+  "hp": 100,
+  "attack": 100,
+  "defense": 100,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "flame-charge",
+      "type": "fire",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "inferno",
+      "type": "fire",
+      "power": 100,
+      "accuracy": 50
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/494.png"
+}

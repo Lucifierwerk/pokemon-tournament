@@ -1,0 +1,39 @@
+{
+  "id": 61,
+  "name": "poliwhirl",
+  "name_ru": "Поливёрл",
+  "types": [
+    "water"
+  ],
+  "hp": 65,
+  "attack": 65,
+  "defense": 65,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "surf",
+      "type": "water",
+      "power": 90,
+      "accuracy": 100
+    },
+    {
+      "name": "water-sport",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "splash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/61.png"
+}

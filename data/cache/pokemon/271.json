@@ -1,0 +1,40 @@
+{
+  "id": 271,
+  "name": "lombre",
+  "name_ru": "Lombre",
+  "types": [
+    "water",
+    "grass"
+  ],
+  "hp": 60,
+  "attack": 50,
+  "defense": 50,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "trailblaze",
+      "type": "grass",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "hail",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "double-team",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "leech-seed",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/271.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 187,
+  "name": "hoppip",
+  "name_ru": "Хоппип",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "hp": 35,
+  "attack": 35,
+  "defense": 40,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "charm",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "pay-day",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/187.png"
+}

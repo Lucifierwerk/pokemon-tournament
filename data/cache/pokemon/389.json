@@ -1,0 +1,40 @@
+{
+  "id": 389,
+  "name": "torterra",
+  "name_ru": "Torterra",
+  "types": [
+    "grass",
+    "ground"
+  ],
+  "hp": 95,
+  "attack": 109,
+  "defense": 105,
+  "speed": 56,
+  "moves": [
+    {
+      "name": "scary-face",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "frenzy-plant",
+      "type": "grass",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "iron-tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/389.png"
+}

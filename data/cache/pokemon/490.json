@@ -1,0 +1,39 @@
+{
+  "id": 490,
+  "name": "manaphy",
+  "name_ru": "Manaphy",
+  "types": [
+    "water"
+  ],
+  "hp": 100,
+  "attack": 100,
+  "defense": 100,
+  "speed": 100,
+  "moves": [
+    {
+      "name": "u-turn",
+      "type": "bug",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "baton-pass",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "flip-turn",
+      "type": "water",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "acid-armor",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/490.png"
+}

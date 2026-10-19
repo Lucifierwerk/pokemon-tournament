@@ -1,0 +1,39 @@
+{
+  "id": 294,
+  "name": "loudred",
+  "name_ru": "Loudred",
+  "types": [
+    "normal"
+  ],
+  "hp": 84,
+  "attack": 71,
+  "defense": 43,
+  "speed": 48,
+  "moves": [
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "low-kick",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "howl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/294.png"
+}

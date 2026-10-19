@@ -1,0 +1,12 @@
+{
+  "double_damage_to": [
+    "ghost",
+    "psychic"
+  ],
+  "half_damage_to": [
+    "dark"
+  ],
+  "no_damage_to": [
+    "normal"
+  ]
+}

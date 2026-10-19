@@ -1,0 +1,39 @@
+{
+  "id": 301,
+  "name": "delcatty",
+  "name_ru": "Delcatty",
+  "types": [
+    "normal"
+  ],
+  "hp": 70,
+  "attack": 65,
+  "defense": 65,
+  "speed": 90,
+  "moves": [
+    {
+      "name": "fake-out",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "psych-up",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "charge-beam",
+      "type": "electric",
+      "power": 50,
+      "accuracy": 90
+    },
+    {
+      "name": "thunder",
+      "type": "electric",
+      "power": 110,
+      "accuracy": 70
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/301.png"
+}

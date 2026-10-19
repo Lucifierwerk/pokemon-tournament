@@ -1,0 +1,39 @@
+{
+  "id": 86,
+  "name": "seel",
+  "name_ru": "Сил",
+  "types": [
+    "water"
+  ],
+  "hp": 65,
+  "attack": 45,
+  "defense": 55,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "muddy-water",
+      "type": "water",
+      "power": 90,
+      "accuracy": 85
+    },
+    {
+      "name": "horn-drill",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 30
+    },
+    {
+      "name": "body-slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "dive",
+      "type": "water",
+      "power": 80,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/86.png"
+}

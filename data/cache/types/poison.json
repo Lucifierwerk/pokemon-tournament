@@ -1,0 +1,15 @@
+{
+  "double_damage_to": [
+    "grass",
+    "fairy"
+  ],
+  "half_damage_to": [
+    "poison",
+    "ground",
+    "rock",
+    "ghost"
+  ],
+  "no_damage_to": [
+    "steel"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 270,
+  "name": "lotad",
+  "name_ru": "Lotad",
+  "types": [
+    "water",
+    "grass"
+  ],
+  "hp": 40,
+  "attack": 30,
+  "defense": 30,
+  "speed": 30,
+  "moves": [
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bubble-beam",
+      "type": "water",
+      "power": 65,
+      "accuracy": 100
+    },
+    {
+      "name": "rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/270.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 334,
+  "name": "altaria",
+  "name_ru": "Altaria",
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "hp": 75,
+  "attack": 70,
+  "defense": 90,
+  "speed": 80,
+  "moves": [
+    {
+      "name": "mimic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "fire-blast",
+      "type": "fire",
+      "power": 110,
+      "accuracy": 85
+    },
+    {
+      "name": "pluck",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/334.png"
+}

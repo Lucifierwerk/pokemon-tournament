@@ -1,0 +1,40 @@
+{
+  "id": 112,
+  "name": "rhydon",
+  "name_ru": "Рейдон",
+  "types": [
+    "ground",
+    "rock"
+  ],
+  "hp": 105,
+  "attack": 130,
+  "defense": 120,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "substitute",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "water-gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/112.png"
+}

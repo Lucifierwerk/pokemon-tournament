@@ -1,0 +1,39 @@
+{
+  "id": 28,
+  "name": "sandslash",
+  "name_ru": "Сэндслэш",
+  "types": [
+    "ground"
+  ],
+  "hp": 75,
+  "attack": 100,
+  "defense": 110,
+  "speed": 65,
+  "moves": [
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "detect",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "throat-chop",
+      "type": "dark",
+      "power": 80,
+      "accuracy": 100
+    },
+    {
+      "name": "rock-smash",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/28.png"
+}

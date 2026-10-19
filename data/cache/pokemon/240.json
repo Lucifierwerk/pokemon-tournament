@@ -1,0 +1,39 @@
+{
+  "id": 240,
+  "name": "magby",
+  "name_ru": "Мэгби",
+  "types": [
+    "fire"
+  ],
+  "hp": 45,
+  "attack": 75,
+  "defense": 37,
+  "speed": 83,
+  "moves": [
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "iron-tail",
+      "type": "steel",
+      "power": 100,
+      "accuracy": 75
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "flamethrower",
+      "type": "fire",
+      "power": 90,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/240.png"
+}

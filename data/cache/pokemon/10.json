@@ -1,0 +1,39 @@
+{
+  "id": 10,
+  "name": "caterpie",
+  "name_ru": "Катерпи",
+  "types": [
+    "bug"
+  ],
+  "hp": 45,
+  "attack": 30,
+  "defense": 35,
+  "speed": 45,
+  "moves": [
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "string-shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    },
+    {
+      "name": "tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png"
+}

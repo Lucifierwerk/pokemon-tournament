@@ -1,0 +1,39 @@
+{
+  "id": 419,
+  "name": "floatzel",
+  "name_ru": "Floatzel",
+  "types": [
+    "water"
+  ],
+  "hp": 85,
+  "attack": 105,
+  "defense": 55,
+  "speed": 115,
+  "moves": [
+    {
+      "name": "giga-impact",
+      "type": "normal",
+      "power": 150,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "water-sport",
+      "type": "water",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "attract",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/419.png"
+}

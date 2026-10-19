@@ -1,0 +1,39 @@
+{
+  "id": 295,
+  "name": "exploud",
+  "name_ru": "Exploud",
+  "types": [
+    "normal"
+  ],
+  "hp": 104,
+  "attack": 91,
+  "defense": 63,
+  "speed": 68,
+  "moves": [
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "endeavor",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "hydro-pump",
+      "type": "water",
+      "power": 110,
+      "accuracy": 80
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/295.png"
+}

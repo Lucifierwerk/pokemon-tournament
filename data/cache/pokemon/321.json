@@ -1,0 +1,39 @@
+{
+  "id": 321,
+  "name": "wailord",
+  "name_ru": "Wailord",
+  "types": [
+    "water"
+  ],
+  "hp": 170,
+  "attack": 90,
+  "defense": 45,
+  "speed": 60,
+  "moves": [
+    {
+      "name": "icy-wind",
+      "type": "ice",
+      "power": 55,
+      "accuracy": 95
+    },
+    {
+      "name": "bounce",
+      "type": "flying",
+      "power": 85,
+      "accuracy": 85
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/321.png"
+}

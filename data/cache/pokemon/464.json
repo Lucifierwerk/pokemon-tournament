@@ -1,0 +1,40 @@
+{
+  "id": 464,
+  "name": "rhyperior",
+  "name_ru": "Rhyperior",
+  "types": [
+    "ground",
+    "rock"
+  ],
+  "hp": 115,
+  "attack": 140,
+  "defense": 130,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "counter",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "dragon-rush",
+      "type": "dragon",
+      "power": 100,
+      "accuracy": 75
+    },
+    {
+      "name": "fire-punch",
+      "type": "fire",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "shock-wave",
+      "type": "electric",
+      "power": 60,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/464.png"
+}

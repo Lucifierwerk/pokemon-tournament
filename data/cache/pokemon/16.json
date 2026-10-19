@@ -1,0 +1,40 @@
+{
+  "id": 16,
+  "name": "pidgey",
+  "name_ru": "Пиджи",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "hp": 40,
+  "attack": 45,
+  "defense": 40,
+  "speed": 56,
+  "moves": [
+    {
+      "name": "twister",
+      "type": "dragon",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "protect",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "secret-power",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png"
+}

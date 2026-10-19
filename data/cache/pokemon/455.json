@@ -1,0 +1,39 @@
+{
+  "id": 455,
+  "name": "carnivine",
+  "name_ru": "Carnivine",
+  "types": [
+    "grass"
+  ],
+  "hp": 74,
+  "attack": 100,
+  "defense": 72,
+  "speed": 46,
+  "moves": [
+    {
+      "name": "swallow",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "hidden-power",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "bullet-seed",
+      "type": "grass",
+      "power": 25,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/455.png"
+}

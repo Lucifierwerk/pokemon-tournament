@@ -1,0 +1,39 @@
+{
+  "id": 216,
+  "name": "teddiursa",
+  "name_ru": "Тедди",
+  "types": [
+    "normal"
+  ],
+  "hp": 60,
+  "attack": 80,
+  "defense": 50,
+  "speed": 40,
+  "moves": [
+    {
+      "name": "fake-tears",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "feint-attack",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 90
+    },
+    {
+      "name": "bulk-up",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/216.png"
+}

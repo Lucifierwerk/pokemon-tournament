@@ -1,0 +1,40 @@
+{
+  "id": 214,
+  "name": "heracross",
+  "name_ru": "Хераросс",
+  "types": [
+    "bug",
+    "fighting"
+  ],
+  "hp": 80,
+  "attack": 125,
+  "defense": 75,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "brick-break",
+      "type": "fighting",
+      "power": 75,
+      "accuracy": 100
+    },
+    {
+      "name": "seismic-toss",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "thief",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "bide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/214.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 31,
+  "name": "nidoqueen",
+  "name_ru": "Нидоквин",
+  "types": [
+    "poison",
+    "ground"
+  ],
+  "hp": 90,
+  "attack": 92,
+  "defense": 87,
+  "speed": 76,
+  "moves": [
+    {
+      "name": "detect",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "captivate",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "facade",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    },
+    {
+      "name": "fury-cutter",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/31.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 306,
+  "name": "aggron",
+  "name_ru": "Aggron",
+  "types": [
+    "steel",
+    "rock"
+  ],
+  "hp": 70,
+  "attack": 110,
+  "defense": 180,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "cut",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 95
+    },
+    {
+      "name": "return",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "dragon-pulse",
+      "type": "dragon",
+      "power": 85,
+      "accuracy": 100
+    },
+    {
+      "name": "defense-curl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/306.png"
+}

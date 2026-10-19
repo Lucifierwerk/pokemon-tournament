@@ -1,0 +1,39 @@
+{
+  "id": 378,
+  "name": "regice",
+  "name_ru": "Regice",
+  "types": [
+    "ice"
+  ],
+  "hp": 80,
+  "attack": 50,
+  "defense": 100,
+  "speed": 50,
+  "moves": [
+    {
+      "name": "defense-curl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "mud-slap",
+      "type": "ground",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "confide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "swagger",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/378.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 218,
+  "name": "slugma",
+  "name_ru": "Слагма",
+  "types": [
+    "fire"
+  ],
+  "hp": 40,
+  "attack": 40,
+  "defense": 40,
+  "speed": 20,
+  "moves": [
+    {
+      "name": "will-o-wisp",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 85
+    },
+    {
+      "name": "heat-wave",
+      "type": "fire",
+      "power": 95,
+      "accuracy": 90
+    },
+    {
+      "name": "swallow",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "rock-throw",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 90
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/218.png"
+}

@@ -1,0 +1,40 @@
+{
+  "id": 435,
+  "name": "skuntank",
+  "name_ru": "Skuntank",
+  "types": [
+    "poison",
+    "dark"
+  ],
+  "hp": 103,
+  "attack": 93,
+  "defense": 67,
+  "speed": 84,
+  "moves": [
+    {
+      "name": "frustration",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100
+    },
+    {
+      "name": "feint",
+      "type": "normal",
+      "power": 30,
+      "accuracy": 100
+    },
+    {
+      "name": "haze",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "assurance",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/435.png"
+}

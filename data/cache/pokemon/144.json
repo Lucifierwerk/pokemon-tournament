@@ -1,0 +1,40 @@
+{
+  "id": 144,
+  "name": "articuno",
+  "name_ru": "Артикуно",
+  "types": [
+    "ice",
+    "flying"
+  ],
+  "hp": 90,
+  "attack": 85,
+  "defense": 100,
+  "speed": 85,
+  "moves": [
+    {
+      "name": "blizzard",
+      "type": "ice",
+      "power": 110,
+      "accuracy": 70
+    },
+    {
+      "name": "pluck",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 100
+    },
+    {
+      "name": "rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100
+    },
+    {
+      "name": "headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png"
+}

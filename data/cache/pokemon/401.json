@@ -1,0 +1,39 @@
+{
+  "id": 401,
+  "name": "kricketot",
+  "name_ru": "Kricketot",
+  "types": [
+    "bug"
+  ],
+  "hp": 37,
+  "attack": 25,
+  "defense": 41,
+  "speed": 25,
+  "moves": [
+    {
+      "name": "struggle-bug",
+      "type": "bug",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "snore",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100
+    },
+    {
+      "name": "bide",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90
+    },
+    {
+      "name": "bug-bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100
+    }
+  ],
+  "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/401.png"
+}

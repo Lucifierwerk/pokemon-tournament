@@ -1,0 +1,13 @@
+{
+  "double_damage_to": [
+    "ground",
+    "rock",
+    "fire"
+  ],
+  "half_damage_to": [
+    "water",
+    "grass",
+    "dragon"
+  ],
+  "no_damage_to": []
+}
