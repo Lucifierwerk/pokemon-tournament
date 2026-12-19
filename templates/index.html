@@ -728,10 +728,8 @@ body.winter .stars {
   animation: snowfall 24s linear infinite;
 }
 @keyframes snowfall { to { background-position: 70px 242px, -71px 194px, 35px 334px; } }
-.mode-picker { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
-.mode-picker label { flex: 1 1 210px; padding: 14px; border: 1px solid #ffffff3b; border-radius: 12px; cursor: pointer; }
-.mode-picker label:has(input:checked) { border-color: var(--yellow); background: #ffffff10; }
-.mode-picker input { accent-color: #9de0ef; margin-right: 8px; }
+.holiday-toggle { display: block; margin: 12px auto 0; border: 0; background: none; color: #a7c7df; opacity: .5; font-size: 15px; cursor: pointer; }
+.holiday-toggle:hover, .holiday-toggle:focus-visible, .holiday-toggle[aria-pressed="true"] { opacity: 1; }
 .holiday-preview { display: none; margin-bottom: 24px; text-align: center; }
 body.winter .holiday-preview { display: block; }
 .holiday-preview p { margin: 12px 0; color: #d3efff; }
@@ -748,7 +746,7 @@ body.winter .holiday-preview { display: block; }
 
 </style>
 </head>
-<body class="winter">
+<body>
 <div class="stars"></div>
 <div class="loading-overlay" id="loading">
   <div class="pokeball-spin"></div>
@@ -758,22 +756,18 @@ body.winter .holiday-preview { display: block; }
 
 <div class="container">
   <div class="header">
-    <div class="logo" id="game-logo">❄️ PokeBOX by GoROBO ❄️</div>
-    <div class="subtitle" id="game-subtitle">Новогодний турнир</div>
+    <div class="logo" id="game-logo">⚡ PokeBOX by GoROBO ⚡</div>
+    <div class="subtitle" id="game-subtitle">Добро пожаловать в арену!</div>
   </div>
 
   <!-- SETUP PANEL -->
   <div class="panel active" id="setup-panel">
-    <div class="mode-picker" role="group" aria-label="Режим турнира">
-      <label><input type="radio" name="mode" value="winter" onchange="setMode(this.value)" checked>❄️ Новогодний ивент</label>
-      <label><input type="radio" name="mode" value="classic" onchange="setMode(this.value)">⚡ Обычный турнир</label>
-    </div>
     <div class="holiday-preview">
       <p>Только ледяные покемоны. Победитель турнира сразится с тремя новогодними боссами!</p>
       <div class="boss-lineup">
-        <div class="boss-card"><img src="/static/holiday/elf.png" alt="Эльф"><strong>Эльф</strong></div>
-        <div class="boss-card"><img src="/static/holiday/santa.png" alt="Санта"><strong>Санта</strong></div>
-        <div class="boss-card"><img src="/static/holiday/grinch.png" alt="Гринч"><strong>Гринч</strong></div>
+        <div class="boss-card"><img data-src="/static/holiday/elf.png" alt="Эльф"><strong>Эльф</strong></div>
+        <div class="boss-card"><img data-src="/static/holiday/santa.png" alt="Санта"><strong>Санта</strong></div>
+        <div class="boss-card"><img data-src="/static/holiday/grinch.png" alt="Гринч"><strong>Гринч</strong></div>
       </div>
     </div>
     <div class="panel-title">🎓 Введите имена тренеров</div>
@@ -791,6 +785,7 @@ body.winter .holiday-preview { display: block; }
     <div class="btn-row">
       <button class="btn btn-primary" id="start-btn" onclick="startTournament()">🚀 Начать турнир!</button>
     </div>
+    <button class="holiday-toggle" id="holiday-toggle" type="button" aria-label="Новогодняя пасхалка" aria-pressed="false" onclick="toggleHoliday()">❄</button>
   </div>
 
   <!-- ROULETTE PANEL -->
@@ -914,7 +909,7 @@ body.winter .holiday-preview { display: block; }
 let trainerCount = 2;
 let totalTrainers = 0;
 let starting = false;
-let mode = 'winter';
+let mode = 'classic';
 const SPRITE_URL = id => `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`;
 
 function setMode(value) {
@@ -923,6 +918,12 @@ function setMode(value) {
   document.body.classList.toggle('winter', winter);
   document.getElementById('game-logo').textContent = winter ? '❄️ PokeBOX by GoROBO ❄️' : '⚡ PokeBOX by GoROBO ⚡';
   document.getElementById('game-subtitle').textContent = winter ? 'Новогодний турнир' : 'Добро пожаловать в арену!';
+  document.getElementById('holiday-toggle').setAttribute('aria-pressed', String(winter));
+  if (winter) document.querySelectorAll('.holiday-preview img[data-src]').forEach(img => { img.src = img.dataset.src; });
+}
+
+function toggleHoliday() {
+  if (!starting) setMode(mode === 'winter' ? 'classic' : 'winter');
 }
 
 function esc(v) {
