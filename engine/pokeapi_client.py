@@ -92,6 +92,11 @@ def cached_pokemon_count():
     return len(_POKEMON)
 
 
+def cached_ids_for_type(type_name, limit):
+    return sorted(pokemon_id for pokemon_id, p in _POKEMON.items()
+                  if 1 <= pokemon_id <= limit and type_name in p["types"])
+
+
 def fetch_move(move_name):
     if move_name in _MOVES:
         return _MOVES[move_name]

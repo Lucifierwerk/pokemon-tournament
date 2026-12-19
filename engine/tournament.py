@@ -17,11 +17,22 @@ TERRAINS = [
 ]
 
 FINAL_TERRAIN = {"id": "champion_arena", "name_ru": "Арена Чемпиона"}
+WINTER_TERRAIN = {"id": "icefield", "name_ru": "Новогодняя снежная арена"}
+
+WINTER_BOSSES = [
+    ("Эльф", "elf", "Снежный помощник", ["ice", "fairy"], (65, 65, 65, 75),
+     [("Снежки", "ice", 50), ("Удар колокольчиком", "fairy", 55)]),
+    ("Санта", "santa", "Повелитель подарков", ["ice"], (95, 80, 80, 45),
+     [("Подарочный вихрь", "ice", 65), ("Мешок подарков", "normal", 70)]),
+    ("Гринч", "grinch", "Похититель Нового года", ["ice", "dark"], (110, 95, 85, 70),
+     [("Ледяная буря", "ice", 80), ("Кража подарков", "dark", 75)]),
+]
 
 
 class Tournament:
-    def __init__(self, trainers):
+    def __init__(self, trainers, mode="classic"):
         self.trainers = trainers
+        self.mode = mode
         self.standings = {
             t["name"]: {
                 "wins": 0,
@@ -37,6 +48,7 @@ class Tournament:
         self.completed_matches = []
         self.final_match = None
         self.champion = None
+        self.boss_matches = []
         self._generate_schedule()
     
     def _generate_schedule(self):
@@ -63,7 +75,7 @@ class Tournament:
                 last_trainers = {interleaved[-1][0]["name"], interleaved[-1][1]["name"]}
 
         for idx, (t1, t2) in enumerate(interleaved, start=1):
-            terrain = random.choice(TERRAINS)
+            terrain = WINTER_TERRAIN if self.mode == "winter" else random.choice(TERRAINS)
             self.matches.append({
                 "idx": idx,
                 "terrain": terrain,
@@ -117,12 +129,46 @@ class Tournament:
             "log": log,
             "is_final": True,
             "idx": len(self.matches) + 1,
-            "terrain": FINAL_TERRAIN,
+            "terrain": WINTER_TERRAIN if self.mode == "winter" else FINAL_TERRAIN,
             "hp1_pct_end": hp1_pct_end,
             "hp2_pct_end": hp2_pct_end,
         }
         self.champion = winner_name
         return self.final_match
+
+    def run_next_boss(self):
+        champion = next(t for t in self.trainers if t["name"] == self.champion)
+        index = len(self.boss_matches)
+        name, slug, title, types, stats, moves = WINTER_BOSSES[index]
+        hp, attack, defense, speed = stats
+        boss = {
+            "name": name if name != self.champion else f"Босс {name}",
+            "pokemon": {
+                "id": slug, "name": slug, "name_ru": title, "types": types,
+                "hp": hp, "attack": attack, "defense": defense, "speed": speed,
+                "sprite": f"/static/holiday/{slug}.png",
+                "moves": [{"name": move, "name_ru": move, "type": kind,
+                           "power": power, "accuracy": 95} for move, kind, power in moves],
+            },
+        }
+        winner, log, hp1, hp2 = simulate_battle(champion, boss)
+        match = {
+            "trainer1": champion, "trainer2": boss, "result": winner, "log": log,
+            "is_boss": True, "boss_index": index + 1,
+            "idx": len(self.matches) + 2 + index, "terrain": WINTER_TERRAIN,
+            "hp1_pct_end": hp1, "hp2_pct_end": hp2,
+        }
+        self.boss_matches.append(match)
+        return match
+
+    def bosses_done(self):
+        return len(self.boss_matches) == len(WINTER_BOSSES)
+
+    def get_boss_results(self):
+        return [{"name": match["trainer2"]["name"],
+                 "sprite": match["trainer2"]["pokemon"]["sprite"],
+                 "won": match["result"] == self.champion}
+                for match in self.boss_matches]
     
     def get_standings(self):
         ordered = self._ordered_trainers()

@@ -709,9 +709,46 @@ body {
 /* Champion panel with standings */
 .champion-standings { margin-top: 20px; }
 
+/* Новогодний режим */
+body.winter {
+  --yellow: #ffe3a2;
+  --red: #d44450;
+  --card-bg: rgba(15, 54, 77, 0.8);
+  background: radial-gradient(ellipse at top, #286884 0%, #142f45 42%, #091d30 100%);
+}
+body.winter .header {
+  background: linear-gradient(180deg, #194c62aa, transparent);
+  border-top: 3px dotted #ffe3a2;
+}
+body.winter .stars {
+  background-image: radial-gradient(circle, #fff 1.5px, transparent 2px),
+    radial-gradient(circle, #bce7ff 1px, transparent 1.8px),
+    radial-gradient(circle, #fff9 2px, transparent 3px);
+  background-size: 109px 121px, 71px 97px, 221px 167px;
+  animation: snowfall 24s linear infinite;
+}
+@keyframes snowfall { to { background-position: 70px 242px, -71px 194px, 35px 334px; } }
+.mode-picker { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.mode-picker label { flex: 1 1 210px; padding: 14px; border: 1px solid #ffffff3b; border-radius: 12px; cursor: pointer; }
+.mode-picker label:has(input:checked) { border-color: var(--yellow); background: #ffffff10; }
+.mode-picker input { accent-color: #9de0ef; margin-right: 8px; }
+.holiday-preview { display: none; margin-bottom: 24px; text-align: center; }
+body.winter .holiday-preview { display: block; }
+.holiday-preview p { margin: 12px 0; color: #d3efff; }
+.boss-lineup { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 500px; margin: 12px auto; }
+.boss-card { background: #082438; border: 1px solid #a9e3f577; border-radius: 12px; overflow: hidden; color: #dcefff; text-align: center; }
+.boss-card img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block; }
+.boss-card strong, .boss-card span { display: block; padding: 5px 3px; font-size: 13px; }
+.boss-card.defeated { border-color: #4ade80; }
+.boss-card.survived { border-color: #ff8181; }
+.battle-arena.boss-arena .fighter-2 .fighter-sprite-wrap { width: min(100%, 150px); height: clamp(120px, 27vw, 225px); }
+.battle-arena.boss-arena .fighter-2 .fighter-sprite { width: 100%; height: 100%; object-fit: contain; image-rendering: auto; border-radius: 12px; }
+.holiday-result { text-align: center; margin: 24px auto; }
+@media (prefers-reduced-motion: reduce) { body.winter .stars { animation: none; } }
+
 </style>
 </head>
-<body>
+<body class="winter">
 <div class="stars"></div>
 <div class="loading-overlay" id="loading">
   <div class="pokeball-spin"></div>
@@ -721,12 +758,24 @@ body {
 
 <div class="container">
   <div class="header">
-    <div class="logo">⚡ PokeBOX by GoROBO ⚡</div>
-    <div class="subtitle">Добро пожаловать в арену!</div>
+    <div class="logo" id="game-logo">❄️ PokeBOX by GoROBO ❄️</div>
+    <div class="subtitle" id="game-subtitle">Новогодний турнир</div>
   </div>
 
   <!-- SETUP PANEL -->
   <div class="panel active" id="setup-panel">
+    <div class="mode-picker" role="group" aria-label="Режим турнира">
+      <label><input type="radio" name="mode" value="winter" onchange="setMode(this.value)" checked>❄️ Новогодний ивент</label>
+      <label><input type="radio" name="mode" value="classic" onchange="setMode(this.value)">⚡ Обычный турнир</label>
+    </div>
+    <div class="holiday-preview">
+      <p>Только ледяные покемоны. Победитель турнира сразится с тремя новогодними боссами!</p>
+      <div class="boss-lineup">
+        <div class="boss-card"><img src="/static/holiday/elf.png" alt="Эльф"><strong>Эльф</strong></div>
+        <div class="boss-card"><img src="/static/holiday/santa.png" alt="Санта"><strong>Санта</strong></div>
+        <div class="boss-card"><img src="/static/holiday/grinch.png" alt="Гринч"><strong>Гринч</strong></div>
+      </div>
+    </div>
     <div class="panel-title">🎓 Введите имена тренеров</div>
     <div class="trainer-inputs" id="trainer-inputs">
       <div class="trainer-row">
@@ -773,7 +822,7 @@ body {
     <div class="battle-arena" id="battle-arena" style="display:none">
       <div class="terrain-label" id="terrain-label" style="display:none">Местность: ...</div>
       <div id="final-badge-wrap" style="text-align:center; margin-bottom:10px; display:none">
-        <div class="final-badge">🏆 ФИНАЛЬНЫЙ БОЙ 🏆</div>
+        <div class="final-badge" id="battle-stage-badge">🏆 ФИНАЛЬНЫЙ БОЙ 🏆</div>
       </div>
       <div class="battle-fighters">
         <div class="fighter fighter-1" id="fighter1">
@@ -819,6 +868,7 @@ body {
     <div class="btn-row">
       <button class="btn btn-primary" id="next-battle-btn" onclick="runNextBattle()">⚔️ Следующий бой!</button>
       <button class="btn btn-gold" id="final-btn" onclick="runFinal()" style="display:none">🏆 ФИНАЛ!</button>
+      <button class="btn btn-gold" id="boss-btn" onclick="runBoss()" style="display:none">🎁 Битва с боссом</button>
     </div>
 
     <div class="panel-title" style="margin-top: 30px; margin-bottom: 10px;">📊 Турнирная таблица</div>
@@ -837,6 +887,10 @@ body {
       <img class="champion-sprite" id="champion-sprite" src="" alt="">
       <div class="champion-name" id="champion-name">...</div>
       <div class="champion-pokemon" id="champion-pokemon">...</div>
+    </div>
+    <div class="holiday-result" id="holiday-result" hidden>
+      <div class="panel-title" id="boss-summary"></div>
+      <div class="boss-lineup" id="boss-results"></div>
     </div>
     <div class="champion-standings">
       <div class="panel-title" style="margin-bottom:10px;">📊 Итоговая таблица</div>
@@ -860,7 +914,16 @@ body {
 let trainerCount = 2;
 let totalTrainers = 0;
 let starting = false;
+let mode = 'winter';
 const SPRITE_URL = id => `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`;
+
+function setMode(value) {
+  mode = value;
+  const winter = mode === 'winter';
+  document.body.classList.toggle('winter', winter);
+  document.getElementById('game-logo').textContent = winter ? '❄️ PokeBOX by GoROBO ❄️' : '⚡ PokeBOX by GoROBO ⚡';
+  document.getElementById('game-subtitle').textContent = winter ? 'Новогодний турнир' : 'Добро пожаловать в арену!';
+}
 
 function esc(v) {
   return String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -911,7 +974,8 @@ async function startTournament() {
   document.getElementById('start-btn').disabled = true;
   showLoading('Подготовка турнира...');
   try {
-    const data = await api('/start_tournament', {names});
+    const data = await api('/start_tournament', {names, mode});
+    setMode(data.mode);
     totalTrainers = data.count;
     showPanel('roulette-panel');
     startRoulette();
@@ -1104,15 +1168,15 @@ function setSpeed(x) {
 }
 function skipBattle() { skipRequested = true; }
 
-function runNextBattle(isFinal = false) {
+function runNextBattle(isFinal = false, isBoss = false) {
   document.getElementById('next-battle-btn').disabled = true;
   document.getElementById('battle-arena').style.display = 'block';
   document.getElementById('battle-log').innerHTML = '';
-  document.getElementById('final-badge-wrap').style.display = isFinal ? 'block' : 'none';
+  document.getElementById('final-badge-wrap').style.display = (isFinal || isBoss) ? 'block' : 'none';
 
   showLoading('Симуляция боя...');
 
-  api('/simulate_battle', {is_final: isFinal}).then(data => {
+  api('/simulate_battle', {is_final: isFinal, is_boss: isBoss}).then(data => {
     hideLoading();
     battleData = data;
     setupBattleArena(data);
@@ -1122,12 +1186,18 @@ function runNextBattle(isFinal = false) {
     alert(e.message);
     document.getElementById('next-battle-btn').disabled = false;
     if (isFinal) document.getElementById('final-btn').style.display = 'inline-block';
+    if (isBoss) document.getElementById('boss-btn').style.display = 'inline-block';
   });
 }
 
 function runFinal() {
   document.getElementById('final-btn').style.display = 'none';
   runNextBattle(true);
+}
+
+function runBoss() {
+  document.getElementById('boss-btn').style.display = 'none';
+  runNextBattle(false, true);
 }
 
 function setupBattleArena(data) {
@@ -1138,7 +1208,9 @@ function setupBattleArena(data) {
   const terrainLabel = document.getElementById('terrain-label');
   const terrainId = data?.terrain?.id;
   const terrainName = data?.terrain?.name_ru;
-  arena.className = 'battle-arena' + (terrainId ? ' has-terrain' : '');
+  arena.className = 'battle-arena' + (terrainId ? ' has-terrain' : '') + (data.is_boss ? ' boss-arena' : '');
+  document.getElementById('battle-stage-badge').textContent = data.is_boss
+    ? `🎁 БОСС ${data.boss_index} ИЗ 3 🎁` : '🏆 ФИНАЛЬНЫЙ БОЙ 🏆';
   if (terrainId) {
     arena.style.backgroundImage = `url('/terrains/${encodeURIComponent(terrainId)}.webp')`;
   } else {
@@ -1146,7 +1218,7 @@ function setupBattleArena(data) {
   }
   if (terrainId && terrainName) {
     terrainLabel.style.display = 'inline-block';
-    const idxText = data.match_idx ? `Матч ${data.match_idx}: ` : '';
+    const idxText = data.is_boss ? '' : (data.match_idx ? `Матч ${data.match_idx}: ` : '');
     terrainLabel.textContent = `${idxText}Местность: ${terrainName}`;
   } else {
     terrainLabel.style.display = 'none';
@@ -1266,10 +1338,20 @@ function afterBattle(data) {
     return;
   }
 
-  if (data.phase === 'final') {
+  if (data.phase === 'bosses') {
+    const played = data.boss_results.length;
+    const boss = document.getElementById('boss-btn');
+    boss.textContent = `🎁 Босс ${played + 1} из 3!`;
+    boss.style.display = 'inline-block';
+    document.getElementById('next-battle-btn').style.display = 'none';
+    document.getElementById('final-btn').style.display = 'none';
+    document.getElementById('status-msg').textContent = played
+      ? `${data.boss_results[played - 1].won ? '✅ Босс побеждён!' : '❄️ Босс устоял!'} Следующий бой — с полным HP.`
+      : `🏆 ${data.champion} — чемпион! Впереди три новогодних босса.`;
+  } else if (data.phase === 'final') {
     document.getElementById('next-battle-btn').style.display = 'none';
     document.getElementById('final-btn').style.display = 'inline-block';
-    document.getElementById('status-msg').textContent = `🏆 Победитель группового этапа: ${data.winner}! Готов к финалу?`;
+    document.getElementById('status-msg').textContent = '🏆 Групповой этап завершён! Готовы к финалу?';
   } else {
     document.getElementById('next-battle-btn').disabled = false;
     document.getElementById('next-battle-btn').textContent = '⚔️ Следующий бой!';
@@ -1295,7 +1377,7 @@ function renderStandings(data) {
   document.getElementById('progress-bar').style.width = ((done / total) * 100) + '%';
   document.getElementById('standings-body').innerHTML = standingsRows(data.standings);
 
-  if (data.all_done && data.phase !== 'done') {
+  if (data.phase === 'final') {
     document.getElementById('next-battle-btn').style.display = 'none';
     document.getElementById('final-btn').style.display = 'inline-block';
   }
@@ -1318,6 +1400,19 @@ function showChampion(data) {
   document.getElementById('champion-pokemon').textContent = championStanding ? `Покемон: ${championStanding.pokemon}` : '';
   if (championStanding) {
     document.getElementById('champion-sprite').src = championStanding.sprite;
+  }
+
+  if (data.mode === 'winter') {
+    const results = data.boss_results;
+    const wins = results.filter(b => b.won).length;
+    document.getElementById('holiday-result').hidden = false;
+    document.getElementById('boss-summary').textContent = wins === results.length
+      ? '🎄 Новый год спасён! Все боссы побеждены!' : `❄️ Побеждено боссов: ${wins} из ${results.length}`;
+    document.getElementById('boss-results').innerHTML = results.map(b => `
+      <div class="boss-card ${b.won ? 'defeated' : 'survived'}">
+        <img src="${esc(b.sprite)}" alt="${esc(b.name)}"><strong>${esc(b.name)}</strong>
+        <span>${b.won ? '✅ Побеждён' : '❄️ Устоял'}</span>
+      </div>`).join('');
   }
 
   // Fill final standings table

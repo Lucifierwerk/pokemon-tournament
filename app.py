@@ -9,7 +9,7 @@ import uuid
 
 from flask import Flask, jsonify, render_template, request, send_from_directory, session
 
-from engine.pokeapi_client import cached_pokemon_count, fetch_pokemon, reel_card
+from engine.pokeapi_client import cached_pokemon_count, cached_ids_for_type, fetch_pokemon, reel_card
 from engine.tournament import Tournament
 
 mimetypes.add_type("image/webp", ".webp")
@@ -43,13 +43,15 @@ class Game:
         self.assigned_ids = set()
         self.pending = {}  # trainer_index -> pokemon_id, выбранный рулеткой
         self.tournament = None
-        self.phase = "setup"  # setup | roulette | tournament | final | done
+        self.mode = "classic"
+        self.phase = "setup"  # setup | roulette | tournament | final | bosses | done
         self.touched = time.time()
         self.lock = threading.Lock()
 
     def available_ids(self):
         reserved = self.assigned_ids | set(self.pending.values())
-        return [i for i in range(1, POKEMON_LIMIT + 1) if i not in reserved]
+        pool = cached_ids_for_type("ice", POKEMON_LIMIT) if self.mode == "winter" else range(1, POKEMON_LIMIT + 1)
+        return [i for i in pool if i not in reserved]
 
 
 def _cleanup_games(now):
@@ -111,11 +113,17 @@ def start_tournament():
         return error(f"Максимум {MAX_TRAINERS} тренеров")
     if len({n.casefold() for n in names}) != len(names):
         return error("Имена тренеров должны быть разными")
+    mode = data.get("mode", "classic")
+    if mode not in ("classic", "winter"):
+        return error("Неизвестный режим турнира")
+    if mode == "winter" and len(cached_ids_for_type("ice", POKEMON_LIMIT)) <= len(names):
+        return error("Недостаточно ледяных покемонов в кэше")
 
     game = get_game(new=True)
+    game.mode = mode
     game.trainers = [{"name": n, "pokemon": None} for n in names]
     game.phase = "roulette"
-    return jsonify({"ok": True, "trainers": names, "count": len(names)})
+    return jsonify({"ok": True, "trainers": names, "count": len(names), "mode": mode})
 
 
 def _trainer_index(game, data):
@@ -165,7 +173,7 @@ def confirm_pokemon():
         all_assigned = all(t["pokemon"] for t in game.trainers)
         if all_assigned:
             game.phase = "tournament"
-            game.tournament = Tournament(game.trainers)
+            game.tournament = Tournament(game.trainers, mode=game.mode)
 
     return jsonify({"ok": True, "trainer": game.trainers[idx]["name"], "pokemon": pokemon, "all_assigned": all_assigned})
 
@@ -183,6 +191,8 @@ def tournament_status():
         "matches_total": len(t.matches),
         "champion": t.champion,
         "all_done": t.all_matches_done(),
+        "mode": game.mode,
+        "boss_results": t.get_boss_results(),
     })
 
 
@@ -193,13 +203,22 @@ def simulate_battle_route():
     if not t:
         return error("Турнир не начат")
 
-    is_final = bool((request.get_json(silent=True) or {}).get("is_final"))
+    data = request.get_json(silent=True) or {}
+    is_final = bool(data.get("is_final"))
+    is_boss = bool(data.get("is_boss"))
     with game.lock:
-        if is_final:
+        if is_boss:
+            if game.phase != "bosses":
+                return error("Битва с боссами недоступна")
+            match = t.run_next_boss()
+            if t.bosses_done():
+                game.phase = "done"
+        elif is_final:
             if not t.all_matches_done():
                 return error("Групповой этап не завершён")
             match = t.run_final()
-            game.phase = "done"
+            if game.phase == "final":
+                game.phase = "bosses" if game.mode == "winter" else "done"
         else:
             match = t.run_next_match()
             if not match:
@@ -217,6 +236,10 @@ def simulate_battle_route():
         "winner": match["result"],
         "log": match["log"],
         "is_final": match.get("is_final", False),
+        "is_boss": match.get("is_boss", False),
+        "boss_index": match.get("boss_index"),
+        "boss_results": t.get_boss_results(),
+        "mode": game.mode,
         "standings": t.get_standings(),
         "matches_done": len(t.completed_matches),
         "matches_total": len(t.matches),
